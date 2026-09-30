@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   LAGOA_ARARUAMA_D,
   MAPA_VIEWBOX,
@@ -27,6 +27,16 @@ const PINO =
  *  espessura, Lagoa de Araruama em azul-noite e um pino por cidade com cliente. */
 export function MapaLagos() {
   const ref = useRef<HTMLDivElement>(null);
+  // No celular o mapa tem ~375px: os pinos crescem e trazem o número que casa com a lista.
+  const [escala, setEscala] = useState(1);
+
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 639px)");
+    const aplica = () => setEscala(mq.matches ? 1.5 : 1);
+    aplica();
+    mq.addEventListener("change", aplica);
+    return () => mq.removeEventListener("change", aplica);
+  }, []);
 
   useEffect(() => {
     const el = ref.current;
@@ -51,11 +61,11 @@ export function MapaLagos() {
   });
 
   return (
-    <div ref={ref}>
+    <div ref={ref} className="-mx-4 sm:mx-0">
       <svg
         viewBox={MAPA_VIEWBOX}
         role="img"
-        aria-label={`Mapa da Região dos Lagos com clientes da Lone em ${cidades.length} cidades: ${cidades.map((c) => c.nome).join(", ")}.`}
+        aria-label={`Mapa da Região dos Lagos: ${cidades.map((c) => c.nome).join(", ")}.`}
         className="h-auto w-full"
       >
         <defs>
@@ -99,14 +109,23 @@ export function MapaLagos() {
           const rx = r.lado === "dir" ? x + r.dx : x + r.dx - largura;
           return (
             <g key={c.id}>
-              <g
-                className="pino"
-                style={{ transitionDelay: `${i * 110}ms` }}
-                transform={`translate(${x} ${y})`}
-              >
-                <ellipse cx={0} cy={2} rx={11} ry={4} fill="#000" opacity={0.35} />
-                <path d={PINO} fill="#0040ff" stroke="#ffffff" strokeWidth={2.5} />
-                <circle cx={0} cy={-38} r={7.5} fill="#ffffff" />
+              {/* O translate fica no grupo de fora: a animação (CSS) mexe só no de dentro. */}
+              <g transform={`translate(${x} ${y}) scale(${escala})`}>
+                <g className="pino" style={{ transitionDelay: `${i * 110}ms` }}>
+                  <ellipse cx={0} cy={2} rx={11} ry={4} fill="#000" opacity={0.35} />
+                  <path d={PINO} fill="#0040ff" stroke="#ffffff" strokeWidth={2.5} />
+                  <circle cx={0} cy={-38} r={12} fill="#ffffff" />
+                  <text
+                    x={0}
+                    y={-32.5}
+                    textAnchor="middle"
+                    fill="#0040ff"
+                    fontSize={16}
+                    fontWeight={800}
+                  >
+                    {i + 1}
+                  </text>
+                </g>
               </g>
               <g className="hidden sm:inline">
                 <rect
@@ -135,16 +154,16 @@ export function MapaLagos() {
         })}
       </svg>
 
-      <ul className="mt-5 flex flex-wrap gap-2 sm:hidden" aria-hidden="true">
-        {cidades.map((c) => (
-          <li
-            key={c.id}
-            className="rounded-full border border-brand/60 px-3 py-1 text-sm text-ink-soft"
-          >
+      <ol className="mt-5 grid grid-cols-2 gap-x-4 gap-y-2 px-4 sm:hidden" aria-hidden="true">
+        {cidades.map((c, i) => (
+          <li key={c.id} className="flex items-center gap-2 text-sm text-ink-soft">
+            <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-brand text-xs font-bold text-white">
+              {i + 1}
+            </span>
             {c.nome}
           </li>
         ))}
-      </ul>
+      </ol>
     </div>
   );
 }

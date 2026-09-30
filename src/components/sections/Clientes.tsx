@@ -18,16 +18,17 @@ export function Clientes() {
           </p>
         </div>
 
-        <ul className="mt-14 grid grid-cols-2 items-center gap-x-6 gap-y-12 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 lg:gap-y-14">
+        {/* 21 logos: 3 colunas no celular, 7 no desktop — nenhuma linha sobra pela metade. */}
+        <ul className="moldura mt-14 grid grid-cols-3 gap-px overflow-hidden bg-white/10 lg:grid-cols-7">
           {CLIENTES.map((c) => (
-            <li key={c.src} className="flex h-16 items-center justify-center">
+            <li key={c.src} className="flex h-24 items-center justify-center bg-night px-3 sm:h-28 sm:px-5">
               <Image
                 src={c.src}
                 alt={c.nome}
                 width={c.w}
                 height={c.h}
                 sizes={`${c.w}px`}
-                className="max-w-[80%] opacity-90 transition-opacity hover:opacity-100 sm:max-w-full"
+                className="max-w-full opacity-90 transition-opacity hover:opacity-100"
                 style={{ width: c.w, height: "auto" }}
               />
             </li>
@@ -35,8 +36,8 @@ export function Clientes() {
         </ul>
 
         <div className="mt-16 flex justify-center">
-          <Button href="#diagnostico" size="lg">
-            Quero ser o próximo case
+          <Button href="#formulario" size="lg">
+            Quero meu diagnóstico gratuito
           </Button>
         </div>
       </Container>

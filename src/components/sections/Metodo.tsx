@@ -50,8 +50,8 @@ export function Metodo() {
         </ol>
 
         <div className="mt-12 flex justify-center">
-          <Button href="#diagnostico" size="lg">
-            Quero o Lone Growth na minha empresa
+          <Button href="#formulario" size="lg">
+            Quero meu diagnóstico gratuito
           </Button>
         </div>
       </Container>

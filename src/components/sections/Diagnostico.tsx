@@ -25,7 +25,7 @@ export function Diagnostico() {
           <p className="kicker">Diagnóstico gratuito</p>
           <h2 className="display mt-4 text-[clamp(2.4rem,5vw,3.75rem)]">
             Dar o próximo passo leva{" "}
-            <span className="text-brand">menos de um minuto</span>
+            <span className="text-brand-hi">menos de um minuto</span>
           </h2>
 
           <ol className="mt-10 space-y-7">
@@ -57,7 +57,7 @@ export function Diagnostico() {
           </a>
         </div>
 
-        <div>
+        <div id="formulario" className="scroll-mt-[calc(var(--header-h)+16px)]">
           <div className="moldura p-6 sm:p-8">
             <LeadForm />
           </div>

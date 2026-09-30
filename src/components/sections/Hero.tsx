@@ -23,7 +23,7 @@ export function Hero() {
             para os nossos clientes.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-            <Button href="#diagnostico" size="lg">
+            <Button href="#formulario" size="lg">
               Quero meu diagnóstico gratuito
             </Button>
             <Button href="#clientes" variant="outline" size="lg">
@@ -38,24 +38,8 @@ export function Hero() {
 
         {/* Palco: os sócios saem de cima do bloco azul, que emenda com a faixa de setores. */}
         <figure className="relative mx-auto aspect-[10/9] w-full max-w-[560px] lg:max-w-none">
-          <div className="absolute inset-x-0 bottom-0 h-[74%] overflow-hidden rounded-t-[28px] bg-brand">
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 400 104"
-              className="absolute inset-x-5 top-5 w-[calc(100%-2.5rem)]"
-            >
-              <text
-                x="0"
-                y="100"
-                textLength="400"
-                lengthAdjust="spacingAndGlyphs"
-                fill="#245bff"
-                style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 130 }}
-              >
-                R$ 70 MI
-              </text>
-            </svg>
-          </div>
+          {/* Em lg o bloco sangra até a borda direita da tela e vira uma região de marca com a faixa abaixo. */}
+          <div className="absolute bottom-0 left-0 right-0 h-[74%] rounded-t-[28px] bg-brand lg:right-[calc(-1*((100vw-min(100vw,80rem))/2+2rem))] lg:rounded-tr-none" />
           <Image
             src="/team/lucas.png"
             alt="Lucas, sócio da Lone Mídia"
@@ -74,12 +58,16 @@ export function Hero() {
             sizes="(min-width: 1024px) 28vw, 48vw"
             className="absolute bottom-0 right-[4%] h-[100%] w-auto"
           />
-          <div className="absolute bottom-5 left-4 flex flex-col gap-2 sm:left-6">
-            <span className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-night shadow-[0_8px_20px_-8px_rgba(0,0,0,0.6)]">
+          <ul className="absolute bottom-14 left-4 flex flex-col items-start gap-2 sm:bottom-16 sm:left-6">
+            <li className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-night shadow-[0_8px_20px_-8px_rgba(0,0,0,0.6)]">
+              <span className="font-display text-lg font-extrabold text-brand">+R$ 70 mi</span>{" "}
+              em faturamento gerado
+            </li>
+            <li className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-night shadow-[0_8px_20px_-8px_rgba(0,0,0,0.6)]">
               <span className="font-display text-lg font-extrabold text-brand">+70</span>{" "}
               clientes ativos
-            </span>
-          </div>
+            </li>
+          </ul>
           <figcaption className="absolute bottom-5 right-4 rounded-full bg-brand-deep/80 px-3 py-1.5 text-xs font-medium text-on-brand-soft sm:right-6">
             Lucas e Roberto, sócios
           </figcaption>

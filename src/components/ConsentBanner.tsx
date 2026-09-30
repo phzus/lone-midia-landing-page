@@ -27,7 +27,7 @@ export function ConsentBanner() {
           Usamos cookies para medir e melhorar nossos anúncios. Você decide.{" "}
           <Link
             href="/politica-de-privacidade"
-            className="text-brand underline underline-offset-2"
+            className="text-brand-ink underline underline-offset-2"
           >
             Saiba mais
           </Link>
@@ -37,14 +37,14 @@ export function ConsentBanner() {
           <button
             type="button"
             onClick={() => decide("denied")}
-            className="rounded-full border border-white/15 px-5 py-2.5 text-sm font-semibold text-ink-soft transition hover:bg-white/5"
+            className="min-h-11 rounded-full border border-white/15 px-5 py-2.5 text-sm font-semibold text-ink-soft transition hover:bg-white/5"
           >
             Recusar
           </button>
           <button
             type="button"
             onClick={() => decide("granted")}
-            className="rounded-full bg-linear-to-b from-brand-hi to-brand px-5 py-2.5 text-sm font-semibold text-white transition hover:brightness-110"
+            className="min-h-11 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-hi"
           >
             Aceitar
           </button>

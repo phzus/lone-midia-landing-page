@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { Menu, X } from "lucide-react";
 import { NAV_LINKS, SITE, whatsappHref } from "@/lib/site";
@@ -9,20 +9,31 @@ import { WhatsAppIcon } from "@/components/ui/BrandIcons";
 /** Barra azul fixa — o equivalente da faixa vermelha da V4. */
 export function Header() {
   const [open, setOpen] = useState(false);
+  const barraRef = useRef<HTMLDivElement>(null);
+  const abrirRef = useRef<HTMLButtonElement>(null);
+  const fecharRef = useRef<HTMLButtonElement>(null);
 
+  // Menu aberto é modal de verdade: o resto da página fica inerte e o foco entra e volta.
   useEffect(() => {
-    document.body.style.overflow = open ? "hidden" : "";
+    if (!open) return;
+    const fundo = [barraRef.current, document.querySelector("main"), document.querySelector("footer")];
+    fundo.forEach((el) => el?.setAttribute("inert", ""));
+    document.body.style.overflow = "hidden";
+    fecharRef.current?.focus();
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
     window.addEventListener("keydown", onKey);
+    const botao = abrirRef.current;
     return () => {
+      fundo.forEach((el) => el?.removeAttribute("inert"));
       document.body.style.overflow = "";
       window.removeEventListener("keydown", onKey);
+      botao?.focus();
     };
   }, [open]);
 
   return (
     <header className="sticky top-0 z-50 bg-brand shadow-[0_6px_18px_-10px_rgba(0,0,0,0.7)]">
-      <div className="mx-auto flex h-(--header-h) max-w-7xl items-center justify-between gap-4 px-4 sm:px-8">
+      <div ref={barraRef} className="mx-auto flex h-(--header-h) max-w-7xl items-center justify-between gap-4 px-4 sm:px-8">
         <a href="#inicio" className="shrink-0" aria-label="Lone Mídia — início">
           <Image
             src="/brand/logo.png"
@@ -60,13 +71,14 @@ export function Header() {
             <WhatsAppIcon className="h-5 w-5" />
           </a>
           <a
-            href="#diagnostico"
+            href="#formulario"
             className="inline-flex min-h-11 items-center rounded-full bg-white px-4 text-sm font-semibold text-brand transition hover:bg-[#eef2ff] sm:px-5"
           >
             <span className="sm:hidden">Diagnóstico</span>
             <span className="hidden sm:inline">Diagnóstico gratuito</span>
           </a>
           <button
+            ref={abrirRef}
             type="button"
             onClick={() => setOpen(true)}
             aria-label="Abrir menu"
@@ -94,6 +106,7 @@ export function Header() {
               className="h-auto w-[118px] brightness-0 invert"
             />
             <button
+              ref={fecharRef}
               type="button"
               onClick={() => setOpen(false)}
               aria-label="Fechar menu"
@@ -119,7 +132,7 @@ export function Header() {
 
           <div className="mt-auto flex flex-col gap-3 pb-10">
             <a
-              href="#diagnostico"
+              href="#formulario"
               onClick={() => setOpen(false)}
               className="inline-flex min-h-14 items-center justify-center rounded-full bg-white font-semibold text-brand"
             >

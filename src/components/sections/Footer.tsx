@@ -21,7 +21,7 @@ export function Footer() {
               receita está vazando.
             </p>
           </div>
-          <Button href="#diagnostico" variant="inverse" size="lg" className="shrink-0">
+          <Button href="#formulario" variant="inverse" size="lg" className="shrink-0">
             Quero meu diagnóstico gratuito
           </Button>
         </Container>
@@ -48,13 +48,13 @@ export function Footer() {
               <ul className="mt-4 space-y-1">
                 {NAV_LINKS.map((l) => (
                   <li key={l.href}>
-                    <a href={l.href} className="inline-flex min-h-10 items-center text-ink-soft hover:text-white">
+                    <a href={l.href} className="inline-flex min-h-11 items-center text-ink-soft hover:text-white">
                       {l.label}
                     </a>
                   </li>
                 ))}
                 <li>
-                  <Link href="/politica-de-privacidade" className="inline-flex min-h-10 items-center text-ink-soft hover:text-white">
+                  <Link href="/politica-de-privacidade" className="inline-flex min-h-11 items-center text-ink-soft hover:text-white">
                     Política de Privacidade
                   </Link>
                 </li>
@@ -65,19 +65,19 @@ export function Footer() {
               <p className="font-display text-lg font-bold uppercase tracking-[0.06em] text-white">Fale com a Lone</p>
               <ul className="mt-4 space-y-1">
                 <li>
-                  <a href={whatsappHref()} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-10 items-center gap-3 text-ink-soft hover:text-white">
+                  <a href={whatsappHref()} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-3 text-ink-soft hover:text-white">
                     <WhatsAppIcon className="h-5 w-5 text-success" />
                     {SITE.whatsappDisplay}
                   </a>
                 </li>
                 <li>
-                  <a href={SITE.instagram} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-10 items-center gap-3 text-ink-soft hover:text-white">
+                  <a href={SITE.instagram} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-3 text-ink-soft hover:text-white">
                     <InstagramIcon className="h-5 w-5" />
                     @lonemidia
                   </a>
                 </li>
                 <li>
-                  <a href={`mailto:${SITE.email}`} className="inline-flex min-h-10 items-center gap-3 text-ink-soft hover:text-white">
+                  <a href={`mailto:${SITE.email}`} className="inline-flex min-h-11 items-center gap-3 text-ink-soft hover:text-white">
                     <Mail className="h-5 w-5" aria-hidden="true" />
                     {SITE.email}
                   </a>
@@ -90,14 +90,14 @@ export function Footer() {
                 className="mt-6 inline-flex items-center gap-3 rounded-full border border-white/15 py-1.5 pr-4 pl-1.5 text-sm text-ink-soft transition hover:border-brand hover:text-white"
               >
                 <Image src="/parceiros/ancora.png" alt="" width={28} height={28} className="rounded-full" />
-                CRM parceiro: Âncora CRM
+                Âncora CRM · o CRM do método Lone Growth
               </a>
             </div>
           </div>
 
           <div className="mt-14 flex flex-col gap-4 border-t border-white/10 pt-6 text-sm text-ink-mute sm:flex-row sm:items-center sm:justify-between">
             <p>Lone Mídia © {new Date().getFullYear()}. Todos os direitos reservados.</p>
-            <a href="#inicio" className="inline-flex min-h-10 items-center gap-2 hover:text-white">
+            <a href="#inicio" className="inline-flex min-h-11 items-center gap-2 hover:text-white">
               <ArrowUp className="h-4 w-4" aria-hidden="true" />
               Voltar ao topo
             </a>

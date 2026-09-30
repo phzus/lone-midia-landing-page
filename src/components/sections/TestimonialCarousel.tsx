@@ -156,7 +156,7 @@ export function TestimonialCarousel() {
   };
 
   const navBtn =
-    "absolute top-[calc(50%-1.5rem)] z-20 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-brand text-white shadow-[0_8px_20px_-8px_rgba(0,0,0,0.7)] transition hover:bg-brand-hi sm:grid lg:size-[50px] lg:cursor-pointer lg:hover:scale-110";
+    "absolute top-[calc(50%-1.5rem)] z-20 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-brand text-white shadow-[0_8px_20px_-8px_rgba(0,0,0,0.7)] transition hover:bg-brand-hi lg:size-[50px] lg:cursor-pointer lg:hover:scale-110";
 
   return (
     <div

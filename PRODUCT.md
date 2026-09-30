@@ -67,13 +67,19 @@ anúncio à conversa e a conversa à venda.
   Wanderson (Araruama Tintas), Cristiane (Contele Solar), Matheus (Paradise
   Suplementos), Bruno (Bruno Tintas).
 - Fotos recortadas dos sócios Lucas e Roberto (`public/team/`).
+- Âncora CRM (`~/Developer/lone-crm-3/README.md` e CHANGELOG): WhatsApp-first, com Instagram
+  Direct e Messenger no mesmo lugar, funil, agenda com lembrete e atribuição anúncio → conversa →
+  venda (`ctwa_clid` → Meta CAPI). Em produção desde 08/2026, operado pela Lone para os clientes.
+- Max Contabilidade (Cabo Frio) é cliente da Lone (a Lone produz o feed @max_contabilidade) —
+  sustenta "Contabilidade" na faixa de setores.
 - Entregáveis reais da assessoria (proposta comercial): auditoria de campanhas,
   estrutura de contas Meta e Google, otimização de orçamento, relatórios com leitura
   estratégica, diagnóstico do atendimento, script de WhatsApp, organização do
   pré-venda, quebra de objeções, reuniões estratégicas.
 - **Não existe** (não inventar): métricas por case, prêmios, certificações de
   parceiro Meta/Google, CNPJ no site, sobrenome do Lucas, lista confirmada de
-  cidades com cliente (os pinos do mapa aguardam confirmação).
+  cidades com cliente (os pinos do mapa aguardam confirmação; o site não afirma "N cidades com
+  cliente" até lá).
 
 ## Product Principles
 

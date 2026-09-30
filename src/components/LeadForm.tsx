@@ -15,7 +15,7 @@ import { cn } from "@/lib/cn";
 type FormValues = z.input<typeof leadSchema>;
 
 const inputCls =
-  "min-h-12 w-full rounded-xl border border-white/15 bg-night/60 px-4 py-3 text-ink placeholder:text-ink-mute outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/40";
+  "min-h-12 w-full rounded-xl border border-white/15 bg-night/60 px-4 py-3 text-ink placeholder:text-ink-mute outline-none transition focus:border-brand-ink focus:ring-2 focus:ring-brand-ink/50";
 const labelCls = "mb-1.5 block text-sm font-semibold text-ink";
 const errCls = "mt-1 text-xs text-strike";
 
@@ -294,7 +294,7 @@ export function LeadForm() {
           <Link
             href="/politica-de-privacidade"
             target="_blank"
-            className="text-brand underline underline-offset-2"
+            className="text-brand-ink underline underline-offset-2"
           >
             Política de Privacidade
           </Link>{" "}

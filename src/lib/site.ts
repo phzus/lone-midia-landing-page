@@ -6,7 +6,7 @@ export const SITE = {
   // Domínio de produção: lonemidia.com redireciona para o www (307).
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.lonemidia.com",
   description:
-    "Assessoria de marketing e vendas: tráfego pago, comercial e CRM operando como uma engrenagem só. +R$ 70 milhões gerados para mais de 70 clientes ativos. Diagnóstico gratuito para empresas que faturam acima de R$ 100 mil/mês.",
+    "Assessoria de marketing e vendas: tráfego pago, comercial e CRM operando como uma engrenagem só. +R$ 70 milhões gerados para clientes e +70 clientes ativos. Diagnóstico gratuito para empresas que faturam acima de R$ 100 mil/mês.",
   locale: "pt_BR",
   email: "lonemidiamkt@gmail.com",
   instagram: "https://instagram.com/lonemidia",
