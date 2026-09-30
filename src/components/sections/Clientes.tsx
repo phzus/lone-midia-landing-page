@@ -13,13 +13,13 @@ export function Clientes() {
           <h2 className="display mt-3 text-[clamp(2.4rem,5vw,3.75rem)]">Clientes Lone</h2>
           <div className="fio mx-auto mt-5 max-w-xl" />
           <p className="mt-5 text-lg text-ink-soft">
-            Mais de 70 empresas ativas confiam o anúncio e o comercial à Lone.
-            Algumas delas:
+            Tem loja de piso, tinta, farmácia, oficina, pet shop e academia
+            vendendo mais com a Lone. Algumas das marcas:
           </p>
         </div>
 
         {/* 21 logos: 3 colunas no celular, 7 no desktop — nenhuma linha sobra pela metade. */}
-        <ul className="moldura mt-14 grid grid-cols-3 gap-px overflow-hidden bg-white/10 lg:grid-cols-7">
+        <ul className="mt-14 grid grid-cols-3 gap-px overflow-hidden rounded-[20px] border border-brand/55 bg-brand/25 lg:grid-cols-7">
           {CLIENTES.map((c) => (
             <li key={c.src} className="flex h-24 items-center justify-center bg-night px-3 sm:h-28 sm:px-5">
               <Image
@@ -36,8 +36,8 @@ export function Clientes() {
         </ul>
 
         <div className="mt-16 flex justify-center">
-          <Button href="#formulario" size="lg">
-            Quero meu diagnóstico gratuito
+          <Button href="#resultados" size="lg">
+            Veja o que eles dizem
           </Button>
         </div>
       </Container>

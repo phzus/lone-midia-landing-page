@@ -14,9 +14,10 @@ import { cn } from "@/lib/cn";
 
 type FormValues = z.input<typeof leadSchema>;
 
+// Campos brancos com a pergunta dentro (padrão V4); o rótulo continua existindo para leitor de tela.
 const inputCls =
-  "min-h-12 w-full rounded-xl border border-white/15 bg-night/60 px-4 py-3 text-ink placeholder:text-ink-mute outline-none transition focus:border-brand-ink focus:ring-2 focus:ring-brand-ink/50";
-const labelCls = "mb-1.5 block text-sm font-semibold text-ink";
+  "min-h-12 w-full rounded-md border-2 border-transparent bg-white px-4 py-3 text-night placeholder:text-[#5a6380] outline-none transition focus:border-brand-ink focus:ring-2 focus:ring-brand-ink/40";
+const labelCls = "sr-only";
 const errCls = "mt-1 text-xs text-strike";
 
 function maskPhone(v: string): string {
@@ -122,7 +123,7 @@ export function LeadForm() {
     return (
       <div className="flex flex-col items-center justify-center rounded-2xl border border-success/30 bg-success/5 px-6 py-14 text-center">
         <CheckCircle2 className="h-14 w-14 text-success" aria-hidden="true" />
-        <h3 className="mt-5 display text-3xl text-ink">
+        <h3 className="mt-5 display text-3xl text-white">
           Recebemos seu pedido!
         </h3>
         <p className="mt-3 max-w-sm text-ink-soft">
@@ -134,7 +135,8 @@ export function LeadForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit(onSubmit)} noValidate className="space-y-4">
+    <form onSubmit={handleSubmit(onSubmit)} noValidate className="space-y-3.5">
+      <p className="display pb-2 text-3xl">Peça seu diagnóstico gratuito</p>
       {/* Honeypot — invisível para humanos */}
       <div className="absolute left-[-9999px]" aria-hidden="true">
         <label>
@@ -155,7 +157,7 @@ export function LeadForm() {
         <input
           id="nomeCompleto"
           autoComplete="name"
-          placeholder="Como podemos te chamar?"
+          placeholder="Qual é o seu nome e sobrenome?"
           className={cn(inputCls, errors.nomeCompleto && "border-strike/60")}
           {...register("nomeCompleto")}
         />
@@ -173,7 +175,7 @@ export function LeadForm() {
             id="whatsapp"
             inputMode="tel"
             autoComplete="tel-national"
-            placeholder="(99) 9 9999-9999"
+            placeholder="Seu WhatsApp com DDD"
             className={cn(inputCls, errors.whatsapp && "border-strike/60")}
             {...register("whatsapp", {
               onChange: (e) => {
@@ -192,7 +194,7 @@ export function LeadForm() {
           <input
             id="empresa"
             autoComplete="organization"
-            placeholder="Nome da sua empresa"
+            placeholder="Qual o nome da sua empresa?"
             className={cn(inputCls, errors.empresa && "border-strike/60")}
             {...register("empresa")}
           />
@@ -209,7 +211,7 @@ export function LeadForm() {
           type="email"
           inputMode="email"
           autoComplete="email"
-          placeholder="voce@suaempresa.com.br"
+          placeholder="Qual o seu e-mail corporativo?"
           className={cn(inputCls, errors.emailCorporativo && "border-strike/60")}
           {...register("emailCorporativo")}
         />
@@ -230,10 +232,10 @@ export function LeadForm() {
             {...register("segmento")}
           >
             <option value="" disabled>
-              Seu mercado de atuação
+              Seu segmento
             </option>
             {SEGMENTOS.map((s) => (
-              <option key={s} value={s} className="bg-coal">
+              <option key={s} value={s} className="bg-white text-night">
                 {s}
               </option>
             ))}
@@ -253,10 +255,10 @@ export function LeadForm() {
             {...register("faturamento")}
           >
             <option value="" disabled>
-              Selecione a faixa
+              Faturamento por mês
             </option>
             {FATURAMENTO_FAIXAS.map((f) => (
-              <option key={f.value} value={f.value} className="bg-coal">
+              <option key={f.value} value={f.value} className="bg-white text-night">
                 {f.label}
               </option>
             ))}
@@ -274,7 +276,7 @@ export function LeadForm() {
         <textarea
           id="maiorDesafio"
           rows={3}
-          placeholder="Ex.: leads chegam mas não fecham pelo WhatsApp"
+          placeholder="Qual o seu maior desafio hoje? Ex.: o lead chega e não fecha"
           className={cn(inputCls, "resize-none", errors.maiorDesafio && "border-strike/60")}
           {...register("maiorDesafio")}
         />
@@ -294,7 +296,7 @@ export function LeadForm() {
           <Link
             href="/politica-de-privacidade"
             target="_blank"
-            className="text-brand-ink underline underline-offset-2"
+            className="text-white underline underline-offset-2"
           >
             Política de Privacidade
           </Link>{" "}
@@ -324,14 +326,14 @@ export function LeadForm() {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="inline-flex w-full items-center justify-center gap-2 rounded-full border-b-2 border-brand-deep bg-brand px-7 py-4 text-base font-semibold text-white shadow-[0_10px_24px_-10px_rgba(0,64,255,0.8)] transition hover:bg-brand-hi focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-hi focus-visible:ring-offset-2 focus-visible:ring-offset-coal disabled:cursor-not-allowed disabled:opacity-70"
+        className="inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-md bg-brand px-7 py-4 font-display text-lg font-bold uppercase tracking-[0.06em] text-white shadow-[0_10px_24px_-12px_rgba(31,75,250,0.9)] transition hover:bg-brand-hi focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-panel disabled:cursor-not-allowed disabled:opacity-70"
       >
         {isSubmitting ? (
           <>
             <Loader2 className="h-5 w-5 animate-spin" /> Enviando…
           </>
         ) : (
-          "Agendar meu diagnóstico gratuito"
+          "Quero meu diagnóstico gratuito"
         )}
       </button>
 

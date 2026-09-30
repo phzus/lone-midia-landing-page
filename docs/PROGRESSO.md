@@ -1,5 +1,20 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-09-30 (tarde) — v3: repaginação total, sem foto, azul das artes ✅
+O Roberto reprovou a v2: "repaginar total", sem foto nenhuma, nada do site antigo; mandou as
+artes do Instagram como referência do azul. Decisão em [ADR 0008](adr/0008-v3-sem-foto-azul-das-artes.md).
+- **Cor:** medida com PIL em duas artes do @lonemidia → royal `#1F4BFA`, marinho `#031248`.
+  Fundo passou de preto para marinho; tarja branca e caixa azul copiadas das artes.
+- **Saiu:** fotos dos sócios (e `public/team`, `public/hero`, `public/icons`, `public/misc`),
+  "Lone Growth", mote, chamada "O mercado não espera", "+100%" (número do site antigo),
+  seções Método/Âncora/Entregáveis. **Ficou do antigo:** só os vídeos de depoimento.
+- **Entrou:** topo só tipografia; soluções em abas com 4 cartões de exemplo rotulados
+  (relatório, calendário, conversa de WhatsApp, jornada no Âncora); formulário com campos
+  brancos; "+200 clientes atendidos" (arte fixada no Instagram); og.jpg sem foto.
+- Mantidos por serem pedido dele via V4 (não do site antigo): parede de clientes e mapa.
+- **Armadilha:** o dev server não recarregou o `globals.css` novo (body ainda `#09090b`);
+  só reiniciando. Conferir `getComputedStyle(document.body).backgroundColor` depois de trocar token.
+
 ## 2026-09-30 — Redesign v2 no padrão V4 (branch `redesign-v4`, prévia) ✅
 Pedido do Roberto: site "feio e mal construído"; espelhar a V4 Company (parede de clientes, números
 com mapa, cor da marca com força), mapa só da Região dos Lagos, +R$ 70 mi e +70 clientes ativos,

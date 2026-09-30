@@ -6,10 +6,10 @@ export const SITE = {
   // Domínio de produção: lonemidia.com redireciona para o www (307).
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.lonemidia.com",
   description:
-    "Assessoria de marketing e vendas: tráfego pago, comercial e CRM operando como uma engrenagem só. +R$ 70 milhões gerados para clientes e +70 clientes ativos. Diagnóstico gratuito para empresas que faturam acima de R$ 100 mil/mês.",
+    "Assessoria de marketing e vendas na Região dos Lagos: tráfego pago, conteúdo, comercial e CRM operados pelo mesmo time. Mais de R$ 70 milhões em faturamento gerado para clientes. Peça seu diagnóstico gratuito.",
   locale: "pt_BR",
   email: "lonemidiamkt@gmail.com",
-  instagram: "https://instagram.com/lonemidia",
+  instagram: "https://www.instagram.com/lonemidia/", // perfil verificado, conferido em 30/09/2026
   // Número oficial da Lone (E.164 sem +) — o mesmo que recebe o handoff da prospecção no lone-os.
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "5522981530700",
   whatsappDisplay: "(22) 98153-0700",
@@ -27,9 +27,8 @@ export function whatsappHref(
 }
 
 export const NAV_LINKS = [
+  { label: "Soluções", href: "#solucoes" },
   { label: "Clientes", href: "#clientes" },
-  { label: "Método", href: "#metodo" },
-  { label: "Âncora CRM", href: "#ancora" },
   { label: "Resultados", href: "#resultados" },
   { label: "Dúvidas", href: "#duvidas" },
 ] as const;

@@ -1,25 +1,28 @@
 @import "tailwindcss";
 
 /* ============================================================
-   Lone Mídia — design system v2 (set/2026). Tokens e regras em
-   docs/DESIGN.md. Azul da marca como cor comprometida.
+   Lone Mídia — design system v3 (30/09/2026). Cores medidas nas
+   artes do Instagram @lonemidia. Regras em docs/DESIGN.md.
    ============================================================ */
 @theme {
-  --color-night: #09090b;
-  --color-coal: #101116;
-  --color-panel: #0b0f24;
+  /* Fundos: o azul-marinho das artes, não preto. */
+  --color-night: #020a26;
+  --color-coal: #04113a;
+  --color-panel: #071a52;
+  --color-navy: #031248; /* base das artes */
 
-  --color-brand: #0040ff;
-  --color-brand-hi: #2e62ff;
-  --color-brand-ink: #7a98ff; /* azul para texto pequeno sobre preto (7,4:1) */
-  --color-brand-deep: #001a80;
-  --color-on-brand-soft: #dce4ff; /* secundário sobre o azul (5,2:1) */
+  /* Azul royal das artes (títulos e caixas de destaque). */
+  --color-brand: #1f4bfa;
+  --color-brand-hi: #3a63ff; /* hover; destaque em título sobre coal/panel */
+  --color-brand-ink: #7f9cff; /* azul para texto pequeno sobre o marinho (7,5:1) */
+  --color-brand-deep: #0a2bc2; /* borda inferior do botão azul */
+  --color-on-brand-soft: #e6ecff; /* secundário sobre o royal (5,2:1) */
 
   --color-ink: #ffffff;
-  --color-ink-soft: #b4b8c2;
-  --color-ink-mute: #7c808b;
+  --color-ink-soft: #b8c3e6;
+  --color-ink-mute: #8391bd;
 
-  --color-strike: #ff5a5a;
+  --color-strike: #ff6b6b;
   --color-success: #3dd68c;
 
   --font-sans: var(--font-barlow), "Helvetica Neue", Arial, system-ui, sans-serif;
@@ -48,7 +51,7 @@ body {
 }
 
 @layer components {
-  /* Títulos: grotesca condensada, caixa alta, pesada. */
+  /* Títulos: condensada, caixa alta, pesada — a letra das artes. */
   .display {
     font-family: var(--font-display);
     font-weight: 800;
@@ -58,26 +61,47 @@ body {
     text-wrap: balance;
   }
 
-  /* O único rótulo recorrente — só em seção que abre capítulo. */
   .kicker {
     font-family: var(--font-display);
     font-weight: 700;
-    font-size: 0.95rem;
-    letter-spacing: 0.08em;
+    font-size: 1rem;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--color-brand-ink);
   }
 
-  /* Fio sob o título das seções de prova (herança da V4). */
+  /* Tarja branca com a palavra em azul ("CONTRATAR" nas artes fixadas). */
+  .tarja {
+    display: inline-block;
+    background: #ffffff;
+    color: var(--color-brand);
+    padding: 0.04em 0.18em 0;
+    line-height: 0.92;
+  }
+
+  /* Caixa azul com texto branco embaixo do título (legenda das artes). */
+  .caixa {
+    background: var(--color-brand);
+    color: #ffffff;
+    border-radius: 6px;
+  }
+
+  /* Luz das artes: o royal acendendo do topo sobre o marinho. */
+  .luz {
+    background:
+      radial-gradient(75% 55% at 50% 0%, rgb(31 75 250 / 0.55), transparent 72%),
+      linear-gradient(180deg, var(--color-navy), var(--color-night) 85%);
+  }
+
   .fio {
     height: 1px;
     background: linear-gradient(90deg, transparent, var(--color-brand) 30%, var(--color-brand) 70%, transparent);
   }
 
-  /* Moldura: 1px azul sobre painel com tinta azul. */
+  /* Painel: marinho com borda royal de 1px (o cartão de borda vermelha da V4, em azul). */
   .moldura {
-    background-color: var(--color-panel);
-    border: 1px solid rgb(0 64 255 / 0.45);
+    background: linear-gradient(180deg, var(--color-panel), var(--color-coal));
+    border: 1px solid rgb(31 75 250 / 0.55);
     border-radius: 20px;
   }
 }

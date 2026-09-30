@@ -13,26 +13,24 @@ bun run lint
 Variáveis: copie `.env.example` → `.env.local`. Sem elas, integrações (n8n/Pixel/Turnstile) ficam inertes (degradam).
 
 ## Páginas
-- `/` — landing single-page (âncoras: `#inicio`, `#clientes`, `#regiao`, `#metodo`, `#ancora`, `#resultados`, `#assessoria`, `#diagnostico`, `#duvidas`)
+- `/` — landing single-page (âncoras: `#inicio`, `#solucoes`, `#diagnostico`/`#formulario`, `#clientes`, `#regiao`, `#resultados`, `#duvidas`)
 - `/politica-de-privacidade` — LGPD
 - `/api/lead` — route handler (POST captura; GET diz quais destinos estão configurados)
 - `/sitemap.xml`, `/robots.txt` — SEO; `/og.jpg` — imagem de compartilhamento
 
-## Estrutura da landing (ordem) → componente
+## Estrutura da landing (v3, ordem da V4) → componente
 | # | Seção | Arquivo |
 |---|-------|---------|
-| 1 | Barra azul fixa (logo, menu, WhatsApp, CTA) | `src/components/sections/Header.tsx` |
-| 2 | Hero: tese + sócios recortados no palco azul | `Hero.tsx` |
-| 3 | Faixa azul de setores (marquee) | `SetoresFaixa.tsx` |
-| 4 | Parede de clientes (21 logos brancos) | `Clientes.tsx` |
-| 5 | Números + mapa da Região dos Lagos | `RegiaoLagos.tsx` + `MapaLagos.tsx` + `ui/Contador.tsx` |
-| 6 | Método Lone Growth (4 passos) | `Metodo.tsx` |
-| 7 | Âncora CRM (seção azul + jornada do lead ilustrada) | `Ancora.tsx` |
+| 1 | Barra royal fixa (logo, menu, WhatsApp, "Contrate a Lone") | `src/components/sections/Header.tsx` |
+| 2 | Topo só tipografia: "Marketing que / vira venda" | `Hero.tsx` |
+| 3 | Soluções em abas (Mídia, Conteúdo, Vendas, CRM) + cartões de exemplo | `Solucoes.tsx` + `Demos.tsx` |
+| 4 | Formulário: "Dar o próximo passo leva menos de um minuto" | `Diagnostico.tsx` + `src/components/LeadForm.tsx` |
+| 5 | Parede de clientes (21 logos brancos) | `Clientes.tsx` |
+| 6 | Setores (marquee royal) | `SetoresFaixa.tsx` |
+| 7 | Números + mapa da Região dos Lagos | `RegiaoLagos.tsx` + `MapaLagos.tsx` + `ui/Contador.tsx` |
 | 8 | Depoimentos em vídeo | `Resultados.tsx` + `TestimonialCarousel.tsx` |
-| 9 | O que entra na assessoria | `Entregaveis.tsx` |
-| 10 | Formulário de diagnóstico | `Diagnostico.tsx` + `src/components/LeadForm.tsx` |
-| 11 | Perguntas frequentes (+ JSON-LD FAQPage) | `Duvidas.tsx` |
-| 12 | Faixa final azul + rodapé | `Footer.tsx` |
+| 9 | Perguntas frequentes (+ JSON-LD FAQPage) | `Duvidas.tsx` |
+| 10 | Faixa final royal + rodapé | `Footer.tsx` |
 
 Conteúdo (números com fonte, cidades, logos, passos, entregáveis, FAQ): `src/lib/content.ts`.
 Mapa: `src/lib/mapa-lagos.ts`, gerado por `scripts/gera-mapa.py` (ver `docs/MAPA.md`).
@@ -58,7 +56,7 @@ src/
     └── lead-schema.ts · icp.ts · evolution.ts · sheets.ts · pixel.ts · consent.ts
 public/
 ├── clientes/                   # logos brancos (gerados de public/logos/)
-├── parceiros/ancora.png · team/ · depoimentos/ · brand/ · og.jpg
+├── parceiros/ancora.png · depoimentos/ · brand/ · logos/ (originais) · og.jpg
 scripts/gera-mapa.py
 ```
 

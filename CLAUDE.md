@@ -4,7 +4,7 @@ Landing page de um cliente da **Lone Mídia**. O site anterior do cliente **saiu
 esta é uma reconstrução **do zero**, com foco em **SEO, performance, conversão, segurança e
 boas práticas**. O design já existe (fonte a registrar em [docs/DESIGN.md](docs/DESIGN.md)).
 
-> ✅ Estado (30/09/2026): **redesign v2 no padrão V4** na branch `redesign-v4`, em prévia aguardando o OK do
+> ✅ Estado (30/09/2026): **redesign v3 (padrão V4, sem foto, azul das artes do Instagram)** na branch `redesign-v4`, em prévia aguardando o OK do
 > Roberto. Produto em [PRODUCT.md](PRODUCT.md), design em [docs/DESIGN.md](docs/DESIGN.md), pendências em
 > [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md). Rodar em `~/dev/lone-midia-site` — nunca no Desktop (iCloud).
 > Escopo em [docs/PRD.md](docs/PRD.md) · estrutura/arquivos em [docs/PROJETO.md](docs/PROJETO.md) · pendências em [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md).

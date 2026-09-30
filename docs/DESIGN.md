@@ -1,110 +1,82 @@
-# Design — Lone Mídia (v2, set/2026)
+# Design — Lone Mídia (v3, 30/09/2026)
 
-> Substitui a direção "noir cinematográfico" (junho/2026). Motivo: o Roberto achou o
-> site "feio e mal construído" e pediu para espelhar o **site da V4 Company**
-> (30/09/2026): parede de clientes, números com mapa e a cor da marca usada com força.
-> A direção antiga (vidro, grain, glow, preço embaralhado) fica como anti-referência.
+> v1 (junho) era "noir cinematográfico"; v2 (manhã de 30/09) era preto + azul elétrico
+> com as fotos dos sócios. O Roberto reprovou a v2: **"repaginar total, sem foto nenhuma,
+> nada do site antigo"** e mandou as artes do Instagram @lonemidia como referência do azul
+> ("essa cor das artes"). A v3 é isso. Referência de estrutura continua sendo a V4 Company.
 
 ## Contrato da direção
 
-- **TESE:** a Lone é venda, não "presença digital". A página prova isso com número,
-  logo e vídeo de cliente antes de pedir qualquer coisa, e recusa o padrão de agência
-  (fundo escuro com brilho azul, cartão de vidro, frase motivacional).
-- **MUNDO:** preto quase puro, **azul Lone #0040FF como cor comprometida** (barra do
-  topo, faixa de setores, seção inteira do Âncora, botões, palavra de destaque,
-  pinos do mapa). Títulos em grotesca condensada, caixa alta, pesada (Barlow
-  Condensed 800); corpo em Barlow. Molduras retas de 1px azul, cantos de 20px.
-- **HISTÓRIA:** o visitante entende "tráfego que vira caixa", vê os sócios, vê 21
-  marcas locais, vê R$ 70 mi e a Região dos Lagos coberta de pinos, entende que
-  anúncio + comercial + CRM é uma engrenagem só, ouve cliente real e pede o
-  diagnóstico.
-- **PRIMEIRA DOBRA:** barra azul fixa com logo, menu e botão branco; à esquerda
-  título gigante condensado com "CAIXA" em azul, subtítulo, dois botões e a linha
-  de corte (R$ 100 mil/mês); à direita os dois sócios recortados saindo de cima de
-  um bloco azul (que em ≥ 1024px sangra até a borda direita e forma uma região única com a faixa
-  de setores), com duas provas brancas (+R$ 70 mi, +70 clientes) presas ao bloco.
-- **FORMA:** o cânone da categoria, escolhido pelo cliente (V4 como régua de
-  acabamento), executado com a identidade da Lone. Momento próprio: o mapa da
-  Região dos Lagos desenhado com a malha do IBGE e a Lagoa de Araruama.
+- **TESE:** a Lone é venda. A página fala em tipografia e prova (logos, números, mapa,
+  vídeo de cliente), nunca em foto de gente posando.
+- **MUNDO:** o das artes da Lone — azul-marinho com luz royal acendendo do topo, títulos
+  em condensada caixa alta, **tarja branca com a palavra em azul** e **caixa azul com texto
+  branco** embaixo do título. Estrutura da V4: barra de cor no topo, soluções em abas,
+  "dar o próximo passo leva menos de um minuto", parede de clientes, setores, números com
+  seta + mapa, FAQ.
+- **HISTÓRIA:** "Marketing que vira venda" → as quatro frentes funcionando (exemplos
+  rotulados) → pedido de diagnóstico → quem já vende (logos, segmentos, R$ 70 mi, mapa,
+  vídeos) → dúvidas → "Contrate a Lone".
+- **PRIMEIRA DOBRA:** barra royal com logo, menu e "Contrate a Lone" (branco). Centro:
+  kicker, "MARKETING QUE" em branco e "VIRA VENDA" em azul numa tarja branca, caixa azul
+  com a frase de prova, dois botões. Ao fundo, palavras do serviço em azul sobre azul.
+- **FORMA:** o cânone da categoria (V4) vestido com o material das artes da própria Lone.
 
-## Cor
+## Cor (medida nas artes do Instagram)
 
-Estratégia **comprometida**: o azul ocupa regiões inteiras (barra do topo, faixa de
-setores, seção do Âncora, faixa final), não só acentos.
+Medição com PIL em duas artes de 01/2026: títulos e caixas `#1E46FA`–`#2853FF`; faixa
+inferior `#02134A`/`#031248`.
 
 | Token | Hex | Papel | Contraste |
 |---|---|---|---|
-| `--color-night` | `#09090B` | fundo global | — |
-| `--color-coal` | `#101116` | seção alternada, painel | — |
-| `--color-panel` | `#0B0F24` | painel com tinta azul (cartões do método, formulário) | — |
-| `--color-brand` | `#0040FF` | azul da marca: superfícies, botões, pinos, display ≥ 24px | branco sobre ele 6,6:1 · ele sobre o preto 3,0:1 (só display) |
-| `--color-brand-hi` | `#2E62FF` | hover do botão azul; palavra de destaque sobre `coal` | 3,9:1 sobre coal |
-| `--color-brand-ink` | `#7A98FF` | azul para **texto pequeno** sobre preto | 7,4:1 |
-| `--color-brand-deep` | `#001A80` | sombra/borda inferior do botão azul, fundo de chip no azul | — |
-| `--color-ink` | `#FFFFFF` | texto principal | 19,9:1 |
-| `--color-ink-soft` | `#B4B8C2` | parágrafo | 10:1 |
-| `--color-ink-mute` | `#7C808B` | legenda, rótulo | 5,0:1 |
-| `--color-on-brand-soft` | `#DCE4FF` | texto secundário sobre o azul (tinta do próprio azul, nunca cinza) | 5,2:1 |
-| `--color-strike` | `#FF5A5A` | erro de formulário | — |
-| `--color-success` | `#3DD68C` | sucesso do formulário | — |
+| `--color-night` | `#020A26` | fundo global (marinho quase preto) | — |
+| `--color-coal` | `#04113A` | seção alternada | — |
+| `--color-panel` | `#071A52` | topo do degradê dos painéis | — |
+| `--color-navy` | `#031248` | base das artes; água do mapa; fundo da `.luz` | — |
+| `--color-brand` | `#1F4BFA` | royal das artes: barra, botões, caixas, tarja, pinos | branco sobre ele 6,1:1 · ele sobre branco 6,1:1 · sobre o marinho 3,2:1 (só display) |
+| `--color-brand-hi` | `#3A63FF` | hover; palavra de destaque em título sobre `coal`/painel | 3,9:1 sobre coal |
+| `--color-brand-ink` | `#7F9CFF` | azul para texto pequeno sobre o marinho | 7,5:1 |
+| `--color-brand-deep` | `#0A2BC2` | reserva (sombra do royal) | — |
+| `--color-on-brand-soft` | `#E6ECFF` | texto secundário sobre o royal | 5,2:1 |
+| `--color-ink` | `#FFFFFF` | texto principal | 19,6:1 |
+| `--color-ink-soft` | `#B8C3E6` | parágrafo (cinza tingido de azul) | 11:1 |
+| `--color-ink-mute` | `#8391BD` | legenda | 6,3:1 |
 
-Regras: azul puro nunca em texto menor que 24px sobre preto (use `brand-ink`). Sobre `coal`
-(#101116) o azul puro cai para 2,85:1 — palavra de destaque em título usa `brand-hi` (#2E62FF,
-3,9:1). Link pequeno sobre painel usa `brand-ink`. Foco de campo: `brand-ink`.
-Fios e divisores: `white/10` (utilitário do Tailwind, sem token próprio).
-Verde só no ícone de WhatsApp e no sucesso do formulário.
+Regras: royal em texto só em título ≥ 24px sobre o marinho, ou em qualquer tamanho sobre
+branco (tarja, cartões de exemplo). Verde só no ícone de WhatsApp e no sucesso do formulário.
 
 ## Tipografia
 
-- **Display:** Barlow Condensed 700/800, caixa alta, `line-height .9–1`,
-  tracking `-0.01em` (condensada não aceita tracking muito negativo). Escala:
-  hero `clamp(3.4rem, 9.5vw, 6rem)`; H2 `clamp(2.4rem, 5vw, 3.75rem)`; número
-  principal `clamp(3.5rem, 9vw, 6rem)`, demais `clamp(2.4rem, 6vw, 4.25rem)`,
-  sempre `whitespace-nowrap`.
-- **Corpo:** Barlow 400/500/600, 16–19px, `line-height 1.6`, medida ≤ 65ch.
-- As duas via `next/font/google` (baixadas no build, servidas pelo próprio site,
-  sem requisição ao Google em runtime). A Helvetica Now Display do briefing antigo
-  nunca chegou (licença); se chegar, entra no lugar da Barlow do corpo.
-- Um único rótulo recorrente: o **kicker azul** em caixa alta pequena só nas seções
-  que abrem um capítulo (hero, método, diagnóstico). Clientes abre com o ícone de
-  pessoas + título + fio, como na V4; o Âncora abre com o próprio logo.
+Barlow Condensed 800 (títulos, botões, abas, números) + Barlow 400–700 (corpo), via
+`next/font/google`. Hero `clamp(3.6rem, 11vw, 8.5rem)`, H2 `clamp(2.4rem, 5vw, 3.75rem)`,
+número principal `clamp(3.5rem, 9vw, 6rem)`. Botões em caixa alta com tracking `0.06em`.
 
 ## Componentes
 
-- **Botão primário:** pílula azul `#0040FF`, texto branco 600, borda inferior
-  `brand-deep`, sombra com deslocamento; hover `brand-hi`. Sobre o azul, o botão
-  inverte (branco com texto azul).
-- **Botão secundário:** contorno branco 1px, texto branco.
-- **Moldura:** 1px `rgba(0,64,255,.45)` sobre `panel`, raio 20px (ecoa os cartões
-  de borda vermelha da V4). Nada de vidro/blur decorativo.
-- **Seta de prova:** ícone ↗ azul diante de cada número (assinatura da V4 traduzida).
-- **Divisor de seção:** fio de 1px com degradê transparente → azul → transparente
-  sob o título da parede de clientes.
-- **Grade emoldurada:** `.moldura` + `gap-px` + `bg-white/10` com células no fundo da
-  seção — usada no método (4 passos) e na parede de clientes (21 logos em 3×7 / 7×3,
-  sem linha pela metade).
-- **Pino do mapa:** gota azul com borda branca e número da cidade; no celular cresce
-  1,5× e a legenda numerada fica embaixo do mapa.
-- **CTA único:** os botões de ação dizem "Quero meu diagnóstico gratuito" (no topo,
-  a versão curta "Diagnóstico gratuito") e levam a `#formulario` — o próprio
-  formulário, não o topo da seção, que no celular fica 760px acima do 1º campo.
-
-## Movimento
-
-Um gesto: elementos já visíveis por padrão; o mapa acende os pinos em sequência
-quando entra na tela, e os números contam uma vez. Marquee lento na faixa de
-setores. Nada some ao carregar sem JS. `prefers-reduced-motion` desliga tudo.
+- **`.tarja`** — fundo branco, texto royal, em título (hero e "menos de um minuto").
+- **`.caixa`** — fundo royal, texto branco, raio 6px, logo abaixo do título do hero.
+- **`.luz`** — radial royal no topo sobre degradê marinho → night (hero e formulário).
+- **`.moldura`** — degradê panel → coal com borda royal 1px, raio 20px (soluções, formulário).
+- **Botão** — retangular (raio 6px), caixa alta condensada; primário royal, contorno
+  branco 35%, inverso branco com texto royal.
+- **Abas de soluções** — 4 abas com ícone (Mídia, Conteúdo, Vendas, CRM), sublinhado royal
+  na ativa, setas do teclado navegam.
+- **Cartão de exemplo** — branco, título condensado, selo "Exemplo"; é o que ocupa o lugar
+  de foto em cada solução (relatório, calendário, conversa, jornada no Âncora).
+- **Parede de clientes** — 21 logos brancos em 3×7 / 7×3, grade com fios royal.
+- **Mapa** — terra branca com espessura, Lagoa de Araruama em `navy`, pinos royal numerados.
 
 ## Imagem
 
-- Sócios: PNG recortado (`public/team/`), sempre inteiro, sem filtro.
-- Logos de clientes: versão branca gerada de `public/logos/` para
-  `public/clientes/` (alfa a partir da luminância; ver `docs/PROGRESSO.md`).
-- Mapa: SVG gerado da malha do IBGE + Lagoa de Araruama (OSM) —
-  `scripts/gera-mapa.py` → `src/lib/mapa-lagos.ts`.
+**Nenhuma foto de pessoa no site** (decisão do Roberto, 30/09/2026). Única exceção: os
+vídeos de depoimento dos clientes, que ele mandou manter. `og.jpg` é só tipografia.
+
+## Movimento
+
+Faixa de setores em marquee; pinos do mapa entram em sequência; números contam uma vez.
+Tudo visível sem JS; `prefers-reduced-motion` desliga.
 
 ## Proibido aqui
 
-Vidro/blur decorativo, grain, glow sem deslocamento, texto em degradê, preço
-embaralhado, cartões iguais de ícone+título+texto como estrutura da página,
-número sem fonte.
+Foto de pessoa, vidro/blur, grain, preto puro como fundo (o fundo é marinho), texto em
+degradê, botão em pílula, número sem fonte, frase do site antigo.

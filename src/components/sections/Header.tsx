@@ -32,7 +32,7 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 bg-brand shadow-[0_6px_18px_-10px_rgba(0,0,0,0.7)]">
+    <header className="sticky top-0 z-50 bg-brand shadow-[0_6px_18px_-10px_rgba(2,10,38,0.9)]">
       <div ref={barraRef} className="mx-auto flex h-(--header-h) max-w-7xl items-center justify-between gap-4 px-4 sm:px-8">
         <a href="#inicio" className="shrink-0" aria-label="Lone Mídia — início">
           <Image
@@ -66,16 +66,15 @@ export function Header() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`WhatsApp da Lone: ${SITE.whatsappDisplay}`}
-            className="hidden h-11 w-11 items-center justify-center rounded-full border border-white/35 text-white transition hover:border-white hover:bg-white/10 sm:flex"
+            className="hidden h-11 w-11 items-center justify-center rounded-md border border-white/35 text-white transition hover:border-white hover:bg-white/10 sm:flex"
           >
             <WhatsAppIcon className="h-5 w-5" />
           </a>
           <a
             href="#formulario"
-            className="inline-flex min-h-11 items-center rounded-full bg-white px-4 text-sm font-semibold text-brand transition hover:bg-[#eef2ff] sm:px-5"
+            className="inline-flex min-h-11 items-center rounded-md bg-white px-4 font-display text-[0.95rem] font-bold uppercase tracking-[0.06em] text-brand transition hover:bg-[#eef2ff] sm:px-5"
           >
-            <span className="sm:hidden">Diagnóstico</span>
-            <span className="hidden sm:inline">Diagnóstico gratuito</span>
+            Contrate a Lone
           </a>
           <button
             ref={abrirRef}
@@ -134,15 +133,15 @@ export function Header() {
             <a
               href="#formulario"
               onClick={() => setOpen(false)}
-              className="inline-flex min-h-14 items-center justify-center rounded-full bg-white font-semibold text-brand"
+              className="inline-flex min-h-14 items-center justify-center rounded-md bg-white font-display text-lg font-bold uppercase tracking-[0.06em] text-brand"
             >
-              Quero meu diagnóstico gratuito
+              Contrate a Lone
             </a>
             <a
               href={whatsappHref()}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-14 items-center justify-center gap-2 rounded-full border border-white/40 font-semibold text-white"
+              className="inline-flex min-h-14 items-center justify-center gap-2 rounded-md border border-white/40 font-semibold text-white"
             >
               <WhatsAppIcon className="h-5 w-5" />
               {SITE.whatsappDisplay}

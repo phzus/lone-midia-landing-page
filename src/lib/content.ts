@@ -1,10 +1,11 @@
-// Conteúdo da landing. Todo número aqui tem fonte (ver PRODUCT.md > Evidence on Hand);
+// Conteúdo da landing (v3, 30/09/2026). Todo número tem fonte (ver PRODUCT.md > Evidence on Hand);
 // o que ainda não foi confirmado está marcado com CONFIRMAR e listado em docs/OPEN-QUESTIONS.md.
 
 export const NUMEROS = [
-  { valor: 70, prefixo: "+", sufixo: "", rotulo: "clientes ativos", fonte: "Roberto, 30/09/2026" },
   { valor: 70, prefixo: "R$ ", sufixo: " mi", rotulo: "de faturamento gerado para clientes", fonte: "Roberto, 30/09/2026" },
-  { valor: 100, prefixo: "+", sufixo: "%", rotulo: "de crescimento médio nos cases que acompanhamos", fonte: "briefing, jun/2026" },
+  { valor: 200, prefixo: "+", sufixo: "", rotulo: "clientes atendidos", fonte: "arte fixada no Instagram @lonemidia" },
+  // CONFIRMAR: o Roberto disse +70 (30/09); a bio do Instagram diz "+80 empresas ativas".
+  { valor: 70, prefixo: "+", sufixo: "", rotulo: "clientes ativos hoje", fonte: "Roberto, 30/09/2026" },
 ] as const;
 
 // Sedes da Região dos Lagos (ids do IBGE, iguais aos de src/lib/mapa-lagos.ts).
@@ -28,7 +29,7 @@ export const SETORES = [
   "Pisos e revestimentos",
   "Madeireiras",
   "Pet shop e veterinária",
-  "Saúde e estética",
+  "Estética",
   "Farmácia",
   "Academia",
   "Suplementos",
@@ -40,7 +41,7 @@ export const SETORES = [
   "Contabilidade",
 ] as const;
 
-// Versões brancas geradas de public/logos/ (ver docs/PROGRESSO.md, 30/09/2026).
+// Versões brancas geradas de public/logos/ (scripts/logos-brancos.py).
 // w/h: tamanho de exibição que equilibra a área visual de cada marca.
 export const CLIENTES = [
   { nome: "Império dos Pisos", src: "/clientes/05.png", w: 122, h: 46 },
@@ -66,34 +67,88 @@ export const CLIENTES = [
   { nome: "Atlas", src: "/clientes/19.png", w: 64, h: 64 },
 ] as const;
 
-export const PASSOS = [
+export type Demo = "relatorio" | "calendario" | "conversa" | "jornada";
+
+// As quatro frentes que a Lone opera. Entregáveis: proposta comercial (docs/BRIEFING-CLIENTE.md),
+// rotina do lone-os (relatório semanal, reunião mensal, datas comemorativas) e README do Âncora.
+export const SOLUCOES = [
   {
-    titulo: "Captação segmentada",
+    id: "midia",
+    aba: "Mídia",
+    titulo: "Tráfego pago que traz cliente, não curtida",
     texto:
-      "Anúncio no Meta e no Google mirado em quem tem perfil e bolso pra comprar de você, não em curioso que infla métrica.",
+      "Anúncio no Meta e no Google mirado em quem tem perfil e bolso pra comprar de você. Cada real investido entra com meta de venda.",
+    itens: [
+      "Auditoria das campanhas que você já roda",
+      "Estrutura de contas no Meta e no Google",
+      "Otimização contínua do orçamento",
+      "Relatório toda semana no seu WhatsApp",
+    ],
+    demo: "relatorio",
   },
   {
-    titulo: "Qualificação no Âncora",
+    id: "conteudo",
+    aba: "Conteúdo",
+    titulo: "Instagram pronto pra quem chega do anúncio",
     texto:
-      "Todo lead cai no Âncora CRM com o anúncio de origem. A gente filtra antes de chegar no seu vendedor.",
-    ancora: true,
+      "Antes de chamar no WhatsApp, o cliente olha o seu perfil. O nosso time de social e design deixa ele pronto pra vender.",
+    itens: [
+      "Planejamento de conteúdo do mês",
+      "Artes e legendas feitas pelo nosso time de design",
+      "Datas comemorativas do seu ramo na pauta",
+      "Reunião mensal de alinhamento",
+    ],
+    demo: "calendario",
   },
   {
-    titulo: "Conversão no WhatsApp",
+    id: "vendas",
+    aba: "Vendas",
+    titulo: "Atendimento que fecha no WhatsApp",
     texto:
-      "Script, pré-venda e quebra de objeções organizados pra encurtar o caminho entre o clique e o caixa.",
+      "Lead bom mal atendido vira lead perdido. A gente organiza o seu comercial pra responder rápido e conduzir até o fechamento.",
+    itens: [
+      "Diagnóstico do seu atendimento",
+      "Script de vendas pelo WhatsApp",
+      "Pré-venda organizado",
+      "Quebra de objeções com o seu time",
+    ],
+    demo: "conversa",
   },
   {
-    titulo: "Escala previsível",
+    id: "crm",
+    aba: "CRM",
+    titulo: "Âncora CRM: nenhum lead se perde",
     texto:
-      "Com as três girando, a verba sobe sabendo quanto volta. Crescer deixa de ser aposta e vira processo.",
+      "Todo lead que o anúncio gera cai no Âncora com a campanha de origem. Você passa a ver qual anúncio vende, não só qual anúncio dá clique.",
+    itens: [
+      "WhatsApp, Instagram Direct e Messenger numa caixa só",
+      "Funil de vendas com cada conversa no estágio certo",
+      "Agenda com lembrete de reunião",
+      "Venda ligada ao anúncio que trouxe o cliente",
+    ],
+    demo: "jornada",
   },
+] as const satisfies ReadonlyArray<{
+  id: string;
+  aba: string;
+  titulo: string;
+  texto: string;
+  itens: readonly string[];
+  demo: Demo;
+}>;
+
+// EXEMPLOS (dados fictícios, rotulados na tela) que mostram cada frente funcionando.
+export const RELATORIO_EXEMPLO = [
+  { campanha: "Oferta de inverno", leads: 38, custo: "R$ 21,40" },
+  { campanha: "Remarketing", leads: 12, custo: "R$ 14,90" },
+  { campanha: "Google · pesquisa", leads: 19, custo: "R$ 27,10" },
 ] as const;
 
-export const ANCORA_PONTOS = [
-  "WhatsApp, Instagram Direct e Messenger numa caixa só",
-  "Funil de vendas com cada conversa no estágio certo",
-  "Cada venda ligada ao anúncio que trouxe o cliente",
+export const CONVERSA_EXEMPLO = [
+  { de: "lead", texto: "Oi! Vi o anúncio. Quanto tá o porcelanato?" },
+  { de: "loja", texto: "Oi, Carla! Pra te passar o valor certinho: é pra qual ambiente e mais ou menos quantos m²?" },
+  { de: "lead", texto: "Sala, uns 30 m²" },
+  { de: "loja", texto: "Perfeito. Separei 2 opções que ficam lindas em sala. Te mando as fotos com o total já calculado pros 30 m²?" },
 ] as const;
 
 // ILUSTRAÇÃO (dados fictícios, rotulados na tela): o caminho de um lead dentro do Âncora.
@@ -103,37 +158,6 @@ export const JORNADA_LEAD = [
   { hora: "09:31", evento: "Qualificado pelo time", detalhe: "Perfil e faturamento conferidos" },
   { hora: "Dia 2", evento: "Reunião marcada", detalhe: "Na agenda do Âncora, com lembrete" },
   { hora: "Dia 4", evento: "Venda fechada · R$ 4.800", detalhe: "Atribuída à “Oferta de inverno”", venda: true },
-] as const;
-
-// Da proposta comercial real (docs/BRIEFING-CLIENTE.md > Oferta real).
-export const ENTREGAVEIS = [
-  {
-    frente: "Anúncio",
-    itens: [
-      "Auditoria das campanhas que você já roda",
-      "Estrutura de contas no Meta e no Google",
-      "Otimização do orçamento de mídia",
-      "Relatório com leitura estratégica: lucro, não curtida",
-    ],
-  },
-  {
-    frente: "Comercial",
-    itens: [
-      "Diagnóstico do seu atendimento",
-      "Script de vendas pelo WhatsApp",
-      "Pré-venda organizado",
-      "Quebra de objeções e reuniões estratégicas",
-    ],
-  },
-  {
-    frente: "CRM",
-    itens: [
-      "Âncora CRM operado pela Lone",
-      "WhatsApp, Direct e Messenger no mesmo lugar",
-      "Funil com cada lead no estágio certo",
-      "Venda atribuída ao anúncio de origem",
-    ],
-  },
 ] as const;
 
 // Vídeos de depoimento (clientes reais). Frame 4:5; vídeo 16:9 com object-cover —
@@ -150,17 +174,17 @@ export const DUVIDAS = [
   {
     pergunta: "O diagnóstico é gratuito mesmo?",
     resposta:
-      "É. Um especialista analisa seus anúncios, seu funil e seu comercial e te mostra o que mudar pra vender mais. Sem custo e sem compromisso de contratar.",
+      "É. Um especialista olha seus anúncios, seu Instagram e seu atendimento e te mostra o que mudar pra vender mais. Sem custo e sem compromisso de contratar.",
   },
   {
-    pergunta: "Pra quem é a assessoria da Lone?",
+    pergunta: "O que a Lone faz, na prática?",
     resposta:
-      "Pra empresas que já faturam acima de R$ 100 mil por mês e querem previsibilidade: anúncio trazendo o cliente certo e comercial preparado pra fechar.",
+      "Cuida do anúncio no Meta e no Google, do conteúdo do Instagram, do atendimento comercial no WhatsApp e do CRM, com o Âncora ligando cada venda ao anúncio de origem. Tudo pelo mesmo time.",
   },
   {
-    pergunta: "A Lone cuida só do anúncio?",
+    pergunta: "Pra que tipo de empresa é?",
     resposta:
-      "Não. Cuidamos do anúncio no Meta e no Google, do comercial (script, pré-venda, quebra de objeções) e do CRM, com o Âncora ligando cada venda ao anúncio que trouxe o cliente.",
+      "Pra empresa que já vende e quer vender mais, com previsibilidade. Hoje atendemos de loja de material de construção a clínica de estética, academia e farmácia.",
   },
   {
     pergunta: "Quanto custa?",
@@ -170,7 +194,7 @@ export const DUVIDAS = [
   {
     pergunta: "Em quanto tempo vocês respondem?",
     resposta:
-      "Em até 48 horas um especialista te chama no WhatsApp com o diagnóstico. Se preferir adiantar, o WhatsApp da Lone está no rodapé.",
+      "Em até 48 horas um especialista te chama no WhatsApp. Se preferir adiantar, o nosso WhatsApp está no fim da página.",
   },
 ] as const;
 

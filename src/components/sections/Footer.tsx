@@ -13,16 +13,15 @@ export function Footer() {
         <Container className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-end">
           <div>
             <h2 id="chamada-final" className="display max-w-3xl text-[clamp(2.4rem,5.5vw,4.25rem)] text-white">
-              O mercado não espera. Seu concorrente também não.
+              Pronto pra sua empresa vender mais?
             </h2>
             <p className="mt-5 max-w-xl text-lg text-on-brand-soft">
-              Enquanto você decide, o lead que era seu está respondendo o anúncio
-              de outro. Comece pelo diagnóstico: é gratuito e mostra onde sua
-              receita está vazando.
+              O diagnóstico é gratuito e leva menos de um minuto pra pedir. A gente
+              te chama no WhatsApp em até 48 horas.
             </p>
           </div>
           <Button href="#formulario" variant="inverse" size="lg" className="shrink-0">
-            Quero meu diagnóstico gratuito
+            Contrate a Lone
           </Button>
         </Container>
       </section>
@@ -39,7 +38,8 @@ export function Footer() {
                 className="h-auto w-[200px]"
               />
               <p className="mt-5 max-w-sm text-ink-soft">
-                Cada anúncio tem um propósito. Cada palavra, uma função.
+                Assessoria de marketing e vendas. Tráfego pago, conteúdo,
+                comercial e CRM na Região dos Lagos.
               </p>
             </div>
 
@@ -87,10 +87,10 @@ export function Footer() {
                 href={SITE.ancoraUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-6 inline-flex items-center gap-3 rounded-full border border-white/15 py-1.5 pr-4 pl-1.5 text-sm text-ink-soft transition hover:border-brand hover:text-white"
+                className="mt-6 inline-flex items-center gap-3 rounded-md border border-white/15 py-1.5 pr-4 pl-1.5 text-sm text-ink-soft transition hover:border-brand hover:text-white"
               >
                 <Image src="/parceiros/ancora.png" alt="" width={28} height={28} className="rounded-full" />
-                Âncora CRM · o CRM do método Lone Growth
+                Âncora CRM · o CRM que a Lone opera
               </a>
             </div>
           </div>

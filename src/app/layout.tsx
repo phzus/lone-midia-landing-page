@@ -57,13 +57,13 @@ export const metadata: Metadata = {
     locale: SITE.locale,
     url: SITE.url,
     siteName: SITE.name,
-    title: `${SITE.name} — Tráfego que vira caixa`,
+    title: `${SITE.name} — Marketing que vira venda`,
     description: SITE.description,
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lone Mídia — tráfego que vira caixa" }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Lone Mídia — marketing que vira venda" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE.name} — Tráfego que vira caixa`,
+    title: `${SITE.name} — Marketing que vira venda`,
     description: SITE.description,
     images: ["/og.jpg"],
   },
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0040ff",
+  themeColor: "#1f4bfa",
   colorScheme: "dark",
 };
 

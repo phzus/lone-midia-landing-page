@@ -48,16 +48,24 @@ anúncio à conversa e a conversa à venda.
 
 ## Brand Commitments
 
-- Nome **Lone Mídia**, método **Lone Growth**, logo branco com símbolo azul
-  (`public/brand/`), azul de marca **#0040FF**.
+- Nome **Lone Mídia**, logo branco com símbolo azul (`public/brand/`).
+- **Cor = a das artes do Instagram @lonemidia** (royal `#1F4BFA` sobre marinho `#031248`),
+  indicada pelo Roberto em 30/09/2026.
+- **Sem foto de pessoa no site** e **nada do site antigo** (texto, fotos, "Lone Growth") —
+  Roberto, 30/09/2026. Única exceção: os vídeos de depoimento dos clientes.
 - Âncora CRM é apresentado como **parte do método**, com link para âncoracrm.com.
 - Preço da assessoria não aparece no site (decisão de junho/2026).
 
 ## Evidence on Hand
 
 - **+R$ 70 milhões** em faturamento gerado para clientes (Roberto, 30/09/2026).
-- **+70 clientes ativos** (Roberto, 30/09/2026).
-- **+100% de crescimento médio nos cases acompanhados** (briefing de junho/2026).
+- **+70 clientes ativos** (Roberto, 30/09/2026). ⚠️ A bio do Instagram diz "+80 empresas ativas".
+- **+200 clientes atendidos** (arte fixada no Instagram @lonemidia).
+- Bio do Instagram (verificado): "Assessoria focada em vendas · Tráfego pago + comercial pra
+  sua empresa vender mais · Peça seu diagnóstico gratuito".
+- Serviço de conteúdo/social: a Lone produz feed de cliente (ex.: @max_contabilidade), com
+  time de design, pauta com datas comemorativas por nicho, reunião mensal e relatório
+  semanal no WhatsApp do cliente (rotinas do lone-os).
 - 21 logos de clientes em `public/logos/` (Clara Mamede, Dinho Cell, Inovar, Ponto
   Auto, Império dos Pisos, Auto Repare, Estação Fitness, Madeirão, Bodyskin,
   Veterinária Regional, Bruno Tintas, WT Shoping, Madeireira D'Aldeia, Contele,

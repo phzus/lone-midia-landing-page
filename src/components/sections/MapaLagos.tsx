@@ -75,10 +75,10 @@ export function MapaLagos() {
           </linearGradient>
         </defs>
 
-        <path d={VIZINHOS_D} fill="#16171d" stroke="#24262e" strokeWidth={1.2} />
+        <path d={VIZINHOS_D} fill="#0a1d5e" stroke="#15308a" strokeWidth={1.2} />
 
         {/* Espessura: a mesma terra deslocada para baixo, em cinza. */}
-        <g transform="translate(0 12)" fill="#5d6372">
+        <g transform="translate(0 12)" fill="#7d8bb8">
           {MUNICIPIOS_LAGOS.map((m) => (
             <path key={m.id} d={m.d} />
           ))}
@@ -88,7 +88,7 @@ export function MapaLagos() {
             <path key={m.id} d={m.d} />
           ))}
         </g>
-        <path d={LAGOA_ARARUAMA_D} fill="#0b1647" stroke="#2a3c8f" strokeWidth={1.2} />
+        <path d={LAGOA_ARARUAMA_D} fill="#031248" stroke="#1f4bfa" strokeWidth={1.2} />
         <text
           x={540}
           y={462}
@@ -113,13 +113,13 @@ export function MapaLagos() {
               <g transform={`translate(${x} ${y}) scale(${escala})`}>
                 <g className="pino" style={{ transitionDelay: `${i * 110}ms` }}>
                   <ellipse cx={0} cy={2} rx={11} ry={4} fill="#000" opacity={0.35} />
-                  <path d={PINO} fill="#0040ff" stroke="#ffffff" strokeWidth={2.5} />
+                  <path d={PINO} fill="#1f4bfa" stroke="#ffffff" strokeWidth={2.5} />
                   <circle cx={0} cy={-38} r={12} fill="#ffffff" />
                   <text
                     x={0}
                     y={-32.5}
                     textAnchor="middle"
-                    fill="#0040ff"
+                    fill="#1f4bfa"
                     fontSize={16}
                     fontWeight={800}
                   >
@@ -134,8 +134,8 @@ export function MapaLagos() {
                   width={largura}
                   height={40}
                   rx={20}
-                  fill="#09090b"
-                  stroke="#0040ff"
+                  fill="#020a26"
+                  stroke="#1f4bfa"
                   strokeWidth={1.2}
                 />
                 <text

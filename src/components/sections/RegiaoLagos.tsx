@@ -7,7 +7,7 @@ import { NUMEROS } from "@/lib/content";
 // O número de cidades com cliente só entra aqui quando a lista de CIDADES_LAGOS for confirmada
 // (docs/OPEN-QUESTIONS.md). Até lá, o bloco mostra só números com fonte.
 export function RegiaoLagos() {
-  const [clientes, faturamento, crescimento] = NUMEROS;
+  const [faturamento, atendidos, ativos] = NUMEROS;
 
   return (
     <section id="regiao" className="relative overflow-hidden bg-coal py-20 sm:py-28">
@@ -17,13 +17,12 @@ export function RegiaoLagos() {
             A assessoria de vendas da <span className="text-brand-hi">Região dos Lagos</span>
           </h2>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-soft">
-            Na Região dos Lagos, a Lone cuida do anúncio e do comercial de
-            empresas dos mais diversos segmentos. O foco é um só: venda no caixa
-            do cliente, todo mês.
+            Anúncio, Instagram e atendimento cuidados de perto, por um time que
+            conhece o comércio da região e fala a língua do seu cliente.
           </p>
 
           <dl className="mt-12 grid grid-cols-2 gap-x-6 gap-y-10">
-            {[faturamento, clientes, crescimento].map((n, i) => (
+            {[faturamento, atendidos, ativos].map((n, i) => (
               <div key={n.rotulo} className={`flex flex-col-reverse justify-end ${i === 0 ? "col-span-2" : ""}`}>
                 <dt className="mt-1 max-w-[18rem] text-sm font-semibold leading-snug text-ink sm:text-base">
                   {n.rotulo}

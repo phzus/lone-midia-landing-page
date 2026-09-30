@@ -7,11 +7,11 @@ export function Resultados() {
       <Container>
         <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
           <h2 className="display text-[clamp(2.4rem,5vw,3.75rem)]">
-            Quem vende com a Lone, <span className="text-brand-hi">conta</span>
+            O que nossos <span className="text-brand-hi">clientes</span> falam
           </h2>
           <p className="max-w-xl text-lg leading-relaxed text-ink-soft">
-            Clientes de verdade, com as próprias palavras, contando o que mudou
-            quando anúncio e comercial pararam de brigar.
+            Depoimentos gravados com clientes da Lone, na empresa de cada um, contando
+            o que mudou nas vendas.
           </p>
         </div>
       </Container>

@@ -1,77 +1,42 @@
-import Image from "next/image";
-import { ArrowRight, Lock } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 
+// Palavras ao fundo, em azul sobre azul — como o título repetido no topo das artes.
+const FUNDO = ["Anúncio", "Conteúdo", "Atendimento", "CRM", "Venda"];
+
 export function Hero() {
   return (
-    <section id="inicio" className="relative overflow-hidden bg-night">
-      <Container className="grid items-end gap-10 pt-12 sm:pt-16 lg:grid-cols-[1.08fr_0.92fr] lg:gap-6 lg:pt-20">
-        <div className="self-center pb-2 lg:pb-24">
-          <p className="kicker">Assessoria de marketing e vendas</p>
-          <h1 className="display mt-4 text-[clamp(3.4rem,9.5vw,6rem)] leading-[0.9]">
-            Tráfego que
-            <br />
-            vira <span className="text-brand">caixa</span>.
-          </h1>
-          <p className="mt-6 max-w-[34rem] text-lg leading-relaxed text-ink-soft sm:text-xl">
-            Anúncio, comercial e CRM operando como uma engrenagem só. Foi assim
-            que geramos mais de{" "}
-            <strong className="font-semibold text-white">
-              R$ 70 milhões em faturamento
-            </strong>{" "}
-            para os nossos clientes.
+    <section id="inicio" className="luz relative isolate overflow-hidden">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-6 -z-10 flex flex-col items-center gap-1 opacity-[0.16] select-none"
+      >
+        {[0, 1].map((linha) => (
+          <p key={linha} className="display whitespace-nowrap text-[clamp(3rem,9vw,7.5rem)] text-[#5b7fff]">
+            {(linha ? [...FUNDO].reverse() : FUNDO).join(" · ")}
           </p>
-          <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-            <Button href="#formulario" size="lg">
-              Quero meu diagnóstico gratuito
-            </Button>
-            <Button href="#clientes" variant="outline" size="lg">
-              Ver clientes <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Button>
-          </div>
-          <p className="mt-6 flex items-center gap-2 text-sm text-ink-mute">
-            <Lock className="h-4 w-4 text-brand-ink" aria-hidden="true" />
-            Para empresas que já faturam acima de R$ 100 mil por mês.
-          </p>
-        </div>
+        ))}
+      </div>
 
-        {/* Palco: os sócios saem de cima do bloco azul, que emenda com a faixa de setores. */}
-        <figure className="relative mx-auto aspect-[10/9] w-full max-w-[560px] lg:max-w-none">
-          {/* Em lg o bloco sangra até a borda direita da tela e vira uma região de marca com a faixa abaixo. */}
-          <div className="absolute bottom-0 left-0 right-0 h-[74%] rounded-t-[28px] bg-brand lg:right-[calc(-1*((100vw-min(100vw,80rem))/2+2rem))] lg:rounded-tr-none" />
-          <Image
-            src="/team/lucas.png"
-            alt="Lucas, sócio da Lone Mídia"
-            width={397}
-            height={568}
-            priority
-            sizes="(min-width: 1024px) 26vw, 45vw"
-            className="absolute bottom-0 left-[6%] h-[96%] w-auto"
-          />
-          <Image
-            src="/team/roberto.png"
-            alt="Roberto, sócio da Lone Mídia"
-            width={425}
-            height={568}
-            priority
-            sizes="(min-width: 1024px) 28vw, 48vw"
-            className="absolute bottom-0 right-[4%] h-[100%] w-auto"
-          />
-          <ul className="absolute bottom-14 left-4 flex flex-col items-start gap-2 sm:bottom-16 sm:left-6">
-            <li className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-night shadow-[0_8px_20px_-8px_rgba(0,0,0,0.6)]">
-              <span className="font-display text-lg font-extrabold text-brand">+R$ 70 mi</span>{" "}
-              em faturamento gerado
-            </li>
-            <li className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-night shadow-[0_8px_20px_-8px_rgba(0,0,0,0.6)]">
-              <span className="font-display text-lg font-extrabold text-brand">+70</span>{" "}
-              clientes ativos
-            </li>
-          </ul>
-          <figcaption className="absolute bottom-5 right-4 rounded-full bg-brand-deep/80 px-3 py-1.5 text-xs font-medium text-on-brand-soft sm:right-6">
-            Lucas e Roberto, sócios
-          </figcaption>
-        </figure>
+      <Container className="flex flex-col items-center pt-24 pb-20 text-center sm:pt-32 sm:pb-28">
+        <p className="kicker">Assessoria de marketing e vendas</p>
+        <h1 className="display mt-6 text-[clamp(3.6rem,11vw,8.5rem)] leading-[0.88]">
+          <span className="block">Marketing que</span>
+          <span className="tarja mt-3">vira venda</span>
+        </h1>
+        <p className="caixa mt-9 max-w-2xl px-5 py-3 text-lg leading-snug sm:text-xl">
+          Tráfego pago, conteúdo, comercial e CRM operados pelo mesmo time.
+          Mais de <strong className="font-bold">R$ 70 milhões</strong> em
+          faturamento gerado para os nossos clientes.
+        </p>
+        <div className="mt-10 flex w-full flex-col justify-center gap-3 sm:w-auto sm:flex-row">
+          <Button href="#formulario" size="lg">
+            Quero meu diagnóstico gratuito
+          </Button>
+          <Button href="#resultados" variant="outline" size="lg">
+            Ver resultados
+          </Button>
+        </div>
       </Container>
     </section>
   );
