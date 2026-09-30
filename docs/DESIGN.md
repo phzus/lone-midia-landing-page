@@ -1,100 +1,97 @@
-# Design
+# Design — Lone Mídia (v2, set/2026)
 
-> Tokens, paleta, tipografia e direção visual. Atualizar a cada mudança de design.
-> **Baseline** = extraído do Figma atual. **Direção visual** = evolução aprovada (pegada "noir cinematográfico premium", inspirada em otusmedia.com, mantendo a marca).
+> Substitui a direção "noir cinematográfico" (junho/2026). Motivo: o Roberto achou o
+> site "feio e mal construído" e pediu para espelhar o **site da V4 Company**
+> (30/09/2026): parede de clientes, números com mapa e a cor da marca usada com força.
+> A direção antiga (vidro, grain, glow, preço embaralhado) fica como anti-referência.
 
-## Fonte do design
-- Figma: [Lone Mídia — frame 83:2](https://www.figma.com/design/ovlhLYlM69mYNRncC3B2gZ/Lone-M%C3%ADdia?node-id=83-2) (1920×4230, página "Site").
-- Guia de marca: página "Marca" (símbolo preto+azul, logos azul/branco/preto, versões com slogan).
-- Extração de copy/tokens: `C:/tmp/figma/landing_extract.md`.
+## Contrato da direção
 
-> Adaptação detalhada da referência estética: [REFERENCIA-OTUS.md](REFERENCIA-OTUS.md).
+- **TESE:** a Lone é venda, não "presença digital". A página prova isso com número,
+  logo e vídeo de cliente antes de pedir qualquer coisa, e recusa o padrão de agência
+  (fundo escuro com brilho azul, cartão de vidro, frase motivacional).
+- **MUNDO:** preto quase puro, **azul Lone #0040FF como cor comprometida** (barra do
+  topo, faixa de setores, seção inteira do Âncora, botões, palavra de destaque,
+  pinos do mapa). Títulos em grotesca condensada, caixa alta, pesada (Barlow
+  Condensed 800); corpo em Barlow. Molduras retas de 1px azul, cantos de 20px.
+- **HISTÓRIA:** o visitante entende "tráfego que vira caixa", vê os sócios, vê 21
+  marcas locais, vê R$ 70 mi e a Região dos Lagos coberta de pinos, entende que
+  anúncio + comercial + CRM é uma engrenagem só, ouve cliente real e pede o
+  diagnóstico.
+- **PRIMEIRA DOBRA:** barra azul fixa com logo, menu e botão branco; à esquerda
+  título gigante condensado com "CAIXA" em azul, subtítulo, dois botões e a linha
+  de corte (R$ 100 mil/mês); à direita os dois sócios recortados saindo de cima de
+  um bloco azul, com duas provas (+70 clientes, +R$ 70 mi) presas ao bloco.
+- **FORMA:** o cânone da categoria, escolhido pelo cliente (V4 como régua de
+  acabamento), executado com a identidade da Lone. Momento próprio: o mapa da
+  Região dos Lagos desenhado com a malha do IBGE e a Lagoa de Araruama.
 
-## Conceito da direção visual
-Evoluir o dark+azul atual para um **noir cinematográfico premium**, sem perder a identidade. Regra-mestra:
-**o azul `#0040FF` deixa de pintar tudo e vira sinal EXCLUSIVO de ação** (faixa ICP, CTAs, foco de input,
-glow do hero). O resto é monocromático escuro com vidro — o olho é puxado pro formulário. A "pegada sinistra"
-da Otus vem de 4 alavancas: (1) fundo quase puro com vinheta radial pesada; (2) grain/noise sutil global;
-(3) tipografia display gigante com tracking negativo + numeração 01–04; (4) glassmorphism real (não azul sólido).
+## Cor
 
-## Paleta (direção) — tokens
-| Token | Hex | Uso |
-|-------|-----|-----|
-| `bg-base` | `#08080A` | Fundo global (mais neutro/escuro que o #0D0D0D atual; pegada noir) |
-| `bg-elevated` | `#0E0E12` | Seções alternadas e base dos cards de vidro |
-| `bg-sunken` | `#050507` | Divisores/respiro e fundo do footer; ponto mais escuro da vinheta |
-| `brand-blue` | `#0040FF` | **Accent — só ação:** faixa ICP, CTAs, borda ativa, glow do hero. Não pintar cards inteiros |
-| `brand-blue-hi` | `#2D5BFF` | Hover/topo de gradiente do CTA e glow |
-| `brand-blue-deep` | `#001451` | Base de gradientes azul→preto, borda inferior de botões |
-| `cyan-glow` | `#00ABEB` | **Parcimônia** — só na ponta de 1 gradiente de destaque (palavra grifada do hero) |
-| `text-primary` | `#F4F5F7` | Títulos e texto principal (off-white, ~17:1 sobre bg-base) |
-| `text-secondary` | `#A9ADB8` | Subtítulos/parágrafos (~7:1) — substitui #CCCCCC |
-| `text-muted` | `#6B6F7B` | Labels, captions, copyright (~4.6:1) — **nunca usar #666 em texto pequeno** |
-| `border-hairline` | `rgba(255,255,255,.08)` | Bordas de vidro, divisores |
-| `border-active` | `#0040FF` | Borda de input em foco / card ativo (+ glow azul) |
-| `glass-fill` | `#12131A` (~50–60% + blur) | Preenchimento base do card de vidro |
-| `danger-strike` | `#F45454` | **Só** preços riscados na value-stack |
-| `success-soft` | `#3DD68C` | Sucesso do form + checkmarks da value-stack |
+Estratégia **comprometida**: o azul ocupa regiões inteiras (barra do topo, faixa de
+setores, seção do Âncora, faixa final), não só acentos.
+
+| Token | Hex | Papel | Contraste |
+|---|---|---|---|
+| `--color-night` | `#09090B` | fundo global | — |
+| `--color-coal` | `#101116` | seção alternada, painel | — |
+| `--color-panel` | `#0B0F24` | painel com tinta azul (cartões do método, formulário) | — |
+| `--color-brand` | `#0040FF` | azul da marca: superfícies, botões, pinos, display ≥ 24px | branco sobre ele 6,6:1 · ele sobre o preto 3,0:1 (só display) |
+| `--color-brand-hi` | `#2E62FF` | hover do botão azul | — |
+| `--color-brand-ink` | `#7A98FF` | azul para **texto pequeno** sobre preto | 7,4:1 |
+| `--color-brand-deep` | `#001A80` | sombra/borda inferior do botão azul, fundo de chip no azul | — |
+| `--color-ink` | `#FFFFFF` | texto principal | 19,9:1 |
+| `--color-ink-soft` | `#B4B8C2` | parágrafo | 10:1 |
+| `--color-ink-mute` | `#7C808B` | legenda, rótulo | 5,0:1 |
+| `--color-on-brand-soft` | `#DCE4FF` | texto secundário sobre o azul (tinta do próprio azul, nunca cinza) | 5,2:1 |
+| `--color-line` | `rgba(255,255,255,.10)` | fios e divisores | — |
+| `--color-strike` | `#FF5A5A` | erro de formulário | — |
+| `--color-success` | `#3DD68C` | sucesso do formulário | — |
+
+Regras: azul puro nunca em texto menor que 24px sobre preto (use `brand-ink`).
+Verde só no ícone de WhatsApp e no sucesso do formulário.
 
 ## Tipografia
-**Decisão:** **Helvetica Now Display** como fonte de marca (display + UI). Inter sai (era placeholder do Figma —
-e tem cara "tech genérica" que mata o premium). Helvetica Now **não** está no Google Fonts (licença Monotype paga).
-- Implementar via **`next/font/local`** servindo os `.woff2` da licença do cliente (self-hosted, zero CLS, sem request externo). Carregar só **400 / 500 / 700** (+ 800/900 se a licença incluir, p/ o headline gigante). `display:'swap'`, `variable:'--font-display'`.
-- **Fallback** (staging / licença atrasada): `"Helvetica Neue", Arial, "Inter", system-ui, sans-serif` com `size-adjust` p/ evitar CLS.
 
-**Escala (fluid com clamp):**
-| Token | Uso | Tamanho | Peso | Tracking | LH |
-|---|---|---|---|---|---|
-| display-hero | H1 hero | clamp(40px, 6vw, 76px) | 700 | -0.03em | 1.02 |
-| display-xl | Preço gigante / números | clamp(64px, 12vw, 160px) | 700 | -0.04em | 0.95 |
-| h2 | Título de seção | clamp(32px, 4vw, 44px) | 700 | -0.02em | 1.08 |
-| h3 | Card/pilar | 22–26px | 700 | -0.01em | 1.2 |
-| section-no | Numeração 01–04 | 14px | 500 | 0.18em (upper) | 1 |
-| body-lg | Subtítulo/parágrafo | 18–20px | 400 | 0 | 1.6 |
-| body | Texto padrão | 16px | 400 | 0 | 1.65 |
-| label | Labels/eyebrow | 14px | 500/600 | 0.06em | 1.4 |
-| micro | LGPD/copyright | 12–13px | 400 | 0 | 1.5 |
+- **Display:** Barlow Condensed 700/800, caixa alta, `line-height .92–1`,
+  tracking `-0.01em` (condensada não aceita tracking muito negativo). Escala:
+  hero `clamp(3.25rem, 8vw, 6rem)`; H2 `clamp(2.25rem, 5vw, 3.75rem)`; número
+  grande `clamp(3rem, 6vw, 4.5rem)`.
+- **Corpo:** Barlow 400/500/600, 16–19px, `line-height 1.6`, medida ≤ 65ch.
+- As duas via `next/font/google` (baixadas no build, servidas pelo próprio site,
+  sem requisição ao Google em runtime). A Helvetica Now Display do briefing antigo
+  nunca chegou (licença); se chegar, entra no lugar da Barlow do corpo.
+- Um único rótulo recorrente: o **kicker azul** em caixa alta pequena só nas seções
+  que abrem um capítulo (hero, clientes, método, Âncora), não em todas.
 
-Regras: títulos sempre tracking **negativo** (ar display premium); eyebrows/numeração sempre **uppercase + tracking positivo** (assinatura Otus); body mínimo 16px no mobile; parágrafos ≤ ~65ch.
+## Componentes
 
-## Efeitos (Tailwind + CSS puro, sem libs pesadas)
-1. **Grain/noise global** — `<div>` fixo, `pointer-events-none`, `mix-blend-overlay`, `opacity .04–.06`, fonte = SVG `feTurbulence` inline em data-URI (~1KB).
-2. **Vinheta radial noir** — `radial-gradient(120% 120% at 50% 0%, transparent 55%, rgba(0,0,0,.85))`; no hero, 70%.
-3. **Spotlight no hero** — `radial-gradient(60% 50% at 50% 30%, rgba(0,64,255,.22), rgba(0,20,81,.10) 35%, transparent 70%)`; opcional seguir o mouse (`useMotionValue`, só desktop).
-4. **Glow ambient** — blobs `absolute` `bg-[#0040FF]/20 blur-[120px]` no hero, atrás do form e do preço (opacidade ≤25%).
-5. **Glassmorphism real nos cards** — `bg-white/[.04] backdrop-blur-xl border border-white/[.08] rounded-2xl` + `shadow-[inset_0_1px_0_0_rgba(255,255,255,.06)]`; hover → `border-[#0040FF]/40` + glow. **Substitui os cards azuis-sólidos atuais.**
-6. **Hairline gradient borders** — borda com gradiente (luz caindo) no card de destaque do método e no card do form.
-7. **CTA com glow + profundidade** — `bg-gradient-to-b from-[#2D5BFF] to-[#0040FF]`, borda inferior `#001451`, `shadow-[0_8px_30px_-4px_rgba(0,64,255,.5)]`, foco `ring-2 ring-[#2D5BFF]`.
-8. **Faixa ICP "spotlight bar"** — único bloco 100% azul, com grain e inset de luz no topo.
-9. **Carrosséis** (logos/depoimentos) — scroll infinito CSS `@keyframes translateX` (sem JS), `mask-image` fade lateral, pausa no hover.
+- **Botão primário:** pílula azul `#0040FF`, texto branco 600, borda inferior
+  `brand-deep`, sombra com deslocamento; hover `brand-hi`. Sobre o azul, o botão
+  inverte (branco com texto azul).
+- **Botão secundário:** contorno branco 1px, texto branco.
+- **Moldura:** 1px `rgba(0,64,255,.45)` sobre `panel`, raio 20px (ecoa os cartões
+  de borda vermelha da V4). Nada de vidro/blur decorativo.
+- **Seta de prova:** ícone ↗ azul diante de cada número (assinatura da V4 traduzida).
+- **Divisor de seção:** fio de 1px com degradê transparente → azul → transparente
+  sob o título das seções de prova.
 
-## Animação (libs) — aprovado usar GSAP e/ou Framer Motion
-- **GSAP + ScrollTrigger** = primário pros momentos **scroll-driven cinematográficos** (pin/sticky, parallax, clip-mask reveal estilo otus, count-up). É a ferramenta que entrega a vibe da referência.
-- **CSS `@keyframes`** pros tickers (logos/depoimentos) e glow "respirando" — sem JS, mais barato.
-- **Framer Motion** opcional pra reveals/hover de componentes (entrada `opacity/y`, stagger).
-- **Perf:** carregar GSAP via `dynamic import`/lazy (não bloquear o LCP do hero); animar só `transform`/`opacity`; `will-change` pontual.
-- **A11y:** tudo atrás de `prefers-reduced-motion` (desliga pin/parallax/count-up/glow pulsante; conteúdo legível estático).
+## Movimento
 
-## Tratamento seção a seção (resumo)
-1. **Faixa ICP** — barra fina full-width azul-sólida, texto off-white 14/700 uppercase, ícone cadeado/diamante.
-2. **Navbar** — flutuante `top-4`, glass arredondada (`rounded-full`), CTA "Entrar em contato" = outline glass.
-3. **Hero** — palco: spotlight azul + grain + vinheta; 2 colunas (H1 com 1 palavra grifada gradiente azul→cyan + 2 CTAs / foto dos fundadores com duotone azul nas sombras + scrim preto na base); badges +10mi/+100% como pills de vidro; faixa de logos dessaturada (cor no hover).
-4. **Lone Growth (CONSOLIDADO 01–04)** — eyebrow + H2 + 4 cards de vidro numerados; mote como frase de respiro (peso 200/itálico); UM CTA.
-5. **Depoimentos** — parede/carrossel de cards de vidro (foto + nome + @ + cargo), aspas azuis. ⚠️ Conteúdo real pendente.
-6. **Value-stack** — 10 itens com checkmark + preço riscado; preço final em display-xl com glow azul atrás.
-7. **Form** — destino de conversão: card de vidro com hairline gradient border + glow; inputs `bg-white/[.03]`, foco azul + glow; botão full-width azul-glow com loading; aviso LGPD micro.
-8. **Footer** — `bg-sunken`, logo, social (44×44), mote, copyright, voltar ao topo; vinheta fechando em preto.
+Um gesto: elementos já visíveis por padrão; o mapa acende os pinos em sequência
+quando entra na tela, e os números contam uma vez. Marquee lento na faixa de
+setores. Nada some ao carregar sem JS. `prefers-reduced-motion` desliga tudo.
 
-## Melhorias estruturais (achados a aplicar)
-- **Consolidar a duplicação do método** — hoje há 2–3 blocos repetidos de "Lone Growth"; unificar em UMA seção 01–04 + um recap curto perto do form. Encurta ~1 tela até a conversão.
-- **Padronizar 4 pilares** em todo lugar (o bloco de baixo perde "Escala Previsível").
-- **Hierarquia de cor** — azul saturado só em ação (ver regra-mestra); cards/seções monocromáticos escuros.
-- **Eliminar lorem ipsum** dos depoimentos antes do go-live (maior dano de credibilidade).
-- **Containers** — `max-w-7xl` global + spacing consistente (`py-24`/`py-32`).
+## Imagem
 
-## Performance & acessibilidade (riscos e mitigação)
-- `backdrop-blur` é caro: limitar a navbar + cards; testar em mobile mid. Blobs `blur` com `will-change:opacity` só onde anima.
-- `next/image` (WebP/AVIF, `priority` só na foto do hero = LCP, width/height p/ CLS); logos em SVG; grain via data-URI (sem request).
-- Framer Motion pontual; páginas Server Components, `'use client'` só nas folhas interativas.
-- Contraste: todos os tokens de texto ≥ 4.5:1; texto sobre foto/glow exige scrim preto. Faixa ICP off-white sobre azul ~5.3:1 (AA).
-- `prefers-reduced-motion`: desligar spotlight interativo, count-up, glow pulsante; foco visível em tudo; cor nunca como único sinal; touch targets 44×44.
+- Sócios: PNG recortado (`public/team/`), sempre inteiro, sem filtro.
+- Logos de clientes: versão branca gerada de `public/logos/` para
+  `public/clientes/` (alfa a partir da luminância; ver `docs/PROGRESSO.md`).
+- Mapa: SVG gerado da malha do IBGE + Lagoa de Araruama (OSM) —
+  `scripts/gera-mapa.py` → `src/lib/mapa-lagos.ts`.
+
+## Proibido aqui
+
+Vidro/blur decorativo, grain, glow sem deslocamento, texto em degradê, preço
+embaralhado, cartões iguais de ícone+título+texto como estrutura da página,
+número sem fonte.

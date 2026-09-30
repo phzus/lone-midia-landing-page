@@ -1,21 +1,23 @@
 import { cn } from "@/lib/cn";
 
-type Variant = "primary" | "ghost";
+type Variant = "primary" | "outline" | "inverse";
 type Size = "md" | "lg";
 
 const base =
-  "inline-flex items-center justify-center gap-2 rounded-full text-center font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-hi focus-visible:ring-offset-2 focus-visible:ring-offset-night disabled:cursor-not-allowed disabled:opacity-60";
+  "inline-flex min-h-11 items-center justify-center gap-2 rounded-full text-center font-semibold transition-[background-color,color,border-color,transform] duration-200 active:translate-y-px focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-night disabled:cursor-not-allowed disabled:opacity-60";
 
 const sizes: Record<Size, string> = {
-  md: "px-5 py-3 text-sm",
+  md: "px-5 py-2.5 text-sm",
   lg: "px-7 py-4 text-base",
 };
 
 const variants: Record<Variant, string> = {
   primary:
-    "btn-sheen text-white bg-linear-to-b from-brand-hi to-brand border-b-2 border-brand-deep shadow-[0_8px_30px_-4px_rgba(0,64,255,0.5)] hover:shadow-[0_10px_38px_-2px_rgba(0,64,255,0.65)] hover:brightness-110",
-  ghost:
-    "text-ink border border-white/15 bg-white/[0.03] hover:bg-white/[0.07] hover:border-white/25",
+    "bg-brand text-white border-b-2 border-brand-deep shadow-[0_10px_24px_-10px_rgba(0,64,255,0.8)] hover:bg-brand-hi",
+  outline:
+    "border border-white/30 text-white hover:border-white hover:bg-white/5",
+  inverse:
+    "bg-white text-brand border-b-2 border-[#c9d4ff] shadow-[0_10px_24px_-12px_rgba(0,0,0,0.5)] hover:bg-[#eef2ff]",
 };
 
 type CommonProps = {

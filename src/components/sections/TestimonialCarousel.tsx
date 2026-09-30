@@ -48,7 +48,7 @@ function VideoSlide({
     : `depoimento ${index + 1}`;
 
   return (
-    <figure className="group relative m-0 aspect-[4/5] overflow-hidden rounded-2xl bg-void ring-1 ring-white/10">
+    <figure className="group relative m-0 aspect-[4/5] overflow-hidden rounded-[20px] bg-night ring-1 ring-brand/40">
       <video
         ref={ref}
         className="h-full w-full object-cover"
@@ -77,7 +77,7 @@ function VideoSlide({
       {(item.name || item.company) && (
         <figcaption className="pointer-events-none absolute inset-x-0 bottom-0 bg-linear-to-t from-black/85 via-black/35 to-transparent px-4 pb-4 pt-14 leading-tight">
           {item.name && (
-            <span className="block font-display text-lg font-bold tracking-tight text-ink sm:text-xl">
+            <span className="block display text-2xl text-white sm:text-3xl">
               {item.name}
             </span>
           )}
@@ -119,11 +119,7 @@ function VideoSlide({
           aria-label={`Reproduzir ${label}`}
           className="absolute inset-0 z-20 grid place-items-center"
         >
-          <span className="relative grid h-16 w-16 place-items-center rounded-full bg-linear-to-b from-brand-hi to-brand shadow-[0_10px_34px_-6px_rgba(0,64,255,0.7)] ring-1 ring-white/25 transition duration-300 group-hover:scale-105 sm:h-20 sm:w-20">
-            <span
-              className="absolute -inset-2 -z-10 rounded-full bg-brand/40 blur-xl"
-              aria-hidden="true"
-            />
+          <span className="grid h-16 w-16 place-items-center rounded-full bg-brand shadow-[0_10px_24px_-8px_rgba(0,0,0,0.8)] ring-2 ring-white/80 transition duration-300 group-hover:scale-105 sm:h-20 sm:w-20">
             <Play
               className="ml-0.5 h-6 w-6 fill-white text-white sm:h-7 sm:w-7"
               aria-hidden="true"
@@ -160,7 +156,7 @@ export function TestimonialCarousel() {
   };
 
   const navBtn =
-    "absolute top-[calc(50%-1.5rem)] z-20 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/10 bg-glass/70 text-ink backdrop-blur-md transition hover:bg-glass sm:grid lg:size-[50px] lg:cursor-pointer lg:hover:scale-110";
+    "absolute top-[calc(50%-1.5rem)] z-20 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-brand text-white shadow-[0_8px_20px_-8px_rgba(0,0,0,0.7)] transition hover:bg-brand-hi sm:grid lg:size-[50px] lg:cursor-pointer lg:hover:scale-110";
 
   return (
     <div

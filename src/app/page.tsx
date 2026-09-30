@@ -1,13 +1,14 @@
-import { TopBar } from "@/components/sections/TopBar";
-import { Navbar } from "@/components/sections/Navbar";
+import { Header } from "@/components/sections/Header";
 import { Hero } from "@/components/sections/Hero";
-import { MobileProof } from "@/components/sections/MobileProof";
-import { LoneGrowth } from "@/components/sections/LoneGrowth";
-import { CinematicDisplay } from "@/components/sections/CinematicDisplay";
-import { Testimonials } from "@/components/sections/Testimonials";
-import { ValueStack } from "@/components/sections/ValueStack";
-import { FinalCta } from "@/components/sections/FinalCta";
-import { LeadFormSection } from "@/components/sections/LeadFormSection";
+import { SetoresFaixa } from "@/components/sections/SetoresFaixa";
+import { Clientes } from "@/components/sections/Clientes";
+import { RegiaoLagos } from "@/components/sections/RegiaoLagos";
+import { Metodo } from "@/components/sections/Metodo";
+import { Ancora } from "@/components/sections/Ancora";
+import { Resultados } from "@/components/sections/Resultados";
+import { Entregaveis } from "@/components/sections/Entregaveis";
+import { Diagnostico } from "@/components/sections/Diagnostico";
+import { Duvidas } from "@/components/sections/Duvidas";
 import { Footer } from "@/components/sections/Footer";
 import { MetaPixel } from "@/components/MetaPixel";
 import { ConsentBanner } from "@/components/ConsentBanner";
@@ -15,17 +16,18 @@ import { ConsentBanner } from "@/components/ConsentBanner";
 export default function Home() {
   return (
     <>
-      <TopBar />
-      <Navbar />
+      <Header />
       <main>
         <Hero />
-        <MobileProof />
-        <LeadFormSection />
-        <LoneGrowth />
-        <CinematicDisplay />
-        <Testimonials />
-        <ValueStack />
-        <FinalCta />
+        <SetoresFaixa />
+        <Clientes />
+        <RegiaoLagos />
+        <Metodo />
+        <Ancora />
+        <Resultados />
+        <Entregaveis />
+        <Diagnostico />
+        <Duvidas />
       </main>
       <Footer />
       <MetaPixel />

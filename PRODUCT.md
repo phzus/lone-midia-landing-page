@@ -1,0 +1,90 @@
+# Product
+
+<!-- impeccable:product-schema 1 -->
+
+## Platform
+
+web
+
+## Users
+
+Dono ou gestor de empresa que já fatura acima de R$ 100 mil/mês, majoritariamente
+da Região dos Lagos (RJ), chegando por anúncio no Instagram ou por indicação, quase
+sempre no celular. Já gastou com anúncio que não virou venda ou com agência que
+entregou relatório de curtida. Quer saber em um minuto se a Lone vende de verdade
+e deixar os dados para uma conversa.
+
+## Product Purpose
+
+Site de vendas da **Lone Mídia**, assessoria de marketing e vendas. Ele existe para
+transformar visita em **pedido de diagnóstico gratuito** (formulário qualificado por
+segmento, faixa de faturamento e maior desafio). Sucesso = lead qualificado entregue
+ao time pelo WhatsApp e registrado na planilha, sem perda.
+
+## Positioning
+
+A Lone opera **anúncio, comercial e CRM como uma engrenagem só** (método Lone Growth)
+e é a assessoria de vendas que domina a **Região dos Lagos**. Diferencial que um
+concorrente nacional não copia: presença local com +70 clientes ativos e o
+**Âncora CRM**, o CRM WhatsApp-first que a Lone opera para os clientes e que liga o
+anúncio à conversa e a conversa à venda.
+
+## Operating Context
+
+- Lead do formulário → `/api/lead` → WhatsApp do time (Evolution API) + planilha
+  Google (Apps Script). n8n opcional. Meta Pixel com opt-out.
+- Depoimentos em vídeo gravados com clientes reais.
+- Referência declarada pelo Roberto (30/09/2026): **site da V4 Company** — parede de
+  clientes, números com mapa e o uso decidido da cor da marca.
+
+## Capabilities and Constraints
+
+- Next.js 16 (App Router) + Tailwind v4 + Bun, deploy na Vercel (projeto `lonemidia`,
+  time `lonemidias-projects`). Domínio `www.lonemidia.com` (apex redireciona).
+- Repositório `phzus/lone-midia-landing-page` (do Pedro); o token da Lone só lê.
+- Formulário, anti-spam (honeypot, time-trap, Turnstile, rate-limit) e LGPD já
+  existem e **não mudam de comportamento** no redesign.
+- WhatsApp oficial: (22) 98153-0700.
+
+## Brand Commitments
+
+- Nome **Lone Mídia**, método **Lone Growth**, logo branco com símbolo azul
+  (`public/brand/`), azul de marca **#0040FF**.
+- Âncora CRM é apresentado como **parte do método**, com link para âncoracrm.com.
+- Preço da assessoria não aparece no site (decisão de junho/2026).
+
+## Evidence on Hand
+
+- **+R$ 70 milhões** em faturamento gerado para clientes (Roberto, 30/09/2026).
+- **+70 clientes ativos** (Roberto, 30/09/2026).
+- **+100% de crescimento médio nos cases acompanhados** (briefing de junho/2026).
+- 21 logos de clientes em `public/logos/` (Clara Mamede, Dinho Cell, Inovar, Ponto
+  Auto, Império dos Pisos, Auto Repare, Estação Fitness, Madeirão, Bodyskin,
+  Veterinária Regional, Bruno Tintas, WT Shoping, Madeireira D'Aldeia, Contele,
+  MR Distribuidora, Drogaria Solar, Armazém do Ferro, Araruama Tintas, Atlas,
+  Lagos Padrão, Vila Agropet).
+- 5 depoimentos em vídeo (`public/depoimentos/`): Vanessa (Império dos Pisos),
+  Wanderson (Araruama Tintas), Cristiane (Contele Solar), Matheus (Paradise
+  Suplementos), Bruno (Bruno Tintas).
+- Fotos recortadas dos sócios Lucas e Roberto (`public/team/`).
+- Entregáveis reais da assessoria (proposta comercial): auditoria de campanhas,
+  estrutura de contas Meta e Google, otimização de orçamento, relatórios com leitura
+  estratégica, diagnóstico do atendimento, script de WhatsApp, organização do
+  pré-venda, quebra de objeções, reuniões estratégicas.
+- **Não existe** (não inventar): métricas por case, prêmios, certificações de
+  parceiro Meta/Google, CNPJ no site, sobrenome do Lucas, lista confirmada de
+  cidades com cliente (os pinos do mapa aguardam confirmação).
+
+## Product Principles
+
+1. Prova antes de pedido: número, logo e vídeo real aparecem antes do formulário.
+2. Um pedido só, repetido: "Quero meu diagnóstico gratuito". WhatsApp é canal
+   secundário.
+3. Nada inventado: número sem fonte não entra; pendência fica marcada no código.
+4. Local é vantagem: Região dos Lagos no centro, não escondida.
+5. O lead nunca se perde: o formulário continua entregando em dois destinos.
+
+## Accessibility & Inclusion
+
+Texto ≥ 4,5:1 (display grande ≥ 3:1), alvos de toque ≥ 44px, `prefers-reduced-motion`
+desliga toda animação, vídeos com rótulo acessível.

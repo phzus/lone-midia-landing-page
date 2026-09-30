@@ -1,11 +1,12 @@
-# Lone Mídia — Landing Page (cliente a definir no briefing)
+# Lone Mídia — Site de vendas da própria agência
 
 Landing page de um cliente da **Lone Mídia**. O site anterior do cliente **saiu do ar** e
 esta é uma reconstrução **do zero**, com foco em **SEO, performance, conversão, segurança e
 boas práticas**. O design já existe (fonte a registrar em [docs/DESIGN.md](docs/DESIGN.md)).
 
-> ✅ Estado: **landing construída e rodando** (`bun run build` limpo; dev em http://localhost:3000).
-> Briefing + PRD fechados. **Fase atual:** aguardando correções do cliente (Pedro) → depois animações GSAP.
+> ✅ Estado (30/09/2026): **redesign v2 no padrão V4** na branch `redesign-v4`, em prévia aguardando o OK do
+> Roberto. Produto em [PRODUCT.md](PRODUCT.md), design em [docs/DESIGN.md](docs/DESIGN.md), pendências em
+> [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md). Rodar em `~/dev/lone-midia-site` — nunca no Desktop (iCloud).
 > Escopo em [docs/PRD.md](docs/PRD.md) · estrutura/arquivos em [docs/PROJETO.md](docs/PROJETO.md) · pendências em [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md).
 
 ---
@@ -99,5 +100,5 @@ Foco explícito do projeto. O agente executor **deve** seguir:
 
 | Pessoa | Papel |
 |--------|-------|
-| Pedro Moraes | Desenvolvedor / Lone Mídia |
-| Cliente | A definir no briefing |
+| Roberto Lino | Sócio da Lone Mídia — aprova conteúdo e publicação |
+| Pedro Moraes | Desenvolvedor original / dono do repositório no GitHub |

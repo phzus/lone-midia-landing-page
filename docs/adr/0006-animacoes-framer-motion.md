@@ -1,6 +1,6 @@
 # 0006 — Animações com Framer Motion (não GSAP)
 
-**Status:** Aceito
+**Status:** Superseded by 0007
 **Data:** 2026-06-08
 
 ## Contexto

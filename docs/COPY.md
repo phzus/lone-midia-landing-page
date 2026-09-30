@@ -1,5 +1,9 @@
 # Copy — por seção
 
+> ⚠️ **30/09/2026:** o redesign v2 reescreveu a página. A copy em uso vive em `src/lib/content.ts`
+> e nos componentes de `src/components/sections/`; o que está abaixo é o histórico de junho (voz da
+> marca e decisões de LGPD continuam valendo). Números só com fonte — ver PRODUCT.md.
+
 > Copy revisada com a skill **mse-copy** (@claudinho, protocolo Anti-AI). `[ATUAL]` = verbatim do Figma;
 > `[NOVA]` = recomendada. ICP = empresas faturando **>R$100k/mês** (Solution → Product Aware).
 > ⚠️ **PLACEHOLDER** = não inventar (depoimentos, preço). Aprovar/ajustar com o Pedro antes de implementar.

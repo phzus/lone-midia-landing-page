@@ -6,13 +6,17 @@ export const SITE = {
   // Domínio de produção: lonemidia.com redireciona para o www (307).
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.lonemidia.com",
   description:
-    "Agência de tráfego pago e assessoria de vendas. O método Lone Growth transforma seu marketing em uma máquina de vendas previsível. Diagnóstico gratuito para empresas que faturam acima de R$ 100 mil/mês.",
+    "Assessoria de marketing e vendas: tráfego pago, comercial e CRM operando como uma engrenagem só. +R$ 70 milhões gerados para mais de 70 clientes ativos. Diagnóstico gratuito para empresas que faturam acima de R$ 100 mil/mês.",
   locale: "pt_BR",
   email: "lonemidiamkt@gmail.com",
+  instagram: "https://instagram.com/lonemidia",
   // Número oficial da Lone (E.164 sem +) — o mesmo que recebe o handoff da prospecção no lone-os.
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "5522981530700",
+  whatsappDisplay: "(22) 98153-0700",
   whatsappMessage:
     "Olá! Vim pelo site da Lone Mídia e quero meu diagnóstico gratuito.",
+  // âncoracrm.com em punycode — o domínio com acento quebra em alguns apps.
+  ancoraUrl: "https://xn--ncoracrm-hza.com",
 } as const;
 
 export function whatsappHref(
@@ -23,8 +27,9 @@ export function whatsappHref(
 }
 
 export const NAV_LINKS = [
-  { label: "Início", href: "#home" },
-  { label: "Metodologia", href: "#metodologia" },
-  { label: "Soluções", href: "#solucoes" },
+  { label: "Clientes", href: "#clientes" },
+  { label: "Método", href: "#metodo" },
+  { label: "Âncora CRM", href: "#ancora" },
   { label: "Resultados", href: "#resultados" },
+  { label: "Dúvidas", href: "#duvidas" },
 ] as const;

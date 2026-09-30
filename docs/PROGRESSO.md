@@ -1,5 +1,32 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-09-30 — Redesign v2 no padrão V4 (branch `redesign-v4`, prévia) ✅
+Pedido do Roberto: site "feio e mal construído"; espelhar a V4 Company (parede de clientes, números
+com mapa, cor da marca com força), mapa só da Região dos Lagos, +R$ 70 mi e +70 clientes ativos,
+Âncora CRM como parte do método. Decisão em [ADR 0007](adr/0007-redesign-v4-azul-barlow.md).
+- **Erros encontrados no site no ar:** título do hero sobre o rosto dos sócios (ilegível no celular);
+  telas inteiras vazias esperando animação de entrada; preço embaralhado (`R$ !0,8@`); WhatsApp do
+  topo/menu/rodapé para `wa.me/5500000000000`; canonical/og:url/sitemap para `lonemidia.com.br`
+  (`NEXT_PUBLIC_SITE_URL` nunca foi cadastrada); sem imagem de compartilhamento; `#solucoes` era a
+  value-stack.
+- **Correção urgente** (commit separado na `main`, ainda não publicado): domínio real e WhatsApp
+  oficial (22) 98153-0700 (o mesmo do handoff da prospecção no lone-os).
+- **Página nova:** barra azul fixa; hero com tese + sócios recortados no palco azul; faixa de
+  setores; 21 logos brancos; números com ↗ e contagem; mapa SVG da Região dos Lagos (IBGE + Lagoa
+  de Araruama do OSM) com pinos; método em 4 passos numa moldura; seção azul do Âncora com a jornada
+  de um lead (rotulada "Ilustração"); depoimentos em vídeo; entregáveis reais da proposta;
+  formulário "menos de um minuto"; FAQ com JSON-LD; faixa final e rodapé com contatos.
+- **SEO:** título/descrição novos, `og.jpg` 1200×630, JSON-LD `ProfessionalService` com
+  `areaServed` nas cidades, FAQPage.
+- **Limpeza:** saem framer-motion e gsap; removidos 19 componentes da direção antiga.
+- **Scripts:** `scripts/gera-mapa.py` (baixa IBGE/OSM sozinho) e `scripts/logos-brancos.py`
+  (reproduz `public/clientes/` idêntico).
+- **Projeto movido para `~/dev/lone-midia-site`:** no Desktop (sincronizado com iCloud) o `tsc`
+  passava de 2 min; em `~/dev`, 3 s.
+- `tsc` limpo, `next build` limpo, detector do impeccable sem achados, 0 overflow em 375px, console
+  limpo. Os 2 erros de lint (ConsentBanner, LeadForm) já existiam e não foram tocados.
+- **Pendente:** ver o bloco "Redesign v2" em [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md).
+
 ## 2026-06-16 — Depoimentos viram carrossel de vídeos ✅
 - Seção `#resultados` deixou de ser cards de texto e virou **carrossel (Swiper 12)** de vídeos de clientes
   ([TestimonialCarousel](../src/components/sections/TestimonialCarousel.tsx)).

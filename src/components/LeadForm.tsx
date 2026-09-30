@@ -15,7 +15,7 @@ import { cn } from "@/lib/cn";
 type FormValues = z.input<typeof leadSchema>;
 
 const inputCls =
-  "w-full rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 text-ink placeholder:text-ink-mute/70 outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/30";
+  "min-h-12 w-full rounded-xl border border-white/15 bg-night/60 px-4 py-3 text-ink placeholder:text-ink-mute outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/40";
 const labelCls = "mb-1.5 block text-sm font-semibold text-ink";
 const errCls = "mt-1 text-xs text-strike";
 
@@ -122,7 +122,7 @@ export function LeadForm() {
     return (
       <div className="flex flex-col items-center justify-center rounded-2xl border border-success/30 bg-success/5 px-6 py-14 text-center">
         <CheckCircle2 className="h-14 w-14 text-success" aria-hidden="true" />
-        <h3 className="mt-5 font-display text-2xl font-bold tracking-tight text-ink">
+        <h3 className="mt-5 display text-3xl text-ink">
           Recebemos seu pedido!
         </h3>
         <p className="mt-3 max-w-sm text-ink-soft">
@@ -324,7 +324,7 @@ export function LeadForm() {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="inline-flex w-full items-center justify-center gap-2 rounded-full border-b-2 border-brand-deep bg-linear-to-b from-brand-hi to-brand px-7 py-4 text-base font-semibold text-white shadow-[0_8px_30px_-4px_rgba(0,64,255,0.5)] transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-hi focus-visible:ring-offset-2 focus-visible:ring-offset-coal disabled:cursor-not-allowed disabled:opacity-70"
+        className="inline-flex w-full items-center justify-center gap-2 rounded-full border-b-2 border-brand-deep bg-brand px-7 py-4 text-base font-semibold text-white shadow-[0_10px_24px_-10px_rgba(0,64,255,0.8)] transition hover:bg-brand-hi focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-hi focus-visible:ring-offset-2 focus-visible:ring-offset-coal disabled:cursor-not-allowed disabled:opacity-70"
       >
         {isSubmitting ? (
           <>

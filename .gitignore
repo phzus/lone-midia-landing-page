@@ -43,3 +43,7 @@ next-env.d.ts
 
 # claude code skills/tooling local
 /.claude/
+
+# cache do gerador de mapa
+scripts/.geo/
+scripts/.logos-folha.png

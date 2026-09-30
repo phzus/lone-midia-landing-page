@@ -2,14 +2,24 @@
 
 > Pendências sem resposta, por prioridade. Resolver → mover a info pro doc correto e remover daqui.
 
-## Status (2026-06-05)
-Landing **construída e rodando** (`bun run build` limpo; dev http://localhost:3000). **Fase atual:**
-1. ⏳ **Correções do cliente** — Pedro vai passar ajustes de visual/copy (registrar aqui quando chegarem).
-2. ⏳ **Animações GSAP** scroll-driven (pin/parallax no cinematográfico, spotlight no hero, count-up dos números).
+## Redesign v2 (30/09/2026) — bloqueia a produção
+1. **Cidades do mapa** — o Roberto confirmou "só Região dos Lagos", mas não a lista de cidades com
+   cliente ativo. `CIDADES_LAGOS` em `src/lib/content.ts` está com as 7 cidades (Saquarema, Araruama,
+   Iguaba Grande, São Pedro da Aldeia, Cabo Frio, Arraial do Cabo, Búzios) marcadas `CONFIRMAR`. O número
+   "7 cidades" e o texto "De Saquarema a Búzios" dependem disso.
+2. **Push no GitHub** — o repositório é do Pedro (`phzus`); o token fine-grained da Lone só lê
+   (push → 403). Opções: Pedro transfere o repo para `lonemidiamkt-collab`, ou Pedro dá o push, ou a
+   publicação continua pela CLI da Vercel (e o GitHub fica atrás — o próximo push do Pedro na `main`
+   sobrescreveria o site).
+3. **Correção urgente ainda não publicada** — commit `fix(seo/contato)` na `main` local: canonical
+   apontava para `lonemidia.com.br` e o WhatsApp para `wa.me/5500000000000`. Precisa de deploy de
+   produção autorizado.
+4. **Instagram** — o rodapé usa `instagram.com/lonemidia` (herdado); confirmar o @.
+5. **Sobrenome do Lucas** — o site cita os sócios só pelo primeiro nome.
 
 ## Conteúdo (dependência de go-live)
-- **Fonte Helvetica Now Display** — enviar os `.woff2` (Drive `.../site/fontes`) e confirmar **licença web** (Monotype). Build usa fallback Helvetica até lá.
-- **Depoimentos reais** — 4–8: resultado/número, texto (antes→depois→como), foto, nome, cargo+empresa+@. Hoje placeholder honesto.
+- **Fonte Helvetica Now Display** — nunca chegou; o redesign v2 usa Barlow/Barlow Condensed (ADR 0007). Se a licença chegar, pode substituir a Barlow do corpo.
+- ~~Depoimentos reais~~ → 5 vídeos reais no ar desde 16/06.
 - **Logos de clientes** — os 21 já rodam no carrossel (silhueta branca); confirmar permissão de uso e quais manter.
 
 ## Integrações / produção (preencher `.env.local`)
