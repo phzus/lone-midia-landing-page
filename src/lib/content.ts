@@ -19,9 +19,17 @@ export const CIDADES_LAGOS = [
   { id: 3305208, nome: "São Pedro da Aldeia" },
   { id: 3300704, nome: "Cabo Frio" },
   { id: 3300258, nome: "Arraial do Cabo" },
-  { id: 3300233, nome: "Armação dos Búzios" },
+  { id: 3300233, nome: "Armação dos Búzios", noMapa: "Búzios" }, // nome inteiro não cabe ao lado do pino
   { id: 3304524, nome: "Rio das Ostras" },
   { id: 3302403, nome: "Macaé" },
+] as const;
+
+// Bairros e distritos com cliente longe da sede do município: pino próprio no mapa (posição em
+// LOCAIS_LAGOS de src/lib/mapa-lagos.ts), logo depois da cidade de `depoisDe`, sem contar como
+// cidade. Roberto, 02/10/2026: "unamar cabo frio temos clientes lá" — Unamar fica em Tamoios, o
+// 2º distrito de Cabo Frio, no litoral entre Búzios e Rio das Ostras.
+export const LOCAIS_COM_CLIENTE = [
+  { id: "unamar", nome: "Unamar", cidade: "Cabo Frio", depoisDe: 3300233 },
 ] as const;
 
 // Ramos dos clientes que aparecem na parede de logos e nos depoimentos.

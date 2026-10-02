@@ -4,14 +4,15 @@ import { useEffect, useRef, useState } from "react";
 import {
   LAGOA_ARARUAMA_D,
   LAGOA_ROTULO,
+  LOCAIS_LAGOS,
   MAPA_VIEWBOX,
   MUNICIPIOS_LAGOS,
   VIZINHOS_D,
 } from "@/lib/mapa-lagos";
-import { CIDADES_LAGOS } from "@/lib/content";
+import { CIDADES_LAGOS, LOCAIS_COM_CLIENTE } from "@/lib/content";
 
-// Posição do rótulo de cada cidade em relação ao pino (unidades do viewBox).
-const ROTULO: Record<number, { dx: number; dy: number; lado: "esq" | "dir" }> = {
+// Posição do rótulo de cada pino (id do IBGE da cidade ou id do local), em unidades do viewBox.
+const ROTULO: Record<string, { dx: number; dy: number; lado: "esq" | "dir" }> = {
   3302700: { dx: -20, dy: -34, lado: "esq" }, // Maricá
   3305505: { dx: -22, dy: -34, lado: "esq" }, // Saquarema
   3300209: { dx: -16, dy: -76, lado: "esq" }, // Araruama
@@ -19,7 +20,8 @@ const ROTULO: Record<number, { dx: number; dy: number; lado: "esq" | "dir" }> = 
   3305208: { dx: 22, dy: -44, lado: "dir" }, // São Pedro da Aldeia
   3300704: { dx: 22, dy: -14, lado: "dir" }, // Cabo Frio
   3300258: { dx: 22, dy: -22, lado: "dir" }, // Arraial do Cabo
-  3300233: { dx: -14, dy: -86, lado: "esq" }, // Armação dos Búzios
+  3300233: { dx: 22, dy: -34, lado: "dir" }, // Armação dos Búzios ("Búzios" no mapa)
+  unamar: { dx: -22, dy: -34, lado: "esq" }, // Unamar (Cabo Frio)
   3304524: { dx: -22, dy: -34, lado: "esq" }, // Rio das Ostras
   3302403: { dx: -22, dy: -34, lado: "esq" }, // Macaé
 };
@@ -59,9 +61,16 @@ export function MapaLagos() {
     return () => io.disconnect();
   }, []);
 
+  // Um pino por cidade (na sede) e um por local com cliente (logo depois da cidade de `depoisDe`).
   const cidades = CIDADES_LAGOS.flatMap((c) => {
     const m = MUNICIPIOS_LAGOS.find((x) => x.id === c.id);
-    return m ? [{ ...c, sede: m.sede }] : [];
+    const noMapa = "noMapa" in c ? c.noMapa : c.nome;
+    const cidade = m ? [{ id: String(c.id), nome: noMapa as string, lista: c.nome as string, sede: m.sede }] : [];
+    const locais = LOCAIS_COM_CLIENTE.filter((l) => l.depoisDe === c.id).flatMap((l) => {
+      const p = LOCAIS_LAGOS.find((x) => x.id === l.id);
+      return p ? [{ id: l.id as string, nome: l.nome as string, lista: `${l.nome} (${l.cidade})`, sede: p.ponto }] : [];
+    });
+    return [...cidade, ...locais];
   });
 
   return (
@@ -69,7 +78,7 @@ export function MapaLagos() {
       <svg
         viewBox={MAPA_VIEWBOX}
         role="img"
-        aria-label={`Mapa da Região dos Lagos: ${cidades.map((c) => c.nome).join(", ")}.`}
+        aria-label={`Mapa da Região dos Lagos: ${cidades.map((c) => c.lista).join(", ")}.`}
         className="h-auto w-full"
       >
         <defs>
@@ -164,7 +173,7 @@ export function MapaLagos() {
             <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-brand text-xs font-bold text-white">
               {i + 1}
             </span>
-            {c.nome}
+            {c.lista}
           </li>
         ))}
       </ol>

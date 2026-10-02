@@ -21,6 +21,8 @@ def baixa(nome, url):
             f.write(dados)
     return json.load(open(caminho))
 CORE = [(3302700,'Maricá',-22.9194,-42.8186),(3305505,'Saquarema',-22.9203,-42.5103),(3300209,'Araruama',-22.8729,-42.3432),(3301876,'Iguaba Grande',-22.8392,-42.2289),(3305208,'São Pedro da Aldeia',-22.8392,-42.1028),(3300704,'Cabo Frio',-22.8894,-42.0286),(3300258,'Arraial do Cabo',-22.9661,-42.0278),(3300233,'Armação dos Búzios',-22.7469,-41.8817),(3304524,'Rio das Ostras',-22.5269,-41.9450),(3302403,'Macaé',-22.3708,-41.7869)]
+# Bairros e distritos com pino próprio (id, nome, município, lat, lon do OpenStreetMap/Nominatim).
+LOCAIS = [('unamar','Unamar',3300704,-22.6210466,-42.0035516)]
 CTX = [3304300,3305604,3301306,3305752,3301900,3303302,3304904,3300936,3301405,3305901,3303401,3300803,3304151]
 lat0 = math.radians(-22.85)
 def proj(lon, lat): return (lon*math.cos(lat0), -lat)
@@ -58,6 +60,7 @@ def path(rings_list, eps=0.6):
             out.append('M'+'L'.join(f'{x:.1f},{y:.1f}' for x,y in r)+'Z')
     return ''.join(out)
 core=[{'id':m,'nome':n,'d':path(polys[m]),'sede':[round(v,1) for v in tx(proj(lon,lat))]} for m,n,lat,lon in CORE]
+locais=[{'id':i,'nome':n,'municipio':m,'ponto':[round(v,1) for v in tx(proj(lon,lat))]} for i,n,m,lat,lon in LOCAIS]
 ctx=path([poly for m in CTX for poly in polys[m]], eps=1.2)
 lag=path(lagoa, eps=0.5)
 lag_pts=[tx(p) for poly in lagoa for ring in poly for p in ring]
@@ -78,6 +81,17 @@ export type Municipio = {{
 }};
 
 export const MUNICIPIOS_LAGOS: readonly Municipio[] = {json.dumps(core, ensure_ascii=False, indent=2)};
+
+export type Local = {{
+  id: string;
+  nome: string;
+  municipio: number;
+  /** Posição no mesmo sistema de coordenadas do viewBox (ponto do OpenStreetMap). */
+  ponto: readonly [number, number];
+}};
+
+/** Bairros e distritos que ganham pino próprio, longe da sede do município. */
+export const LOCAIS_LAGOS: readonly Local[] = {json.dumps(locais, ensure_ascii=False, indent=2)};
 
 /** Municípios vizinhos, só como contexto (fora da Região dos Lagos). */
 export const VIZINHOS_D = {json.dumps(ctx)};

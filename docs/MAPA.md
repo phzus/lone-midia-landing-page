@@ -22,3 +22,9 @@ Baixa o que faltar para `scripts/.geo/` (fora do git) e reescreve `src/lib/mapa-
 Os pinos saem de `CIDADES_LAGOS` em `src/lib/content.ts` (id do IBGE + nome). Tirar uma cidade da
 lista tira o pino, o rótulo e ajusta o número "N cidades". A posição do rótulo de cada cidade fica em
 `ROTULO` dentro de `src/components/sections/MapaLagos.tsx`.
+
+Bairros e distritos com cliente longe da sede do município (hoje só **Unamar**, em Tamoios, 2º
+distrito de Cabo Frio — Roberto, 02/10/2026) ganham pino próprio sem contar como cidade: o ponto vem
+de `LOCAIS` em `scripts/gera-mapa.py` (lat/lon do OpenStreetMap) e sai em `LOCAIS_LAGOS`; a ordem e o
+nome da lista ("Unamar (Cabo Frio)") ficam em `LOCAIS_COM_CLIENTE` de `content.ts`. No mapa,
+Armação dos Búzios aparece como "Búzios" (`noMapa`): o nome inteiro não cabe ao lado do pino.

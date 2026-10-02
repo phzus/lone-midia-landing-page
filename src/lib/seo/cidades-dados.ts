@@ -91,13 +91,14 @@ export const DADOS_CIDADES: readonly DadosCidade[] = [
     ],
     insights: [
       { titulo: "Morador e turista, campanhas separadas", texto: "Quem mora em Cabo Frio compra o ano todo; quem visita compra na temporada. Oferta, público e mensagem diferentes, cada um na sua campanha." },
-      { titulo: "Tamoios também é Cabo Frio", texto: "Com 72 mil moradores, o segundo distrito pede anúncio e oferta próprios, com o raio certo de cada loja." },
+      { titulo: "Tamoios também é Cabo Frio", texto: "Com 72 mil moradores, o segundo distrito, onde fica Unamar, pede anúncio e oferta próprios, com o raio certo de cada loja. A Lone tem clientes lá." },
       { titulo: "Temporada se planeja antes", texto: "Verba, criativo e estoque para dezembro a março são decididos em outubro e novembro, não na semana do Réveillon." },
       { titulo: "Muita concorrência, resposta rápida", texto: "Com quase 12 mil empresas na cidade, ganha quem responde primeiro no WhatsApp e manda o orçamento certo." },
     ],
     faq: [COMUM_FAQ_TEMPORADA("Cabo Frio")],
     clientes: ["Max Contabilidade", "Império dos Pisos", "Araruama Tintas", "Armazém do Ferro", "Contele Solar Energy", "Bodyskin"],
-    clientesTexto: "A Max Contabilidade, escritório contábil de Cabo Frio, é uma das empresas atendidas pela Lone.",
+    // Unamar: Roberto, 02/10/2026 ("unamar cabo frio temos clientes lá").
+    clientesTexto: "A Max Contabilidade, escritório contábil de Cabo Frio, é uma das empresas atendidas pela Lone, que também tem clientes em Unamar, no distrito de Tamoios.",
     vizinhas: ["sao-pedro-da-aldeia", "buzios", "araruama"],
     fontesLocais: [
       DISTRITOS,

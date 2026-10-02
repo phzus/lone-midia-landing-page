@@ -1,5 +1,12 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-02 (noite, 13) — Unamar no mapa ✅ NO AR
+- Pedido do Roberto: "falta no mapa adicionar Unamar, Cabo Frio, temos clientes lá". Unamar ganhou
+  pino próprio (nº 9, entre Búzios e Rio das Ostras), na posição do OpenStreetMap; continua contando
+  "10 cidades" (Unamar é distrito de Cabo Frio) e aparece como "Unamar (Cabo Frio)" na lista do celular.
+- O rótulo de Búzios estava exatamente onde o pino de Unamar caiu: virou "Búzios", à direita do pino.
+- Página de Cabo Frio: o insight de Tamoios e o texto de clientes citam Unamar.
+
 ## 2026-10-02 (noite, 12) — ficha do Google: descrição nova e 2 postagens ✅ NO AR
 - Duas postagens publicadas na ficha "Lone Mídia" com as artes de `public/ficha-google/`: "Entenda o
   que a Lone faz" e "Por que nos contratar" (3 anos, +70 clientes ativos, +R$ 70 milhões, G4
