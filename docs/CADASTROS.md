@@ -34,14 +34,13 @@ Depois, se der: Guia Visite Cabo Frio, Búzios Negócios e Network, InfoIsInfo M
 
 **Descrição curta (até 160 caracteres):**
 
-> Agência de marketing e vendas da Região dos Lagos: tráfego pago, Instagram, atendimento no WhatsApp e CRM pelo mesmo time. Diagnóstico gratuito.
+> Agência de marketing e vendas da Região dos Lagos: tráfego pago, Instagram e atendimento no WhatsApp pelo mesmo time. Diagnóstico gratuito.
 
 **Descrição longa:**
 
 > A Lone Mídia é uma assessoria de marketing e vendas da Região dos Lagos. Cuidamos do tráfego pago
 > no Meta e no Google, do Instagram (planejamento, artes e legendas pelo nosso time de design), da
-> consultoria comercial para o atendimento no WhatsApp e do CRM, com o Âncora CRM mostrando qual
-> anúncio virou venda. Tudo pelo mesmo time, com relatório semanal no WhatsApp, painel de resultados
+> consultoria comercial para o atendimento no WhatsApp. Tudo pelo mesmo time, com relatório semanal no WhatsApp, painel de resultados
 > e reunião mensal. Atendemos empresas de Maricá a Macaé. Mais de R$ 70 milhões em faturamento gerado
 > para clientes. Peça seu diagnóstico gratuito em lonemidia.com.
 
