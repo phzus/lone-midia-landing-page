@@ -7,6 +7,7 @@ import { Footer } from "@/components/sections/Footer";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { ComEnfase } from "@/components/ui/ComEnfase";
+import { CapaPost } from "@/components/blog/CapaPost";
 import { POSTS, dataPorExtenso, minutosDeLeitura, type Bloco } from "@/lib/blog";
 import { SITE } from "@/lib/site";
 
@@ -91,6 +92,7 @@ export default async function PostPage({ params }: Props) {
               <ComEnfase texto={post.titulo} enfase={post.enfase} />
             </h1>
             <p className="mt-6 text-xl leading-relaxed text-ink-soft">{post.resumo}</p>
+            <CapaPost post={post} tamanho="grande" className="mt-10 aspect-[21/9] w-full rounded-2xl ring-1 ring-white/10" />
 
             <div className="mt-10 border-t border-white/10 pt-4 text-[1.13rem] leading-[1.75] text-[#d6ddf3]">
               {post.corpo.map((b, i) => (

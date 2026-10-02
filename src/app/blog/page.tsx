@@ -5,6 +5,7 @@ import { Header } from "@/components/sections/Header";
 import { Footer } from "@/components/sections/Footer";
 import { Container } from "@/components/ui/Container";
 import { ComEnfase } from "@/components/ui/ComEnfase";
+import { CapaPost } from "@/components/blog/CapaPost";
 import { POSTS, dataPorExtenso, minutosDeLeitura } from "@/lib/blog";
 
 export const metadata: Metadata = {
@@ -34,21 +35,22 @@ export default function BlogPage() {
               <li key={p.slug}>
                 <Link
                   href={`/blog/${p.slug}`}
-                  className="group grid gap-3 py-8 transition-colors md:grid-cols-[12rem_1fr_auto] md:items-baseline md:gap-8"
+                  className="group grid gap-5 py-8 sm:grid-cols-[13rem_1fr] sm:items-center sm:gap-8"
                 >
-                  <span className="text-sm text-ink-mute">
-                    <span className="font-semibold text-brand-ink">{p.tag}</span> ·{" "}
-                    {dataPorExtenso(p.data)}
-                  </span>
+                  <CapaPost post={p} tamanho="media" className="aspect-[16/10] w-full rounded-xl ring-1 ring-white/10" />
                   <span>
-                    <span className="block text-2xl font-semibold leading-snug text-white group-hover:text-[#dce4ff]">
+                    <span className="text-sm text-ink-mute">
+                      <span className="font-semibold text-brand-ink">{p.tag}</span> · {dataPorExtenso(p.data)} ·{" "}
+                      {minutosDeLeitura(p)} min de leitura
+                    </span>
+                    <span className="mt-2 block text-2xl font-semibold leading-snug text-white group-hover:text-[#dce4ff]">
                       <ComEnfase texto={p.titulo} enfase={p.enfase} />
                     </span>
                     <span className="mt-2 block max-w-2xl leading-relaxed text-ink-soft">{p.resumo}</span>
-                  </span>
-                  <span className="inline-flex items-center gap-2 text-sm font-semibold text-white">
-                    {minutosDeLeitura(p)} min
-                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+                    <span className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-white">
+                      Ler matéria
+                      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+                    </span>
                   </span>
                 </Link>
               </li>

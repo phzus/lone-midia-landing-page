@@ -3,7 +3,7 @@
 > Pendências sem resposta, por prioridade. Resolver → mover a info pro doc correto e remover daqui.
 
 ## Redesign v2 (30/09/2026) — bloqueia a produção
-0. **Aprovar os 3 posts do blog** (`src/lib/blog.ts`, rascunhos de 02/10) e dizer a empresa/cidade
+0. **Aprovar os 5 posts do blog** (`src/lib/blog.ts`, rascunhos de 02/10) e dizer a empresa/cidade
    da Djana (o reel só diz "Igor da Djana").
 1. ~~Cidades do mapa~~ → **resolvido em 02/10**: 10 cidades (as 7 da Região dos Lagos + Maricá,
    Rio das Ostras e Macaé); o número "10 cidades com cliente" voltou.

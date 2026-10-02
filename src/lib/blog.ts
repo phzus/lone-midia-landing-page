@@ -14,7 +14,7 @@ export type Post = {
   /** Trecho do título que vai em itálico bold. */
   enfase: string;
   resumo: string;
-  tag: "IA" | "Anúncios" | "Estratégia";
+  tag: "IA" | "Anúncios" | "Estratégia" | "Redes sociais";
   data: string; // AAAA-MM-DD
   autor: string;
   corpo: readonly Bloco[];
@@ -71,6 +71,118 @@ export const POSTS: readonly Post[] = [
         tipo: "p",
         texto:
           "No fim, IA é ferramenta. O que faz a sua empresa vender é anúncio certo, conteúdo que sustenta o anúncio e um atendimento que fecha. A tecnologia só deixa esse trabalho mais rápido e mais bem medido.",
+      },
+    ],
+  },
+  {
+    slug: "dashboard-de-crescimento-das-redes",
+    titulo: "Dashboard de crescimento das redes: o que acompanhar no seu Instagram",
+    enfase: "o que acompanhar",
+    resumo:
+      "Seguidor novo é bom, mas não é tudo. Os números do Instagram que mostram se o perfil está ajudando a vender, e como ler a evolução mês a mês.",
+    tag: "Redes sociais",
+    data: "2026-10-02",
+    autor: "Equipe Lone Mídia",
+    corpo: [
+      {
+        tipo: "p",
+        texto:
+          "O Instagram é a vitrine que o cliente visita antes de chamar no WhatsApp. Por isso, no painel de resultados da Lone, ao lado dos anúncios, existe a aba Crescimento nas redes: ela mostra se o perfil da sua empresa está ganhando força com o tempo.",
+      },
+      { tipo: "h2", texto: "Os números que valem a pena" },
+      {
+        tipo: "lista",
+        itens: [
+          "Novos seguidores: o crescimento líquido do mês, já descontando quem deixou de seguir.",
+          "Alcance: quantas pessoas diferentes viram os seus posts. Mostra se o conteúdo está saindo da bolha.",
+          "Visitas ao perfil: quem se interessou o bastante para olhar a sua página inteira.",
+          "Cliques no WhatsApp e no link: o momento em que o seguidor vira contato.",
+          "Engajamento: curtidas, comentários, salvamentos e compartilhamentos, que indicam o que o seu público quer ver mais.",
+        ],
+      },
+      {
+        tipo: "destaque",
+        texto: "Seguidor que não visita o perfil nem chama no WhatsApp é número, não cliente.",
+      },
+      { tipo: "h2", texto: "Como ler a evolução" },
+      {
+        tipo: "p",
+        texto:
+          "Compare sempre com o mês anterior e olhe a tendência de três meses. Um post que estoura é ótimo, mas o que constrói a marca é a constância: alcance subindo aos poucos, mais visitas ao perfil e mais gente chamando no WhatsApp.",
+      },
+      { tipo: "h2", texto: "Onde o conteúdo e o anúncio se encontram" },
+      {
+        tipo: "p",
+        texto:
+          "Quem chega pelo anúncio quase sempre passa pelo perfil antes de chamar. Um Instagram parado, sem post recente, derruba a confiança e desperdiça a verba. É por isso que, na Lone, conteúdo e tráfego são planejados juntos: o post sustenta o anúncio, e o anúncio leva gente nova para o post.",
+      },
+      { tipo: "h2", texto: "O que fazer com esses números" },
+      {
+        tipo: "lista",
+        itens: [
+          "Repita os formatos que mais trouxeram visita ao perfil.",
+          "Coloque na pauta as datas fortes do seu ramo, com antecedência.",
+          "Use os comentários e as perguntas do Direct como ideia de post.",
+          "Leve a evolução para a reunião de alinhamento do mês.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "planejamento-e-reuniao-de-alinhamento",
+    titulo: "Planejamento e reunião de alinhamento: como a gente organiza o mês do seu marketing",
+    enfase: "organiza o mês",
+    resumo:
+      "Antes do mês começar, durante e no fechamento: o ritmo que faz anúncio, conteúdo e comercial andarem juntos, e o que você leva para a reunião.",
+    tag: "Estratégia",
+    data: "2026-10-02",
+    autor: "Equipe Lone Mídia",
+    corpo: [
+      {
+        tipo: "p",
+        texto:
+          "Marketing que vende não é feito no improviso. Na Lone, cada mês do cliente tem três momentos: o planejamento, o acompanhamento semanal e a reunião de alinhamento. É esse ritmo que impede o anúncio de ir para um lado e o comercial para o outro.",
+      },
+      { tipo: "h2", texto: "Antes do mês: planejamento estratégico" },
+      {
+        tipo: "lista",
+        itens: [
+          "Meta de cada campanha e quanto de verba ela recebe.",
+          "Pauta do Instagram, com as datas fortes do seu ramo.",
+          "Ofertas e produtos que vão ganhar destaque.",
+          "O que o concorrente está fazendo, para a gente se diferenciar.",
+        ],
+      },
+      { tipo: "h2", texto: "Durante o mês: acompanhamento" },
+      {
+        tipo: "p",
+        texto:
+          "Você acompanha o painel de resultados, atualizado todo dia, e recebe o relatório de crescimento toda semana no WhatsApp, com a leitura do que mudou e do que vamos ajustar. Se um anúncio piora, a gente mexe antes do mês acabar.",
+      },
+      { tipo: "h2", texto: "No fechamento: reunião de alinhamento" },
+      {
+        tipo: "p",
+        texto:
+          "Todo mês tem uma conversa com o time para olhar o que funcionou, o que não funcionou e o plano do mês seguinte. É aqui que número vira decisão.",
+      },
+      {
+        tipo: "destaque",
+        texto: "Ninguém conhece o seu caixa melhor que você. Traga os números da loja para a reunião.",
+      },
+      { tipo: "h2", texto: "O que levar para a reunião" },
+      {
+        tipo: "lista",
+        itens: [
+          "Quantas vendas vieram de clientes que chegaram pelo WhatsApp e pelo Instagram.",
+          "Produtos que saíram mais e os que estão parados no estoque.",
+          "Promoções, datas ou novidades da loja para o próximo mês.",
+          "O que os clientes têm perguntado no atendimento.",
+        ],
+      },
+      {
+        tipo: "p",
+        texto:
+          "Com isso na mesa, o plano do mês seguinte deixa de ser palpite e passa a ser ajuste fino em cima do que a sua empresa realmente vende.",
       },
     ],
   },

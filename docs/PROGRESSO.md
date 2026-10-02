@@ -1,5 +1,19 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-02 (noite, 2) — blog no molde da V4, abas Conteúdo e CRM, seção de dados menor ✅
+- **Blog na home** como o "Blog posts/notícias" da V4: post em destaque à esquerda (capa, selo,
+  título, data, "Ler matéria") e lista de 4 com miniatura à direita. Sem foto: capas desenhadas
+  em código (`components/blog/CapaPost.tsx`, degradê marinho → royal, grade e ícone do tema),
+  também no índice `/blog` e no topo de cada post. Dois posts novos (crescimento das redes;
+  planejamento e reunião de alinhamento) — 5 rascunhos aguardando aprovação.
+- **Aba Conteúdo:** entrou "Dashboard de crescimento das redes" e o exemplo virou o painel
+  "Crescimento nas redes" (novos seguidores, alcance, visitas ao perfil, curva do mês).
+- **Aba CRM (Âncora):** "controle total do seu atendimento" — controle das mensagens,
+  multicanal, rastreio de vendas, dashboard do comercial, funil e agenda; exemplo virou uma caixa
+  de entrada do Âncora (canal, etapa e origem de cada conversa + números do mês).
+- **"Dados e IA"** ficou compacta: as 6 frentes em linha curta ao lado do painel de exemplo.
+- Armadilha: `CapaPost` forçava `relative` e anulava o `absolute` do destaque (altura 0).
+
 ## 2026-10-02 (noite) — reels no lugar dos vídeos, seção de painel e IA, blog ✅
 - **Depoimentos:** os 5 vídeos antigos saíram; entraram os 3 reels que o Roberto escolheu
   (Bazar Ribeiro, Hentzy Acabamentos, Djana), baixados do Instagram com autorização dele

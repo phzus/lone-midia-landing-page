@@ -67,7 +67,7 @@ export const CLIENTES = [
   { nome: "Atlas", src: "/clientes/19.png", w: 64, h: 64 },
 ] as const;
 
-export type Demo = "relatorio" | "calendario" | "conversa" | "jornada";
+export type Demo = "relatorio" | "crescimento" | "conversa" | "ancora";
 
 // As quatro frentes que a Lone opera. Entregáveis: proposta comercial (docs/BRIEFING-CLIENTE.md),
 // rotina do lone-os (relatório semanal, reunião mensal, datas comemorativas) e README do Âncora.
@@ -101,9 +101,10 @@ export const SOLUCOES = [
       "Planejamento estratégico do mês",
       "Artes e legendas feitas pelo nosso time de design",
       "Datas comemorativas do seu ramo na pauta",
+      "Dashboard de crescimento das redes",
       "Reunião mensal de alinhamento",
     ],
-    demo: "calendario",
+    demo: "crescimento",
   },
   {
     id: "vendas",
@@ -124,18 +125,19 @@ export const SOLUCOES = [
   {
     id: "crm",
     aba: "CRM",
-    resumo: "Nenhum lead se perde",
-    titulo: "Âncora CRM: nenhum lead se perde",
-    enfase: "nenhum lead se perde",
+    resumo: "Controle total do atendimento",
+    titulo: "Âncora CRM: controle total do seu atendimento",
+    enfase: "controle total",
     texto:
-      "Todo lead que o anúncio gera cai no Âncora com a campanha de origem. Você passa a ver qual anúncio vende, não só qual anúncio dá clique.",
+      "Todas as conversas da sua empresa num lugar só, com a origem de cada cliente. Você vê quem chamou, quem foi atendido, o que virou venda e qual anúncio trouxe essa venda.",
     itens: [
-      "WhatsApp, Instagram Direct e Messenger numa caixa só",
-      "Funil de vendas com cada conversa no estágio certo",
-      "Agenda com lembrete de reunião",
-      "Venda ligada ao anúncio que trouxe o cliente",
+      "Controle total das mensagens da sua equipe",
+      "Multicanal: WhatsApp, Instagram Direct e Messenger numa caixa só",
+      "Rastreio de vendas, do anúncio ao caixa",
+      "Dashboard de resultados do comercial",
+      "Funil de vendas e agenda com lembrete",
     ],
-    demo: "jornada",
+    demo: "ancora",
   },
 ] as const satisfies ReadonlyArray<{
   id: string;
@@ -163,14 +165,31 @@ export const CONVERSA_EXEMPLO = [
   { de: "loja", texto: "Perfeito. Separei 2 opções que ficam lindas em sala. Te mando as fotos com o total já calculado pros 30 m²?" },
 ] as const;
 
-// ILUSTRAÇÃO (dados fictícios, rotulados na tela): o caminho de um lead dentro do Âncora.
-export const JORNADA_LEAD = [
-  { hora: "09:12", evento: "Clicou no anúncio", detalhe: "Instagram · campanha “Oferta de inverno”" },
-  { hora: "09:13", evento: "Chamou no WhatsApp", detalhe: "Conversa aberta no Âncora com a origem" },
-  { hora: "09:31", evento: "Qualificado pelo time", detalhe: "Perfil e faturamento conferidos" },
-  { hora: "Dia 2", evento: "Reunião marcada", detalhe: "Na agenda do Âncora, com lembrete" },
-  { hora: "Dia 4", evento: "Venda fechada · R$ 4.800", detalhe: "Atribuída à “Oferta de inverno”", venda: true },
-] as const;
+export const CRESCIMENTO_EXEMPLO = {
+  kpis: [
+    { rotulo: "Novos seguidores", valor: "+312", delta: "+28%" },
+    { rotulo: "Alcance", valor: "18.920", delta: "+24%" },
+    { rotulo: "Visitas ao perfil", valor: "2.140", delta: "+17%" },
+  ],
+  // seguidores acumulados no mês, semana a semana
+  serie: [0, 38, 71, 120, 164, 210, 268, 312],
+  pauta: "12 posts no mês · Dia das Crianças (12/10) na pauta",
+} as const;
+
+export const ANCORA_EXEMPLO = {
+  conversas: [
+    { nome: "Carla Mendes", canal: "whatsapp", trecho: "Fechado! Pode mandar o boleto", etapa: "Venda", origem: "Oferta de inverno" },
+    { nome: "João Pedro", canal: "instagram", trecho: "Tem pra pronta entrega?", etapa: "Em conversa", origem: "Remarketing" },
+    { nome: "Ana Lúcia", canal: "messenger", trecho: "Pode ser amanhã às 10h", etapa: "Reunião", origem: "Google · pesquisa" },
+    { nome: "Marcos Silva", canal: "whatsapp", trecho: "Oi, vi o anúncio", etapa: "Novo", origem: "Oferta de inverno" },
+  ],
+  numeros: [
+    { rotulo: "Conversas hoje", valor: "37" },
+    { rotulo: "Em negociação", valor: "14" },
+    { rotulo: "Vendas rastreadas no mês", valor: "R$ 41.300" },
+  ],
+} as const;
+
 
 // Depoimentos em vídeo: os 3 reels do @lonemidia escolhidos pelo Roberto (02/10/2026), baixados
 // do Instagram (720x1280, H.264) para tocar no próprio site. Nomes e empresas vêm da legenda e da
