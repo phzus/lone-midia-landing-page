@@ -1,5 +1,16 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-02 (noite, 10) — post "furada?", IndexNow, kits de cadastro ✅ NO AR
+- Post `/blog/marketing-digital-e-furada` (pergunta em 9 das 11 buscas locais), com os motivos de
+  cancelamento da RD Station 2026; ligado ao guia de preço e ao hub da região.
+- IndexNow: chave em `public/815525a8f4e2f1a56c7ac6445ce14cc2.txt`, `node scripts/indexnow.mjs`
+  depois de cada publicação (202 Accepted, 29 endereços). Avisa o Bing, que alimenta ChatGPT/Copilot.
+- Search Console: o domínio já tem um TXT `google-site-verification` no DNS (Cloudflare) — alguém já
+  verificou antes. Falta o Roberto entrar com a conta Google no navegador do app para conferir quem é
+  dono, enviar o sitemap e pedir indexação. Mesmo para o Instagram (nome e bio propostos na conversa).
+- Kits para o Roberto: [PERFIL-GOOGLE.md](PERFIL-GOOGLE.md) e [CADASTROS.md](CADASTROS.md) (criar
+  conta nos diretórios é dele).
+
 ## 2026-10-02 (noite, 9) — site novo em produção + SEO por cidade, serviço e ramo ✅ NO AR
 O Roberto deu o OK ("pode publicar") e pediu SEO "muito bem construído", da região e do Brasil.
 - **Produção:** o site novo entrou no ar em www.lonemidia.com. O antigo tinha 3 botões de WhatsApp
