@@ -10,7 +10,7 @@ export function Clientes() {
       <Container>
         <div className="mx-auto max-w-3xl text-center">
           <Users className="mx-auto h-7 w-7 text-brand" aria-hidden="true" />
-          <h2 className="display mt-3 text-[clamp(2.4rem,5vw,3.75rem)]">Clientes Lone</h2>
+          <h2 className="display mt-3 text-[clamp(2.1rem,4.4vw,3.25rem)] font-medium">Clientes Lone</h2>
           <div className="fio mx-auto mt-5 max-w-xl" />
           <p className="mt-5 text-lg text-ink-soft">
             Tem loja de piso, tinta, farmácia, oficina, pet shop e academia

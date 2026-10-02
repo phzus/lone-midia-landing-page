@@ -3,13 +3,13 @@ import { cn } from "@/lib/cn";
 type Variant = "primary" | "outline" | "inverse";
 type Size = "md" | "lg";
 
-// Botão retangular em caixa alta condensada, como os da V4 e as caixas das artes da Lone.
+// Botão retangular, frase em caixa baixa e semibold — como o "Falar com especialista" das LPs da V4.
 const base =
-  "inline-flex min-h-11 items-center justify-center gap-2 rounded-md text-center font-display font-bold uppercase tracking-[0.06em] transition-[background-color,color,border-color,transform] duration-200 active:translate-y-px focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-night disabled:cursor-not-allowed disabled:opacity-60";
+  "inline-flex min-h-11 items-center justify-center gap-2 rounded-md text-center font-semibold whitespace-nowrap transition-[background-color,color,border-color,transform] duration-200 active:translate-y-px focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-night disabled:cursor-not-allowed disabled:opacity-60";
 
 const sizes: Record<Size, string> = {
   md: "px-5 py-2.5 text-[0.95rem]",
-  lg: "px-7 py-4 text-lg",
+  lg: "px-7 py-4 text-[1.05rem]",
 };
 
 const variants: Record<Variant, string> = {

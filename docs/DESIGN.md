@@ -1,9 +1,12 @@
-# Design — Lone Mídia (v3, 30/09/2026)
+# Design — Lone Mídia (v3.1, 02/10/2026)
 
 > v1 (junho) era "noir cinematográfico"; v2 (manhã de 30/09) era preto + azul elétrico
 > com as fotos dos sócios. O Roberto reprovou a v2: **"repaginar total, sem foto nenhuma,
 > nada do site antigo"** e mandou as artes do Instagram @lonemidia como referência do azul
 > ("essa cor das artes"). A v3 é isso. Referência de estrutura continua sendo a V4 Company.
+> **v3.1 (02/10):** ele não gostou da condensada e mandou a LP da V4 "Faça de 2026 o ano mais
+> lucrativo" como referência de fonte e de formulário → IBM Plex Sans em caixa baixa com
+> ênfase em itálico bold, e o formulário subiu para a primeira dobra num cartão branco.
 
 ## Contrato da direção
 
@@ -17,9 +20,11 @@
 - **HISTÓRIA:** "Marketing que vira venda" → as quatro frentes funcionando (exemplos
   rotulados) → pedido de diagnóstico → quem já vende (logos, segmentos, R$ 70 mi, mapa,
   vídeos) → dúvidas → "Contrate a Lone".
-- **PRIMEIRA DOBRA:** barra royal com logo, menu e "Contrate a Lone" (branco). Centro:
-  kicker, "MARKETING QUE" em branco e "VIRA VENDA" em azul numa tarja branca, caixa azul
-  com a frase de prova, dois botões. Ao fundo, palavras do serviço em azul sobre azul.
+- **PRIMEIRA DOBRA (LP da V4):** barra royal com logo, menu e "Contrate a Lone". À esquerda:
+  selo branco "Para empresas que faturam acima de R$ 100 mil/mês", título "Marketing que
+  *vira venda* na sua empresa", texto de prova, lista com fios e 4 logos de clientes. À
+  direita: cartão branco "Fale com um *especialista*" com o formulário. No celular a ordem é
+  título → formulário → lista.
 - **FORMA:** o cânone da categoria (V4) vestido com o material das artes da própria Lone.
 
 ## Cor (medida nas artes do Instagram)
@@ -47,20 +52,28 @@ branco (tarja, cartões de exemplo). Verde só no ícone de WhatsApp e no sucess
 
 ## Tipografia
 
-Barlow Condensed 800 (títulos, botões, abas, números) + Barlow 400–700 (corpo), via
-`next/font/google`. Hero `clamp(3.6rem, 11vw, 8.5rem)`, H2 `clamp(2.4rem, 5vw, 3.75rem)`,
-número principal `clamp(3.5rem, 9vw, 6rem)`. Botões em caixa alta com tracking `0.06em`.
+**IBM Plex Sans** (400/500/600/700, normal e itálico) para tudo, via `next/font/google` —
+a fonte da LP da V4 que o Roberto mandou. Títulos em caixa baixa, peso 500–600, tracking
+`-0.025em`; **o trecho que importa vai em itálico bold** (`.enfase`, azul claro `#9DB3FF`
+no marinho, royal no branco). Hero `clamp(2.6rem, 5.4vw, 4.25rem)`, H2
+`clamp(2.1rem, 4.4vw, 3.25rem)`. Botões em frase normal, semibold, sem quebrar linha.
+Caixa alta só no `.kicker` e no `.selo`. (A Barlow Condensed da v3 foi reprovada.)
 
 ## Componentes
 
-- **`.tarja`** — fundo branco, texto royal, em título (hero e "menos de um minuto").
-- **`.caixa`** — fundo royal, texto branco, raio 6px, logo abaixo do título do hero.
+- **`.selo`** — branco com texto marinho em caixa alta (o selo amarelo da V4, nas cores da
+  Lone); usado para o corte de faturamento no topo.
+- **`.enfase`** — itálico bold; é o único destaque de título.
 - **`.luz`** — radial royal no topo sobre degradê marinho → night (hero e formulário).
 - **`.moldura`** — degradê panel → coal com borda royal 1px, raio 20px (soluções, formulário).
-- **Botão** — retangular (raio 6px), caixa alta condensada; primário royal, contorno
+- **Botão** — retangular (raio 6px), frase normal semibold; primário royal, contorno
   branco 35%, inverso branco com texto royal.
-- **Abas de soluções** — 4 abas com ícone (Mídia, Conteúdo, Vendas, CRM), sublinhado royal
-  na ativa, setas do teclado navegam.
+- **Formulário** — cartão branco, campos de 56px com borda `#D3D9E6` e a pergunta dentro,
+  botão royal largo; erro em `#C8261D`, Turnstile claro. Um só formulário, no topo; todo CTA
+  da página leva a `#formulario`.
+- **Abas de soluções** — 4 cartões preenchidos (ícone, nome, uma linha do que é); a ativa
+  fica royal. O painel embaixo traz "01 / 04", título com ênfase, lista com fios e o cartão
+  de exemplo. Setas do teclado navegam; no celular as abas viram 2×2 sem ícone.
 - **Cartão de exemplo** — branco, título condensado, selo "Exemplo"; é o que ocupa o lugar
   de foto em cada solução (relatório, calendário, conversa, jornada no Âncora).
 - **Parede de clientes** — 21 logos brancos em 3×7 / 7×3, grade com fios royal.

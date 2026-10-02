@@ -1,7 +1,6 @@
 import { Header } from "@/components/sections/Header";
 import { Hero } from "@/components/sections/Hero";
 import { Solucoes } from "@/components/sections/Solucoes";
-import { Diagnostico } from "@/components/sections/Diagnostico";
 import { Clientes } from "@/components/sections/Clientes";
 import { SetoresFaixa } from "@/components/sections/SetoresFaixa";
 import { RegiaoLagos } from "@/components/sections/RegiaoLagos";
@@ -11,7 +10,8 @@ import { Footer } from "@/components/sections/Footer";
 import { MetaPixel } from "@/components/MetaPixel";
 import { ConsentBanner } from "@/components/ConsentBanner";
 
-// Ordem da V4: tese → soluções → pedido → prova (clientes, setores, números+mapa, vídeos) → dúvidas.
+// Primeira dobra = LP da V4 (argumento + formulário); depois soluções e a prova (clientes, setores,
+// números + mapa, vídeos) e dúvidas. Todo CTA volta para o formulário do topo.
 export default function Home() {
   return (
     <>
@@ -19,7 +19,6 @@ export default function Home() {
       <main>
         <Hero />
         <Solucoes />
-        <Diagnostico />
         <Clientes />
         <SetoresFaixa />
         <RegiaoLagos />

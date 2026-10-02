@@ -16,9 +16,9 @@ type FormValues = z.input<typeof leadSchema>;
 
 // Campos brancos com a pergunta dentro (padrão V4); o rótulo continua existindo para leitor de tela.
 const inputCls =
-  "min-h-12 w-full rounded-md border-2 border-transparent bg-white px-4 py-3 text-night placeholder:text-[#5a6380] outline-none transition focus:border-brand-ink focus:ring-2 focus:ring-brand-ink/40";
+  "min-h-14 w-full rounded-md border border-[#d3d9e6] bg-white px-4 py-3 text-[1.02rem] text-night placeholder:text-[#6b7390] outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/25";
 const labelCls = "sr-only";
-const errCls = "mt-1 text-xs text-strike";
+const errCls = "mt-1 text-xs font-medium text-[#c8261d]";
 
 function maskPhone(v: string): string {
   const d = v.replace(/\D/g, "").slice(0, 11);
@@ -121,12 +121,12 @@ export function LeadForm() {
 
   if (done) {
     return (
-      <div className="flex flex-col items-center justify-center rounded-2xl border border-success/30 bg-success/5 px-6 py-14 text-center">
-        <CheckCircle2 className="h-14 w-14 text-success" aria-hidden="true" />
-        <h3 className="mt-5 display text-3xl text-white">
+      <div className="flex flex-col items-center justify-center px-2 py-14 text-center">
+        <CheckCircle2 className="h-14 w-14 text-[#1a9e55]" aria-hidden="true" />
+        <h3 className="mt-5 display text-3xl text-night">
           Recebemos seu pedido!
         </h3>
-        <p className="mt-3 max-w-sm text-ink-soft">
+        <p className="mt-3 max-w-sm text-[#4a5270]">
           Um especialista vai analisar seu cenário e te chamar em até 48h pelo
           WhatsApp. Fica de olho.
         </p>
@@ -136,7 +136,12 @@ export function LeadForm() {
 
   return (
     <form onSubmit={handleSubmit(onSubmit)} noValidate className="space-y-3.5">
-      <p className="display pb-2 text-3xl">Peça seu diagnóstico gratuito</p>
+      <div className="pb-2">
+        <p className="display text-[1.7rem] text-night">
+          Fale com um <span className="enfase text-brand">especialista</span>
+        </p>
+        <p className="mt-1 text-sm text-[#4a5270]">Diagnóstico gratuito. Leva menos de um minuto.</p>
+      </div>
       {/* Honeypot — invisível para humanos */}
       <div className="absolute left-[-9999px]" aria-hidden="true">
         <label>
@@ -158,7 +163,7 @@ export function LeadForm() {
           id="nomeCompleto"
           autoComplete="name"
           placeholder="Qual é o seu nome e sobrenome?"
-          className={cn(inputCls, errors.nomeCompleto && "border-strike/60")}
+          className={cn(inputCls, errors.nomeCompleto && "border-[#c8261d]")}
           {...register("nomeCompleto")}
         />
         {errors.nomeCompleto && (
@@ -176,7 +181,7 @@ export function LeadForm() {
             inputMode="tel"
             autoComplete="tel-national"
             placeholder="Seu WhatsApp com DDD"
-            className={cn(inputCls, errors.whatsapp && "border-strike/60")}
+            className={cn(inputCls, errors.whatsapp && "border-[#c8261d]")}
             {...register("whatsapp", {
               onChange: (e) => {
                 e.target.value = maskPhone(e.target.value);
@@ -195,7 +200,7 @@ export function LeadForm() {
             id="empresa"
             autoComplete="organization"
             placeholder="Qual o nome da sua empresa?"
-            className={cn(inputCls, errors.empresa && "border-strike/60")}
+            className={cn(inputCls, errors.empresa && "border-[#c8261d]")}
             {...register("empresa")}
           />
           {errors.empresa && <p className={errCls}>{errors.empresa.message}</p>}
@@ -212,7 +217,7 @@ export function LeadForm() {
           inputMode="email"
           autoComplete="email"
           placeholder="Qual o seu e-mail corporativo?"
-          className={cn(inputCls, errors.emailCorporativo && "border-strike/60")}
+          className={cn(inputCls, errors.emailCorporativo && "border-[#c8261d]")}
           {...register("emailCorporativo")}
         />
         {errors.emailCorporativo && (
@@ -228,7 +233,7 @@ export function LeadForm() {
           <select
             id="segmento"
             defaultValue=""
-            className={cn(inputCls, errors.segmento && "border-strike/60")}
+            className={cn(inputCls, errors.segmento && "border-[#c8261d]")}
             {...register("segmento")}
           >
             <option value="" disabled>
@@ -251,7 +256,7 @@ export function LeadForm() {
           <select
             id="faturamento"
             defaultValue=""
-            className={cn(inputCls, errors.faturamento && "border-strike/60")}
+            className={cn(inputCls, errors.faturamento && "border-[#c8261d]")}
             {...register("faturamento")}
           >
             <option value="" disabled>
@@ -275,9 +280,9 @@ export function LeadForm() {
         </label>
         <textarea
           id="maiorDesafio"
-          rows={3}
+          rows={2}
           placeholder="Qual o seu maior desafio hoje? Ex.: o lead chega e não fecha"
-          className={cn(inputCls, "resize-none", errors.maiorDesafio && "border-strike/60")}
+          className={cn(inputCls, "resize-none", errors.maiorDesafio && "border-[#c8261d]")}
           {...register("maiorDesafio")}
         />
         {errors.maiorDesafio && (
@@ -285,7 +290,7 @@ export function LeadForm() {
         )}
       </div>
 
-      <label className="flex items-start gap-3 text-sm text-ink-soft">
+      <label className="flex items-start gap-3 text-sm text-[#4a5270]">
         <input
           type="checkbox"
           className="mt-1 h-4 w-4 shrink-0 accent-brand"
@@ -296,7 +301,7 @@ export function LeadForm() {
           <Link
             href="/politica-de-privacidade"
             target="_blank"
-            className="text-white underline underline-offset-2"
+            className="font-medium text-brand underline underline-offset-2"
           >
             Política de Privacidade
           </Link>{" "}
@@ -313,12 +318,12 @@ export function LeadForm() {
           siteKey={siteKey}
           onSuccess={setToken}
           onExpire={() => setToken(null)}
-          options={{ theme: "dark" }}
+          options={{ theme: "light" }}
         />
       )}
 
       {formError && (
-        <p className="rounded-lg border border-strike/30 bg-strike/10 px-4 py-2.5 text-sm text-strike">
+        <p className="rounded-md border border-[#f3c4c0] bg-[#fdecea] px-4 py-2.5 text-sm text-[#a5241b]">
           {formError}
         </p>
       )}
@@ -326,7 +331,7 @@ export function LeadForm() {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-md bg-brand px-7 py-4 font-display text-lg font-bold uppercase tracking-[0.06em] text-white shadow-[0_10px_24px_-12px_rgba(31,75,250,0.9)] transition hover:bg-brand-hi focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-panel disabled:cursor-not-allowed disabled:opacity-70"
+        className="inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-md bg-brand px-7 py-4 text-[1.08rem] font-semibold text-white shadow-[0_12px_24px_-12px_rgba(31,75,250,0.9)] transition hover:bg-brand-hi focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-white disabled:cursor-not-allowed disabled:opacity-70"
       >
         {isSubmitting ? (
           <>
@@ -337,7 +342,7 @@ export function LeadForm() {
         )}
       </button>
 
-      <p className="flex items-center justify-center gap-1.5 text-center text-xs text-ink-mute">
+      <p className="flex items-center justify-center gap-1.5 text-center text-xs text-[#5a6380]">
         <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
         Resposta em até 48h. Sem custo e sem compromisso.
       </p>

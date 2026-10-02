@@ -51,7 +51,7 @@ export function Header() {
               <li key={l.href}>
                 <a
                   href={l.href}
-                  className="font-display text-[1.05rem] font-bold uppercase tracking-[0.04em] text-on-brand-soft transition-colors hover:text-white"
+                  className="text-[0.98rem] font-medium text-on-brand-soft transition-colors hover:text-white"
                 >
                   {l.label}
                 </a>
@@ -72,7 +72,7 @@ export function Header() {
           </a>
           <a
             href="#formulario"
-            className="inline-flex min-h-11 items-center rounded-md bg-white px-4 font-display text-[0.95rem] font-bold uppercase tracking-[0.06em] text-brand transition hover:bg-[#eef2ff] sm:px-5"
+            className="inline-flex min-h-11 items-center rounded-md bg-white px-4 text-[0.95rem] font-semibold text-brand transition hover:bg-[#eef2ff] sm:px-5"
           >
             Contrate a Lone
           </a>
@@ -121,7 +121,7 @@ export function Header() {
                 <a
                   href={l.href}
                   onClick={() => setOpen(false)}
-                  className="display text-5xl text-white"
+                  className="display text-4xl text-white"
                 >
                   {l.label}
                 </a>
@@ -133,7 +133,7 @@ export function Header() {
             <a
               href="#formulario"
               onClick={() => setOpen(false)}
-              className="inline-flex min-h-14 items-center justify-center rounded-md bg-white font-display text-lg font-bold uppercase tracking-[0.06em] text-brand"
+              className="inline-flex min-h-14 items-center justify-center rounded-md bg-white text-lg font-semibold text-brand"
             >
               Contrate a Lone
             </a>

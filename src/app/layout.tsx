@@ -1,20 +1,16 @@
 import type { Metadata, Viewport } from "next";
-import { Barlow, Barlow_Condensed } from "next/font/google";
+import { IBM_Plex_Sans } from "next/font/google";
 import "./globals.css";
 import { SITE } from "@/lib/site";
 import { CIDADES_LAGOS } from "@/lib/content";
 
-const barlow = Barlow({
+// A fonte das LPs da V4 que o Roberto mandou como referência (02/10/2026): grotesca de
+// largura normal, frase em caixa baixa e o trecho de ênfase em itálico bold.
+const plex = IBM_Plex_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
-  variable: "--font-barlow",
-  display: "swap",
-});
-
-const barlowCondensed = Barlow_Condensed({
-  subsets: ["latin"],
-  weight: ["700", "800"],
-  variable: "--font-barlow-condensed",
+  style: ["normal", "italic"],
+  variable: "--font-plex",
   display: "swap",
 });
 
@@ -98,7 +94,7 @@ export default function RootLayout({
   return (
     <html
       lang="pt-BR"
-      className={`${barlow.variable} ${barlowCondensed.variable} h-full antialiased`}
+      className={`${plex.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <body className="min-h-full bg-night text-ink" suppressHydrationWarning>

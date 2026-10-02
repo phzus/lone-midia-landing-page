@@ -1,5 +1,18 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-02 — v3.1: fonte da LP da V4 e formulário no topo ✅
+Pedido do Roberto (prints da prévia + LP da V4 "Faça de 2026 o ano mais lucrativo"): trocar a
+fonte, melhorar "Tudo que sua empresa precisa…" e o formulário. [ADR 0009](adr/0009-plex-e-formulario-no-topo.md).
+- **Fonte:** IBM Plex Sans (identificada pelo print da LP; a V4 bloqueia o navegador e o curl),
+  títulos em caixa baixa com ênfase em itálico bold.
+- **Topo = LP da V4:** selo de faturamento, título, prova, lista com fios, 4 logos; cartão branco
+  "Fale com um especialista" com o formulário. No celular o formulário vem logo após o título.
+- **Soluções:** abas grandes preenchidas + painel com contador, lista e exemplo.
+- **Formulário:** campos claros com borda, 56px, erro vermelho legível no branco; seção antiga
+  removida (um formulário só).
+- og.jpg refeito em Plex (TTF do repositório oficial da IBM; o caminho do google/fonts devolve HTML).
+- Não deu para abrir a gravação de tela (pasta TemporaryItems bloqueada pelo macOS).
+
 ## 2026-09-30 (tarde) — v3: repaginação total, sem foto, azul das artes ✅
 O Roberto reprovou a v2: "repaginar total", sem foto nenhuma, nada do site antigo; mandou as
 artes do Instagram como referência do azul. Decisão em [ADR 0008](adr/0008-v3-sem-foto-azul-das-artes.md).

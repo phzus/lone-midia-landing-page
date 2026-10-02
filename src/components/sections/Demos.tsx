@@ -8,7 +8,7 @@ function Cartao({ titulo, rotulo, children }: { titulo: string; rotulo: string; 
   return (
     <figure className="rounded-2xl bg-white p-5 text-night shadow-[0_24px_48px_-20px_rgba(0,0,0,0.7)] sm:p-6">
       <div className="flex items-center justify-between gap-4 border-b border-[#e3e8f5] pb-4">
-        <p className="font-display text-xl font-bold uppercase">{titulo}</p>
+        <p className="text-lg font-semibold">{titulo}</p>
         <span className="shrink-0 rounded bg-[#eaf0ff] px-2.5 py-1 text-xs font-semibold text-brand">
           {rotulo}
         </span>

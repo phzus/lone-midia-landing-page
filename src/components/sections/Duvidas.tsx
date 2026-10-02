@@ -16,7 +16,7 @@ export function Duvidas() {
   return (
     <section id="duvidas" className="bg-night py-20 sm:py-28">
       <Container className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
-        <h2 className="display text-[clamp(2.4rem,5vw,3.75rem)]">Perguntas frequentes</h2>
+        <h2 className="display text-[clamp(2.1rem,4.4vw,3.25rem)] font-medium">Perguntas frequentes</h2>
         <div className="border-t border-white/10">
           {DUVIDAS.map((d) => (
             <details key={d.pergunta} className="group border-b border-white/10">

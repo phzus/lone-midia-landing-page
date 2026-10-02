@@ -12,7 +12,7 @@ export function Footer() {
       <section className="bg-brand py-16 sm:py-20" aria-labelledby="chamada-final">
         <Container className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-end">
           <div>
-            <h2 id="chamada-final" className="display max-w-3xl text-[clamp(2.4rem,5.5vw,4.25rem)] text-white">
+            <h2 id="chamada-final" className="display max-w-3xl text-[clamp(2.2rem,4.8vw,3.5rem)] font-medium text-white">
               Pronto pra sua empresa vender mais?
             </h2>
             <p className="mt-5 max-w-xl text-lg text-on-brand-soft">
@@ -44,7 +44,7 @@ export function Footer() {
             </div>
 
             <nav aria-label="Rodapé">
-              <p className="font-display text-lg font-bold uppercase tracking-[0.06em] text-white">Navegue</p>
+              <p className="text-sm font-semibold uppercase tracking-[0.12em] text-ink-mute">Navegue</p>
               <ul className="mt-4 space-y-1">
                 {NAV_LINKS.map((l) => (
                   <li key={l.href}>
@@ -62,7 +62,7 @@ export function Footer() {
             </nav>
 
             <div>
-              <p className="font-display text-lg font-bold uppercase tracking-[0.06em] text-white">Fale com a Lone</p>
+              <p className="text-sm font-semibold uppercase tracking-[0.12em] text-ink-mute">Fale com a Lone</p>
               <ul className="mt-4 space-y-1">
                 <li>
                   <a href={whatsappHref()} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-3 text-ink-soft hover:text-white">

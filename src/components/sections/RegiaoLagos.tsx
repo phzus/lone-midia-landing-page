@@ -13,8 +13,8 @@ export function RegiaoLagos() {
     <section id="regiao" className="relative overflow-hidden bg-coal py-20 sm:py-28">
       <Container className="grid items-center gap-14 lg:grid-cols-[0.95fr_1.05fr] lg:gap-10">
         <div>
-          <h2 className="display text-[clamp(2.4rem,5vw,3.75rem)]">
-            A assessoria de vendas da <span className="text-brand-hi">Região dos Lagos</span>
+          <h2 className="display text-[clamp(2.1rem,4.4vw,3.25rem)] font-medium">
+            A assessoria de vendas da <span className="enfase text-[#9db3ff]">Região dos Lagos</span>
           </h2>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-soft">
             Anúncio, Instagram e atendimento cuidados de perto, por um time que
@@ -34,7 +34,7 @@ export function RegiaoLagos() {
                     aria-hidden="true"
                   />
                   <span
-                    className={`display leading-none whitespace-nowrap ${i === 0 ? "text-[clamp(3.5rem,9vw,6rem)]" : "text-[clamp(2.4rem,6vw,4.25rem)]"}`}
+                    className={`display font-bold leading-none whitespace-nowrap ${i === 0 ? "text-[clamp(3.5rem,9vw,6rem)]" : "text-[clamp(2.4rem,6vw,4.25rem)]"}`}
                   >
                     <Contador valor={n.valor} prefixo={n.prefixo} sufixo={n.sufixo} />
                   </span>

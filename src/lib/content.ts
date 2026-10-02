@@ -75,7 +75,9 @@ export const SOLUCOES = [
   {
     id: "midia",
     aba: "Mídia",
+    resumo: "Anúncio no Meta e no Google",
     titulo: "Tráfego pago que traz cliente, não curtida",
+    enfase: "cliente, não curtida",
     texto:
       "Anúncio no Meta e no Google mirado em quem tem perfil e bolso pra comprar de você. Cada real investido entra com meta de venda.",
     itens: [
@@ -89,7 +91,9 @@ export const SOLUCOES = [
   {
     id: "conteudo",
     aba: "Conteúdo",
+    resumo: "Instagram pronto pra vender",
     titulo: "Instagram pronto pra quem chega do anúncio",
+    enfase: "pronto pra quem chega",
     texto:
       "Antes de chamar no WhatsApp, o cliente olha o seu perfil. O nosso time de social e design deixa ele pronto pra vender.",
     itens: [
@@ -103,7 +107,9 @@ export const SOLUCOES = [
   {
     id: "vendas",
     aba: "Vendas",
+    resumo: "Atendimento que fecha",
     titulo: "Atendimento que fecha no WhatsApp",
+    enfase: "fecha no WhatsApp",
     texto:
       "Lead bom mal atendido vira lead perdido. A gente organiza o seu comercial pra responder rápido e conduzir até o fechamento.",
     itens: [
@@ -117,7 +123,9 @@ export const SOLUCOES = [
   {
     id: "crm",
     aba: "CRM",
+    resumo: "Nenhum lead se perde",
     titulo: "Âncora CRM: nenhum lead se perde",
+    enfase: "nenhum lead se perde",
     texto:
       "Todo lead que o anúncio gera cai no Âncora com a campanha de origem. Você passa a ver qual anúncio vende, não só qual anúncio dá clique.",
     itens: [
@@ -131,7 +139,10 @@ export const SOLUCOES = [
 ] as const satisfies ReadonlyArray<{
   id: string;
   aba: string;
+  resumo: string;
   titulo: string;
+  /** Trecho do título que vai em itálico bold. */
+  enfase: string;
   texto: string;
   itens: readonly string[];
   demo: Demo;
