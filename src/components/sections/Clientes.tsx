@@ -6,7 +6,7 @@ import { CLIENTES } from "@/lib/content";
 
 export function Clientes() {
   return (
-    <section id="clientes" className="bg-night py-20 sm:py-28">
+    <section id="clientes" className="py-20 sm:py-28">
       <Container>
         <div className="mx-auto max-w-3xl text-center">
           <Users className="mx-auto h-7 w-7 text-brand" aria-hidden="true" />

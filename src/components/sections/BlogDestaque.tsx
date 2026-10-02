@@ -11,7 +11,7 @@ export function BlogDestaque() {
   const lista = resto.slice(0, 4);
 
   return (
-    <section id="blog" className="bg-night py-20 sm:py-28">
+    <section id="blog" className="py-20 sm:py-28">
       <Container>
         <div className="text-center">
           <Newspaper className="mx-auto h-8 w-8 text-brand" aria-hidden="true" />

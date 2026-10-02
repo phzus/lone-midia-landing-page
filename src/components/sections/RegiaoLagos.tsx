@@ -10,7 +10,7 @@ export function RegiaoLagos() {
   const cidades = { valor: CIDADES_LAGOS.length, prefixo: "", sufixo: "", rotulo: "cidades com cliente Lone" };
 
   return (
-    <section id="regiao" className="relative overflow-hidden bg-coal py-20 sm:py-28">
+    <section id="regiao" className="relative overflow-hidden bg-coal/75 py-20 sm:py-28">
       <Container className="grid items-center gap-14 lg:grid-cols-[0.95fr_1.05fr] lg:gap-10">
         <div>
           <h2 className="display text-[clamp(2.1rem,4.4vw,3.25rem)] font-medium">

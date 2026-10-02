@@ -119,7 +119,7 @@ export default async function PostPage({ params }: Props) {
   return (
     <>
       <Header />
-      <main className="luz">
+      <main className="bg-night/60">
         <Container className="pt-12 pb-24 sm:pt-16">
           <article className="mx-auto max-w-[44rem]">
             <nav aria-label="Você está em" className="text-sm text-ink-mute">

@@ -4,6 +4,7 @@ import "./globals.css";
 import { SITE } from "@/lib/site";
 import { CIDADES_LAGOS } from "@/lib/content";
 import { MetaPixel } from "@/components/MetaPixel";
+import { FundoMarca } from "@/components/ui/FundoMarca";
 import { ConsentBanner } from "@/components/ConsentBanner";
 
 // A fonte das LPs da V4 que o Roberto mandou como referência (02/10/2026): grotesca de
@@ -100,6 +101,7 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body className="min-h-full bg-night text-ink" suppressHydrationWarning>
+        <FundoMarca />
         {children}
         <MetaPixel />
         <ConsentBanner />

@@ -19,7 +19,7 @@ export default function BlogPage() {
   return (
     <>
       <Header />
-      <main className="luz">
+      <main className="bg-night/40">
         <Container className="pt-16 pb-24 sm:pt-20">
           <p className="kicker">Blog da Lone</p>
           <h1 className="display mt-4 max-w-3xl text-[clamp(2.4rem,5vw,3.75rem)] font-medium">

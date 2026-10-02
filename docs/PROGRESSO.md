@@ -1,5 +1,16 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-02 (noite, 5) — fundo da marca no site todo, mais escuro ✅ (não publicado)
+Pedido do Roberto: o topo estava "sujo" (linha do arco passando atrás do texto) e o fundo
+precisava estar nas outras telas também.
+- Fundo virou uma camada única fixa na tela (`FundoMarca`, no layout), atrás de todas as
+  seções e do blog; seções de fundo night ficaram transparentes e as `coal` viraram `coal/75`.
+- Mais escuro: opacidade 0,36 e as linhas finas dos arcos desfocadas na própria imagem (agora
+  são brilho, não traço). WebP caiu para 27 KB / 9 KB.
+- Véu extra onde se lê muito (post do blog, política, rodapé). Classe `.luz` removida (sem uso).
+- Conferido em 1440×900 e 390×844 (topo, soluções, painel, clientes, mapa, depoimentos, blog,
+  dúvidas, rodapé, índice e post do blog).
+
 ## 2026-10-02 (noite, 4) — fundo da marca no topo ✅ (não publicado)
 - Arte de fundo enviada pelo Roberto entrou só no topo (atrás do título e do formulário), em WebP
   (41 KB desktop / 10 KB celular), com camada escura para leitura. Recomendado não usar no site

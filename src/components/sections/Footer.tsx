@@ -26,7 +26,7 @@ export function Footer() {
         </Container>
       </section>
 
-      <div className="bg-night pt-16 pb-10">
+      <div className="bg-night/60 pt-16 pb-10">
         <Container>
           <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr]">
             <div>

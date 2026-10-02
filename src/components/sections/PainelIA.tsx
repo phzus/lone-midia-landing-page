@@ -92,7 +92,7 @@ function PainelExemplo() {
 
 export function PainelIA() {
   return (
-    <section id="tecnologia" className="relative overflow-hidden bg-coal py-16 sm:py-20">
+    <section id="tecnologia" className="relative overflow-hidden bg-coal/75 py-16 sm:py-20">
       <Container className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
         <div>
           <p className="kicker">Dados e IA a favor da venda</p>

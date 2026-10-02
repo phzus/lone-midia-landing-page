@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function PoliticaPrivacidade() {
   return (
-    <div className="min-h-screen bg-night">
+    <div className="min-h-screen bg-night/70">
       <header className="border-b border-white/8">
         <Container className="flex items-center justify-between py-5">
           <Link href="/" className="relative block h-7 w-[124px]">

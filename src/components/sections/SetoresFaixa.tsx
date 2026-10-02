@@ -4,7 +4,7 @@ import { SETORES } from "@/lib/content";
 export function SetoresFaixa() {
   const itens = [...SETORES, ...SETORES];
   return (
-    <section aria-labelledby="setores-titulo" className="overflow-hidden bg-night pt-4">
+    <section aria-labelledby="setores-titulo" className="overflow-hidden pt-4">
       <h2 id="setores-titulo" className="display px-4 pb-6 text-center text-[clamp(1.6rem,3.5vw,2.4rem)]">
         Marketing pros mais diversos <span className="enfase text-[#9db3ff]">segmentos</span>
       </h2>

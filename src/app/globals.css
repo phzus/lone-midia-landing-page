@@ -88,11 +88,6 @@ body {
   }
 
   /* Luz das artes: o royal acendendo do topo sobre o marinho. */
-  .luz {
-    background:
-      radial-gradient(75% 55% at 50% 0%, rgb(31 75 250 / 0.55), transparent 72%),
-      linear-gradient(180deg, var(--color-navy), var(--color-night) 85%);
-  }
 
   .fio {
     height: 1px;

@@ -27,7 +27,7 @@ export function Solucoes() {
   };
 
   return (
-    <section id="solucoes" className="bg-night py-20 sm:py-28">
+    <section id="solucoes" className="py-20 sm:py-28">
       <Container>
         <div className="grid gap-6 lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
           <div>

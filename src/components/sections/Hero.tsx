@@ -19,24 +19,13 @@ export function Hero() {
   const logos = VITRINE.map((n) => CLIENTES.find((c) => c.nome === n)).filter((c) => c !== undefined);
 
   return (
-    <section id="inicio" className="relative isolate overflow-hidden bg-night">
-      {/* Fundo da marca (arcos de luz royal + o "M" da Lone em contorno), enviado pelo Roberto em
-          02/10/2026. Versão em pé no celular. A camada escura do lado esquerdo segura a leitura
-          do título e do destaque azul-claro sobre os arcos mais brilhantes. */}
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
-        <picture className="block h-full w-full">
-          <source media="(min-width: 768px)" srcSet="/fundos/topo.webp" />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/fundos/topo-celular.webp"
-            alt=""
-            fetchPriority="high"
-            decoding="async"
-            className="h-full w-full object-cover object-[60%_top] md:object-center"
-          />
-        </picture>
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(2,10,38,0.55)_0%,rgba(2,10,38,0.3)_45%,rgba(2,10,38,0)_75%)] max-md:bg-[linear-gradient(180deg,rgba(2,10,38,0.35)_0%,rgba(2,10,38,0.55)_35%,rgba(2,10,38,0.8)_100%)]" />
-      </div>
+    <section id="inicio" className="relative isolate overflow-hidden">
+      {/* O fundo da marca vem de FundoMarca (layout). Aqui só escurece o lado do texto, para o
+          título e o destaque azul-claro não disputarem com o arco de cima. */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(2,10,38,0.6)_0%,rgba(2,10,38,0.35)_45%,rgba(2,10,38,0)_70%)] max-md:bg-[linear-gradient(180deg,rgba(2,10,38,0.45)_0%,rgba(2,10,38,0.6)_40%,rgba(2,10,38,0.75)_100%)]"
+      />
 
       {/* No celular a ordem é argumento → formulário → lista; no desktop o formulário ocupa a coluna da direita. */}
       <Container className="grid gap-x-14 gap-y-10 pt-12 pb-16 sm:pt-16 lg:grid-cols-[1.05fr_0.95fr] lg:grid-rows-[auto_1fr] lg:pt-20 lg:pb-24">

@@ -3,7 +3,7 @@ import { TestimonialCarousel } from "./TestimonialCarousel";
 
 export function Resultados() {
   return (
-    <section id="resultados" className="overflow-hidden bg-coal py-20 sm:py-28">
+    <section id="resultados" className="overflow-hidden bg-coal/75 py-20 sm:py-28">
       <Container>
         <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
           <h2 className="display text-[clamp(2.1rem,4.4vw,3.25rem)] font-medium">

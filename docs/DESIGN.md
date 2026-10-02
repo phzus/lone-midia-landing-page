@@ -37,7 +37,7 @@ inferior `#02134A`/`#031248`.
 | `--color-night` | `#020A26` | fundo global (marinho quase preto) | — |
 | `--color-coal` | `#04113A` | seção alternada | — |
 | `--color-panel` | `#071A52` | topo do degradê dos painéis | — |
-| `--color-navy` | `#031248` | base das artes; água do mapa; fundo da `.luz` | — |
+| `--color-navy` | `#031248` | base das artes; água do mapa | — |
 | `--color-brand` | `#1F4BFA` | royal das artes: barra, botões, caixas, tarja, pinos | branco sobre ele 6,1:1 · ele sobre branco 6,1:1 · sobre o marinho 3,2:1 (só display) |
 | `--color-brand-hi` | `#3A63FF` | hover; palavra de destaque em título sobre `coal`/painel | 3,9:1 sobre coal |
 | `--color-brand-ink` | `#7F9CFF` | azul para texto pequeno sobre o marinho | 7,5:1 |
@@ -64,7 +64,6 @@ Caixa alta só no `.kicker` e no `.selo`. (A Barlow Condensed da v3 foi reprovad
 - **`.selo`** — branco com texto marinho em caixa alta (o selo amarelo da V4, nas cores da
   Lone); usado para o corte de faturamento no topo.
 - **`.enfase`** — itálico bold; é o único destaque de título.
-- **`.luz`** — radial royal no topo sobre degradê marinho → night (hero e formulário).
 - **`.moldura`** — degradê panel → coal com borda royal 1px, raio 20px (soluções, formulário).
 - **Botão** — retangular (raio 6px), frase normal semibold; primário royal, contorno
   branco 35%, inverso branco com texto royal.
@@ -83,11 +82,23 @@ Caixa alta só no `.kicker` e no `.selo`. (A Barlow Condensed da v3 foi reprovad
 
 ## Imagem
 
-**Fundo do topo:** arte da marca enviada pelo Roberto em 02/10/2026 (arcos de luz royal sobre
-marinho, com o "M" da Lone em contorno) — `public/fundos/topo.webp` (2000×1125, 41 KB) e
-`topo-celular.webp` (recorte em pé, 10 KB, enquadrado em 60% para pegar a parte clara do arco).
-Só no topo: nas seções de leitura o fundo continua liso. Camada escura à esquerda (desktop) e
-de cima para baixo (celular) para o título e o azul-claro da ênfase continuarem legíveis.
+**Fundo do site:** arte da marca enviada pelo Roberto em 02/10/2026 (arcos de luz royal sobre
+marinho, com o "M" da Lone em contorno) — `public/fundos/topo.webp` (2000×1125, 27 KB) e
+`topo-celular.webp` (recorte em pé, 9 KB, enquadrado em 60%). Uma camada só, fixa na tela
+(`components/ui/FundoMarca.tsx`, no layout): o conteúdo rola por cima e toda dobra mostra um
+pedaço dela, inclusive o blog.
+
+- **Apagada de propósito:** opacidade 0,36 sobre o night e as linhas finas dos arcos já
+  desfocadas na própria imagem (desfoque gaussiano de 3,2 px no desktop, 1,6 px no celular).
+  Na primeira versão o arco nítido passava atrás do título e o Roberto achou "sujo"; fundo é
+  clima, não informação. Se trocar a arte, refazer o desfoque (a original está no histórico do
+  git, commit db62e92).
+- **Seções sem fundo próprio:** as de fundo night ficaram transparentes. As que eram `coal`
+  viraram `coal/75`, para manter o ritmo de faixas sem esconder o fundo. Faixa de setores e
+  chamada final continuam royal sólido.
+- **Véu nas páginas de leitura:** índice do blog `night/40`, post `night/60`, política
+  `night/70`, rodapé `night/60`. No topo, um degradê escuro do lado do texto segura o título.
+- `h-lvh` na camada evita o pulo da imagem no celular quando a barra do navegador some.
 
 **Nenhuma foto de pessoa no site** (decisão do Roberto, 30/09/2026). Única exceção: os
 vídeos de depoimento dos clientes, que ele mandou manter. `og.jpg` é só tipografia.
