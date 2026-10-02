@@ -338,7 +338,10 @@ export function LeadForm() {
             <Loader2 className="h-5 w-5 animate-spin" /> Enviando…
           </>
         ) : (
-          "Quero meu diagnóstico gratuito"
+          <>
+            <span className="sm:hidden">Quero meu diagnóstico</span>
+            <span className="hidden sm:inline">Quero meu diagnóstico gratuito</span>
+          </>
         )}
       </button>
 

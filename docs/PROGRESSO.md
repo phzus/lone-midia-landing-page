@@ -1,5 +1,11 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-02 (noite, 4) — fundo da marca no topo ✅ (não publicado)
+- Arte de fundo enviada pelo Roberto entrou só no topo (atrás do título e do formulário), em WebP
+  (41 KB desktop / 10 KB celular), com camada escura para leitura. Recomendado não usar no site
+  todo: compete com o texto nas seções de leitura e não acompanha página longa.
+- Botão do formulário encurtado no celular ("Quero meu diagnóstico") para não quebrar linha.
+
 ## 2026-10-02 (noite, 3) — blog com dados de mercado e acabamento de SEO ✅ (não publicado)
 Pedido do Roberto: blog só para SEO, "bem construído", com informação de mercado; **não colocar no ar**.
 - **Pesquisa de mercado** feita por um agente separado, com cada número conferido na página da fonte:

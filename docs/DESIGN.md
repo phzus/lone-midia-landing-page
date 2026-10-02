@@ -83,6 +83,12 @@ Caixa alta só no `.kicker` e no `.selo`. (A Barlow Condensed da v3 foi reprovad
 
 ## Imagem
 
+**Fundo do topo:** arte da marca enviada pelo Roberto em 02/10/2026 (arcos de luz royal sobre
+marinho, com o "M" da Lone em contorno) — `public/fundos/topo.webp` (2000×1125, 41 KB) e
+`topo-celular.webp` (recorte em pé, 10 KB, enquadrado em 60% para pegar a parte clara do arco).
+Só no topo: nas seções de leitura o fundo continua liso. Camada escura à esquerda (desktop) e
+de cima para baixo (celular) para o título e o azul-claro da ênfase continuarem legíveis.
+
 **Nenhuma foto de pessoa no site** (decisão do Roberto, 30/09/2026). Única exceção: os
 vídeos de depoimento dos clientes, que ele mandou manter. `og.jpg` é só tipografia.
 

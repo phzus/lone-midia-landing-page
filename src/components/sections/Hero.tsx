@@ -19,11 +19,23 @@ export function Hero() {
   const logos = VITRINE.map((n) => CLIENTES.find((c) => c.nome === n)).filter((c) => c !== undefined);
 
   return (
-    <section id="inicio" className="luz relative isolate overflow-hidden">
-      {/* Arcos de luz, como os círculos de fundo das LPs da V4 e o brilho das artes da Lone. */}
+    <section id="inicio" className="relative isolate overflow-hidden bg-night">
+      {/* Fundo da marca (arcos de luz royal + o "M" da Lone em contorno), enviado pelo Roberto em
+          02/10/2026. Versão em pé no celular. A camada escura do lado esquerdo segura a leitura
+          do título e do destaque azul-claro sobre os arcos mais brilhantes. */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute -top-[30rem] -left-[22rem] h-[48rem] w-[48rem] rounded-full bg-[radial-gradient(closest-side,rgba(58,99,255,0.45),rgba(31,75,250,0.08)_70%,transparent)]" />
-        <div className="absolute -right-[20rem] -bottom-[26rem] h-[44rem] w-[44rem] rounded-full bg-[radial-gradient(closest-side,rgba(31,75,250,0.5),rgba(31,75,250,0.06)_70%,transparent)]" />
+        <picture className="block h-full w-full">
+          <source media="(min-width: 768px)" srcSet="/fundos/topo.webp" />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/fundos/topo-celular.webp"
+            alt=""
+            fetchPriority="high"
+            decoding="async"
+            className="h-full w-full object-cover object-[60%_top] md:object-center"
+          />
+        </picture>
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(2,10,38,0.55)_0%,rgba(2,10,38,0.3)_45%,rgba(2,10,38,0)_75%)] max-md:bg-[linear-gradient(180deg,rgba(2,10,38,0.35)_0%,rgba(2,10,38,0.55)_35%,rgba(2,10,38,0.8)_100%)]" />
       </div>
 
       {/* No celular a ordem é argumento → formulário → lista; no desktop o formulário ocupa a coluna da direita. */}
