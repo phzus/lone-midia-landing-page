@@ -31,11 +31,13 @@ Rank Local (Macaé, 48), Meet Publicidade (Rio das Ostras, 37).
 - **Endereço** passou a aparecer (OK do Roberto): Av. Getúlio Vargas, 221 - Sala 403 - Centro,
   Araruama - RJ, 28979-129 (o do CNPJ). Já aparece aplicado na edição, com o alfinete no Centro de
   Araruama. O Google pode pedir nova verificação.
-- **Pendências de decisão do Roberto vistas na ficha:** (1) há uma mudança de nome pendente, de
-  "Lone Mídia" para "Lone Mídia - Agência de Marketing", que não foi feita pelo assistente —
-  palavra-chave no nome vai contra a regra do Google e pode suspender a ficha; (2) horário marcado
-  como aberto todos os dias, inclusive domingo, 8h às 18h; (3) "Chat" vazio (dá para ligar o
-  WhatsApp); (4) site cadastrado como https://lonemidia.com/ (funciona, redireciona para o www).
+- **Resolvido com o OK do Roberto (02/10, em revisão do Google):** nome de volta para só "Lone
+  Mídia" (alguém tinha mudado para "Lone Mídia - Agência de Marketing", contra a regra do Google);
+  horário segunda a sexta 8h–18h, sábado e domingo fechados; chat com WhatsApp
+  https://wa.me/5522981530700. Site segue cadastrado como https://lonemidia.com/ (redireciona).
+- Já depois das mudanças, o painel mostrava "Agência de marketing digital em Araruama, Rio de
+  Janeiro" e "Áreas atendidas: Araruama e as proximidades", e a busca já trazia a página nova
+  "Agência de marketing em Araruama - Lone Mídia".
 
 ## 1. Avaliações (o que mais pesa)
 
