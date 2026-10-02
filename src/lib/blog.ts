@@ -207,6 +207,86 @@ export const POSTS: readonly Post[] = [
     fontes: [F.censo, F.cempre, F.datareportal, F.instagram2026, F.whatsapp2026, F.avaliacoes, F.googleLocal],
   },
   {
+    slug: "marketing-digital-e-furada",
+    titulo: "O marketing digital é uma furada? Quando funciona e quando vira dinheiro jogado fora",
+    enfase: "é uma furada?",
+    resumo:
+      "A pergunta aparece em quase toda busca por agência de marketing na Região dos Lagos. A resposta honesta: não é, mas vira furada quando mede a coisa errada. Os sinais e o que perguntar antes de contratar.",
+    tag: "Estratégia",
+    palavraChave: "marketing digital é furada",
+    data: "2026-10-02",
+    autor: "Equipe Lone Mídia",
+    corpo: [
+      {
+        tipo: "p",
+        texto:
+          "Resposta curta: não é. O cliente está no digital. Numa pesquisa do Opinion Box, 73% dos usuários disseram que já compraram algo que descobriram no Instagram, e 77% dos usuários de WhatsApp conversam com empresas pelo aplicativo. O que vira furada é o marketing que mede a coisa errada, promete o que não controla ou não conversa com quem vende.",
+      },
+      { tipo: "h2", texto: "Por que tanta gente acha que é furada" },
+      {
+        tipo: "p",
+        texto:
+          "As próprias agências contam por que perdem clientes. Na pesquisa Panorama 2026 da RD Station, com 349 agências e consultorias, o principal motivo de cancelamento é o cliente não perceber valor no serviço (16%), seguido de mudança de prioridades do cliente (13%) e expectativas desalinhadas (12%). Concorrência e preço aparecem com 10% cada.",
+      },
+      {
+        tipo: "p",
+        texto:
+          "Na maioria das vezes, o problema não é o canal. É o combinado: o que se esperava, como se mede e quem enxerga o resultado. Quando o dono só recebe print de alcance e seguidor, ele não tem como saber se o marketing está vendendo, e conclui que não está.",
+      },
+      { tipo: "h2", texto: "Os 5 sinais de que o seu marketing virou furada" },
+      {
+        tipo: "lista",
+        itens: [
+          "O relatório só traz curtida, alcance e seguidor, sem nenhuma conversa nem venda.",
+          "Ninguém sabe dizer quantas vendas vieram do anúncio.",
+          "O anúncio traz conversa, mas ela demora horas para ser respondida.",
+          "Prometeram resultado garantido antes de qualquer diagnóstico.",
+          "Anúncio, Instagram e atendimento são feitos por gente que não conversa entre si.",
+        ],
+      },
+      { tipo: "h2", texto: "Quando o marketing digital funciona" },
+      {
+        tipo: "lista",
+        itens: [
+          "Tem meta de venda: quantas vendas, de qual produto, em quanto tempo.",
+          "Mira o público certo: quem pode comprar, perto de onde você vende.",
+          "Tem atendimento rápido: um estudo clássico da Harvard Business Review mostrou que o contato na primeira hora tem muito mais chance de virar conversa qualificada.",
+          "Mede da conversa até a venda, num CRM, e não só até o clique.",
+          "Tem constância: semanas de teste e ajuste, não um anúncio de fim de semana.",
+        ],
+      },
+      { tipo: "destaque", texto: "Marketing digital não é furada. Furada é marketing sem meta de venda." },
+      { tipo: "h2", texto: "O que perguntar antes de contratar uma agência" },
+      {
+        tipo: "lista",
+        itens: [
+          "Como vocês medem resultado: por venda ou por alcance?",
+          "Quem vai cuidar da minha conta no dia a dia, e em quanto tempo responde?",
+          "Com que frequência eu recebo relatório, e o que vem nele além de número?",
+          "Vocês olham o meu atendimento também, ou só o anúncio?",
+          "Como fica a verba de anúncio e como fica o valor de vocês?",
+        ],
+      },
+      { tipo: "h2", texto: "Como a Lone trabalha" },
+      {
+        tipo: "p",
+        texto:
+          "Na Lone, anúncio, Instagram, atendimento e CRM são do mesmo time, e ninguém culpa o fornecedor do lado quando a venda não vem. Você acompanha num painel atualizado todo dia, recebe relatório no WhatsApp toda semana e tem reunião de alinhamento todo mês. Com o Âncora CRM, cada venda fica ligada ao anúncio que trouxe o cliente. E o primeiro passo é um diagnóstico gratuito, antes de qualquer proposta.",
+      },
+    ],
+    fontes: [
+      {
+        titulo: "Panorama de Marketing e Vendas 2026, agências e consultorias: motivos de perda de clientes (349 respostas)",
+        editora: "RD Station",
+        ano: "2026",
+        url: "https://www.rdstation.com/pesquisas/panorama-marketing-vendas/edicao-2026/agencias-consultorias/clientes/",
+      },
+      F.instagram2026,
+      F.whatsapp2026,
+      F.hbr,
+    ],
+  },
+  {
     slug: "ideias-de-marketing-para-loja-de-material-de-construcao",
     titulo: "Ideias de marketing para loja de material de construção: anúncio, Instagram e WhatsApp",
     enfase: "loja de material de construção",

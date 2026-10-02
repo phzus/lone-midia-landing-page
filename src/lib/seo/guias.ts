@@ -127,7 +127,7 @@ export const GUIA_PRECO: PaginaSeo = {
     },
   ],
   fontes: [RD_AGENCIAS, SINAPRO_MS],
-  relacionados: ["/calculadora-de-trafego-pago", "/trafego-pago", "/social-media", "/agencia-de-marketing"],
+  relacionados: ["/calculadora-de-trafego-pago", "/blog/marketing-digital-e-furada", "/trafego-pago", "/agencia-de-marketing"],
   servico: "Guia de preço de agência de marketing",
   atualizado: "2026-10-02",
 };

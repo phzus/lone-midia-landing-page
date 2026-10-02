@@ -189,7 +189,7 @@ export const HUB_REGIAO: PaginaSeo = {
   fontes: [FONTE_IBGE_CENSO, FONTE_IBGE_CEMPRE],
   clientes: ["Império dos Pisos", "Araruama Tintas", "Bruno Tintas", "Armazém do Ferro", "Max Contabilidade", "Contele Solar Energy"],
   depoimentos: true,
-  relacionados: ["/trafego-pago", "/marketing-para/lojas-de-material-de-construcao", "/marketing-para/loja-fisica", "/calculadora-de-trafego-pago"],
+  relacionados: ["/trafego-pago", "/quanto-custa-agencia-de-marketing", "/blog/marketing-digital-e-furada", "/marketing-para/lojas-de-material-de-construcao", "/marketing-para/loja-fisica", "/calculadora-de-trafego-pago"],
   servico: "Agência de marketing e vendas",
   area: DADOS_CIDADES.map((d) => d.nome),
   atualizado: "2026-10-02",
