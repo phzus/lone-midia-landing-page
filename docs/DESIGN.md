@@ -83,16 +83,22 @@ Caixa alta só no `.kicker` e no `.selo`. (A Barlow Condensed da v3 foi reprovad
 ## Imagem
 
 **Fundo do site:** arte da marca enviada pelo Roberto em 02/10/2026 (arcos de luz royal sobre
-marinho, com o "M" da Lone em contorno) — `public/fundos/topo.webp` (2000×1125, 27 KB) e
-`topo-celular.webp` (recorte em pé, 9 KB, enquadrado em 60%). Uma camada só, fixa na tela
+marinho, com o "M" da Lone em contorno). Original guardada em `assets/arte/fundo-marca-original.jpg`
+(2000×1125); os arquivos do site saem de `scripts/fundo-marca.py`: `public/fundos/topo.avif`
+(2880×1620, 29 KB, com `topo.webp` de reserva) e `topo-celular.avif` (1080×1743, 9 KB, recorte em
+pé do lado esquerdo, enquadrado em 60%). Uma camada só, fixa na tela
 (`components/ui/FundoMarca.tsx`, no layout): o conteúdo rola por cima e toda dobra mostra um
 pedaço dela, inclusive o blog.
 
-- **Apagada de propósito:** opacidade 0,36 sobre o night e as linhas finas dos arcos já
-  desfocadas na própria imagem (desfoque gaussiano de 3,2 px no desktop, 1,6 px no celular).
-  Na primeira versão o arco nítido passava atrás do título e o Roberto achou "sujo"; fundo é
-  clima, não informação. Se trocar a arte, refazer o desfoque (a original está no histórico do
-  git, commit db62e92).
+- **Apagada, mas nítida:** opacidade 0,36 sobre o night. O traço do arco é nítido e azul-claro (o
+  script comprime o branco dele), não desfocado. Histórico: a 1ª versão (arco branco nítido a
+  100%) ficou "suja" atrás do título; a 2ª (desfoque de 3,2 px + WebP q80 de 2000 px) ficou com
+  cara de baixa resolução e manchas no degradê — o Roberto pediu "melhorar qualidade".
+- **Por que o arquivo é claro e o escuro vem do CSS:** compressão com perda (AVIF/WebP) deixa
+  manchas de 1–2 tons no degradê escuro. Comprimindo a arte clara e escurecendo no navegador, a
+  mancha é multiplicada por 0,36 e some. Escurecer no arquivo e comprimir depois mancha.
+- **Resolução:** 2880 px de largura cobre tela retina de 1440 px. A arte original tem 2000 px;
+  a ampliação é feita no script (Lanczos, depois de limpar os blocos do JPEG com filtro guiado).
 - **Seções sem fundo próprio:** as de fundo night ficaram transparentes. As que eram `coal`
   viraram `coal/75`, para manter o ritmo de faixas sem esconder o fundo. Faixa de setores e
   chamada final continuam royal sólido.

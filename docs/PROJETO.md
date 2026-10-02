@@ -22,7 +22,7 @@ Variáveis: copie `.env.example` → `.env.local`. Sem elas, integrações (n8n/
 ## Estrutura da landing (v3, ordem da V4) → componente
 | # | Seção | Arquivo |
 |---|-------|---------|
-| 1 | Barra royal fixa (logo, menu, WhatsApp, "Contrate a Lone") | `src/components/sections/Header.tsx` |
+| 1 | Barra royal fixa (logo, menu, "Contrate a Lone") | `src/components/sections/Header.tsx` |
 | 2 | Topo no molde da LP da V4: argumento + formulário (cartão branco) | `Hero.tsx` + `src/components/LeadForm.tsx` |
 | 3 | Soluções em abas (Mídia, Conteúdo, Vendas, CRM) + cartões de exemplo | `Solucoes.tsx` + `Demos.tsx` |
 | 4 | Dados e IA: exemplo do painel + rotina (IA, relatórios, reunião, planejamento, benchmarking) | `PainelIA.tsx` |

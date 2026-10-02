@@ -1,5 +1,14 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-02 (noite, 6) — fundo com qualidade de tela retina; WhatsApp fora do topo ✅ (não publicado)
+- O fundo desfocado da leva anterior parecia imagem de baixa resolução e tinha manchas no
+  degradê. Refeito por `scripts/fundo-marca.py` a partir da arte original (agora guardada em
+  `assets/arte/`): limpa os blocos do JPEG, deixa o traço do arco azul-claro e nítido, amplia
+  para 2880 px e salva em AVIF (29 KB; 9 KB no celular) com WebP de reserva. O escurecimento
+  continua no CSS (0,36) — é o que faz as manchas da compressão sumirem.
+- Botão de WhatsApp tirado do cabeçalho (ícone no computador e botão no menu do celular): todo
+  pedido passa pelo formulário, que qualifica por faturamento. O número segue no rodapé.
+
 ## 2026-10-02 (noite, 5) — fundo da marca no site todo, mais escuro ✅ (não publicado)
 Pedido do Roberto: o topo estava "sujo" (linha do arco passando atrás do texto) e o fundo
 precisava estar nas outras telas também.

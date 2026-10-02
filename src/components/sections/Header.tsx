@@ -4,8 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
-import { NAV_LINKS, SITE, whatsappHref } from "@/lib/site";
-import { WhatsAppIcon } from "@/components/ui/BrandIcons";
+import { NAV_LINKS } from "@/lib/site";
 
 /** Barra azul fixa — o equivalente da faixa vermelha da V4. */
 export function Header() {
@@ -62,15 +61,6 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2 sm:gap-3">
-          <a
-            href={whatsappHref()}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`WhatsApp da Lone: ${SITE.whatsappDisplay}`}
-            className="hidden h-11 w-11 items-center justify-center rounded-md border border-white/35 text-white transition hover:border-white hover:bg-white/10 sm:flex"
-          >
-            <WhatsAppIcon className="h-5 w-5" />
-          </a>
           <Link
             href="/#formulario"
             className="inline-flex min-h-11 items-center rounded-md bg-white px-4 text-[0.95rem] font-semibold text-brand transition hover:bg-[#eef2ff] sm:px-5"
@@ -138,15 +128,6 @@ export function Header() {
             >
               Contrate a Lone
             </Link>
-            <a
-              href={whatsappHref()}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-14 items-center justify-center gap-2 rounded-md border border-white/40 font-semibold text-white"
-            >
-              <WhatsAppIcon className="h-5 w-5" />
-              {SITE.whatsappDisplay}
-            </a>
           </div>
         </div>
       )}
