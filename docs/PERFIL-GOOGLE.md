@@ -24,10 +24,17 @@ Rank Local (Macaé, 48), Meet Publicidade (Rio das Ostras, 37).
 - **CRM/Âncora fora da ficha**, a pedido do Roberto: "cada empresa é cada empresa" — o Âncora é
   outra empresa e não entra como serviço da Lone no Google.
 - A conta lonemidiamkt@gmail.com gerencia 46 fichas (a maioria de clientes): editar só a "Lone Mídia".
-- A área de atendimento hoje aparece como "Brasil" (polígono enorme no mapa). Trocar para as 10
-  cidades ajuda a busca local.
-- O Econodata mostra o endereço do CNPJ (sala comercial em Araruama). Se o cliente pode ir até lá,
-  dá para mostrar o endereço na ficha; se não, mantém oculto com área de atendimento.
+- **Área de cobertura** trocada de "Brasil" para as 10 cidades (Maricá, Saquarema, Araruama,
+  Iguaba Grande, São Pedro da Aldeia, Cabo Frio, Arraial do Cabo, Armação dos Búzios, Rio das
+  Ostras, Macaé), em revisão. Depois de salvar, a tela ainda listava "Brasil" junto — conferir
+  depois da revisão e tirar se ficou.
+- **Endereço** passou a aparecer (OK do Roberto): Av. Getúlio Vargas, 221 - Sala 403 - Centro,
+  Araruama - RJ, 28979-129 (o do CNPJ), em revisão. O Google pode pedir nova verificação.
+- **Pendências de decisão do Roberto vistas na ficha:** (1) há uma mudança de nome pendente, de
+  "Lone Mídia" para "Lone Mídia - Agência de Marketing", que não foi feita pelo assistente —
+  palavra-chave no nome vai contra a regra do Google e pode suspender a ficha; (2) horário marcado
+  como aberto todos os dias, inclusive domingo, 8h às 18h; (3) "Chat" vazio (dá para ligar o
+  WhatsApp); (4) site cadastrado como https://lonemidia.com/ (funciona, redireciona para o www).
 
 ## 1. Avaliações (o que mais pesa)
 
