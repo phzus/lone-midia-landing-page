@@ -1,5 +1,20 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-02 (noite) — reels no lugar dos vídeos, seção de painel e IA, blog ✅
+- **Depoimentos:** os 5 vídeos antigos saíram; entraram os 3 reels que o Roberto escolheu
+  (Bazar Ribeiro, Hentzy Acabamentos, Djana), baixados do Instagram com autorização dele
+  (endereço do MP4 pego na página `/embed/captioned/` do reel, 720×1280) e servidos pelo próprio
+  site. Capas extraídas com AVFoundation. Grade de 3 cards verticais (9:16); no celular, fileira
+  com rolagem lateral. Swiper removido.
+- **Nova seção "Dados e IA a favor da venda"** (`PainelIA.tsx`): exemplo do painel de resultados
+  (dados fictícios, rotulado) + painel, IA, relatórios, reunião de alinhamento, planejamento e
+  benchmarking. A aba Mídia ganhou painel, relatório, benchmarking e IA na lista.
+- **Blog** em `/blog` e `/blog/[slug]` com 3 posts (IA na Lone, painel de anúncios, benchmarking),
+  rascunhos aguardando aprovação do Roberto; JSON-LD BlogPosting, sitemap, chamada para o
+  formulário no fim de cada post; destaque com os 3 posts na home. Menu ganhou "Blog" e passou a
+  usar caminhos absolutos (`/#…`) para funcionar fora da home. Pixel e banner de cookies foram
+  para o layout (valem no blog também).
+
 ## 2026-10-02 (tarde) — parede de clientes e mapa com 10 cidades ✅
 - **Logos:** entraram ACM Distribuidora, Max Contabilidade, Reformar, Arte em Manipulação e
   Engetec; saíram (por enquanto) Clara Mamede, Estação Fitness, Ponto Auto, Drogaria Solar, Auto

@@ -37,7 +37,7 @@ export function Clientes() {
         </ul>
 
         <div className="mt-16 flex justify-center">
-          <Button href="#resultados" size="lg">
+          <Button href="/#resultados" size="lg">
             Veja o que eles dizem
           </Button>
         </div>

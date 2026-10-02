@@ -3,6 +3,8 @@ import { IBM_Plex_Sans } from "next/font/google";
 import "./globals.css";
 import { SITE } from "@/lib/site";
 import { CIDADES_LAGOS } from "@/lib/content";
+import { MetaPixel } from "@/components/MetaPixel";
+import { ConsentBanner } from "@/components/ConsentBanner";
 
 // A fonte das LPs da V4 que o Roberto mandou como referência (02/10/2026): grotesca de
 // largura normal, frase em caixa baixa e o trecho de ênfase em itálico bold.
@@ -99,6 +101,8 @@ export default function RootLayout({
     >
       <body className="min-h-full bg-night text-ink" suppressHydrationWarning>
         {children}
+        <MetaPixel />
+        <ConsentBanner />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}

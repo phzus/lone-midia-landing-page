@@ -1,63 +1,45 @@
 "use client";
 
 import { useRef, useState } from "react";
-import type { Swiper as SwiperType } from "swiper";
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Pagination, A11y, Keyboard } from "swiper/modules";
-import { Play, Pause, ChevronLeft, ChevronRight } from "lucide-react";
-import "swiper/css";
-import "swiper/css/pagination";
+import { Play, Pause } from "lucide-react";
+import { InstagramIcon } from "@/components/ui/BrandIcons";
 import { TESTIMONIAL_VIDEOS } from "@/lib/content";
 
 type Item = (typeof TESTIMONIAL_VIDEOS)[number];
 
-/** Um vídeo dentro do frame 4:5. Sem controles nativos: play customizado no centro
- *  que some ao tocar. Enquanto toca, um botão de pausa acessível (invisível, aparece
- *  no hover/foco) cobre o card. `onActivate` avisa o pai p/ pausar os outros vídeos. */
-function VideoSlide({
+/** Um reel vertical (9:16). Play customizado no centro; enquanto toca, um botão de pausa
+ *  acessível cobre o card. `onActivate` avisa o pai para pausar os outros vídeos. */
+function VideoReel({
   item,
-  index,
   onActivate,
 }: {
   item: Item;
-  index: number;
   onActivate: (video: HTMLVideoElement) => void;
 }) {
   const ref = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(false);
   const [loading, setLoading] = useState(false);
+  const label = `depoimento de ${item.name}, ${item.company}`;
 
   const play = () => {
     const v = ref.current;
     if (!v) return;
     if (v.ended) v.currentTime = 0;
     v.play().catch(() => {
-      // política de autoplay / abort: o estado segue onPlay/onPause; overlay permanece
+      // política de autoplay / abort: o estado segue onPlay/onPause; o botão continua lá
     });
   };
 
-  const togglePause = () => {
-    const v = ref.current;
-    if (!v) return;
-    if (v.paused) play();
-    else v.pause();
-  };
-
-  const label = item.name
-    ? `depoimento de ${item.name}`
-    : `depoimento ${index + 1}`;
-
   return (
-    <figure className="group relative m-0 aspect-[4/5] overflow-hidden rounded-[20px] bg-night ring-1 ring-brand/40">
+    <figure className="group relative m-0 aspect-[9/16] overflow-hidden rounded-2xl bg-night ring-1 ring-brand/40">
       <video
         ref={ref}
         className="h-full w-full object-cover"
-        style={{ objectPosition: `${item.posX} center` }}
         src={item.src}
         poster={item.poster}
         playsInline
         preload="none"
-        aria-label={`Vídeo de ${label}`}
+        aria-label={`Vídeo: ${label}`}
         onPlay={() => {
           setPlaying(true);
           setLoading(false);
@@ -73,23 +55,16 @@ function VideoSlide({
         }}
       />
 
-      {/* Fade inferior + nome do cliente / empresa */}
-      {(item.name || item.company) && (
-        <figcaption className="pointer-events-none absolute inset-x-0 bottom-0 bg-linear-to-t from-black/85 via-black/35 to-transparent px-4 pb-4 pt-14 leading-tight">
-          {item.name && (
-            <span className="block display text-2xl text-white sm:text-3xl">
-              {item.name}
-            </span>
-          )}
-          {item.company && (
-            <span className="block text-xs text-ink-soft sm:text-base">
-              {item.company}
-            </span>
-          )}
+      {!playing && (
+        <figcaption className="pointer-events-none absolute inset-x-0 bottom-0 bg-linear-to-t from-black/90 via-black/40 to-transparent px-5 pb-5 pt-20 leading-tight">
+          <span className="block text-xl font-semibold text-white">{item.name}</span>
+          <span className="block text-sm text-ink-soft">
+            {item.company}
+            {item.cidade && ` · ${item.cidade}`}
+          </span>
         </figcaption>
       )}
 
-      {/* Spinner de buffering */}
       {playing && loading && (
         <div className="pointer-events-none absolute inset-0 z-10 grid place-items-center">
           <span
@@ -100,19 +75,17 @@ function VideoSlide({
       )}
 
       {playing ? (
-        /* Pausa acessível: invisível, aparece sutil no hover/foco */
         <button
           type="button"
-          onClick={togglePause}
+          onClick={() => ref.current?.pause()}
           aria-label={`Pausar ${label}`}
           className="group/btn absolute inset-0 z-20 grid place-items-center"
         >
-          <span className="grid h-14 w-14 place-items-center rounded-full bg-black/40 opacity-0 ring-1 ring-white/20 backdrop-blur-sm transition duration-200 group-hover/btn:opacity-100 group-focus-visible/btn:opacity-100">
+          <span className="grid h-14 w-14 place-items-center rounded-full bg-black/45 opacity-0 ring-1 ring-white/20 transition duration-200 group-hover/btn:opacity-100 group-focus-visible/btn:opacity-100">
             <Pause className="h-6 w-6 fill-white text-white" aria-hidden="true" />
           </span>
         </button>
       ) : (
-        /* Play customizado azul */
         <button
           type="button"
           onClick={play}
@@ -120,100 +93,44 @@ function VideoSlide({
           className="absolute inset-0 z-20 grid place-items-center"
         >
           <span className="grid h-16 w-16 place-items-center rounded-full bg-brand shadow-[0_10px_24px_-8px_rgba(0,0,0,0.8)] ring-2 ring-white/80 transition duration-300 group-hover:scale-105 sm:h-20 sm:w-20">
-            <Play
-              className="ml-0.5 h-6 w-6 fill-white text-white sm:h-7 sm:w-7"
-              aria-hidden="true"
-            />
+            <Play className="ml-0.5 h-6 w-6 fill-white text-white sm:h-7 sm:w-7" aria-hidden="true" />
           </span>
         </button>
       )}
+
+      <a
+        href={item.reel}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`Ver o reel de ${item.name} no Instagram`}
+        className="absolute top-3 right-3 z-30 grid h-11 w-11 place-items-center rounded-full bg-black/45 text-white ring-1 ring-white/20 transition hover:bg-black/65"
+      >
+        <InstagramIcon className="h-5 w-5" />
+      </a>
     </figure>
   );
 }
 
+/** Três reels lado a lado no desktop; no celular a fileira rola na horizontal com encaixe. */
 export function TestimonialCarousel() {
-  const swiperRef = useRef<SwiperType | null>(null);
   const activeRef = useRef<HTMLVideoElement | null>(null);
 
-  // Garante um único vídeo tocando por vez (evita áudios sobrepostos).
+  // Um vídeo tocando por vez (evita áudios sobrepostos).
   const handleActivate = (video: HTMLVideoElement) => {
-    if (activeRef.current && activeRef.current !== video) {
-      activeRef.current.pause();
-    }
+    if (activeRef.current && activeRef.current !== video) activeRef.current.pause();
     activeRef.current = video;
   };
 
-  // Desktop (≥1024): alinha o 1º card à esquerda do conteúdo (max-w-7xl + px-8) e
-  // sangra até a borda direita; ao rolar, sangra também à esquerda. Mobile/tablet: 0.
-  const applyOffset = (s: SwiperType) => {
-    if (typeof window === "undefined") return;
-    const w = window.innerWidth;
-    const offset = w >= 1024 ? Math.max(32, (w - 1280) / 2 + 32) : 0;
-    if (s.params.slidesOffsetBefore !== offset) {
-      s.params.slidesOffsetBefore = offset;
-      s.update();
-    }
-  };
-
-  const navBtn =
-    "absolute top-[calc(50%-1.5rem)] z-20 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-brand text-white shadow-[0_8px_20px_-8px_rgba(0,0,0,0.7)] transition hover:bg-brand-hi lg:size-[50px] lg:cursor-pointer lg:hover:scale-110";
-
   return (
-    <div
-      className="relative"
-      role="region"
-      aria-roledescription="carrossel"
+    <ul
       aria-label="Depoimentos em vídeo"
+      className="flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:px-8 md:mx-auto md:grid md:max-w-5xl md:grid-cols-3 md:gap-6 md:overflow-visible"
     >
-      <Swiper
-        modules={[Pagination, A11y, Keyboard]}
-        onSwiper={(s) => {
-          swiperRef.current = s;
-          applyOffset(s);
-        }}
-        onAfterInit={applyOffset}
-        onResize={applyOffset}
-        keyboard={{ enabled: true }}
-        pagination={{ clickable: true }}
-        slidesPerView={1.4}
-        spaceBetween={12}
-        centeredSlides
-        slidesOffsetBefore={0}
-        slidesOffsetAfter={0}
-        breakpoints={{
-          640: { slidesPerView: 2.2, spaceBetween: 16, centeredSlides: true },
-          1024: { slidesPerView: 3.5, spaceBetween: 24, centeredSlides: false },
-        }}
-        className="depo-swiper !pb-12"
-        style={
-          {
-            "--swiper-theme-color": "var(--color-brand-hi)",
-          } as React.CSSProperties
-        }
-      >
-        {TESTIMONIAL_VIDEOS.map((v, i) => (
-          <SwiperSlide key={i} className="h-auto">
-            <VideoSlide item={v} index={i} onActivate={handleActivate} />
-          </SwiperSlide>
-        ))}
-      </Swiper>
-
-      <button
-        type="button"
-        onClick={() => swiperRef.current?.slidePrev()}
-        aria-label="Depoimento anterior"
-        className={`${navBtn} left-3 lg:left-6`}
-      >
-        <ChevronLeft className="h-5 w-5 lg:h-6 lg:w-6" aria-hidden="true" />
-      </button>
-      <button
-        type="button"
-        onClick={() => swiperRef.current?.slideNext()}
-        aria-label="Próximo depoimento"
-        className={`${navBtn} right-3 lg:right-6`}
-      >
-        <ChevronRight className="h-5 w-5 lg:h-6 lg:w-6" aria-hidden="true" />
-      </button>
-    </div>
+      {TESTIMONIAL_VIDEOS.map((v) => (
+        <li key={v.src} className="w-[72%] shrink-0 snap-center sm:w-[46%] md:w-auto">
+          <VideoReel item={v} onActivate={handleActivate} />
+        </li>
+      ))}
+    </ul>
   );
 }

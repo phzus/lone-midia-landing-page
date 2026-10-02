@@ -75,9 +75,17 @@ anúncio à conversa e a conversa à venda.
   Agropet. Falta o logo do Mercadão da Construção.
 - Cidades com cliente (Roberto, 02/10/2026): Maricá, Saquarema, Araruama, Iguaba Grande, São
   Pedro da Aldeia, Cabo Frio, Arraial do Cabo, Búzios, Rio das Ostras e Macaé.
-- 5 depoimentos em vídeo (`public/depoimentos/`): Vanessa (Império dos Pisos),
-  Wanderson (Araruama Tintas), Cristiane (Contele Solar), Matheus (Paradise
-  Suplementos), Bruno (Bruno Tintas).
+- 3 depoimentos em vídeo (`public/depoimentos/`), reels do @lonemidia escolhidos pelo
+  Roberto em 02/10/2026: Paulo César (Bazar Ribeiro, Saquarema e Maricá), Vitória (Hentzy
+  Acabamentos, Rio das Ostras), Igor (Djana). Os 5 vídeos antigos saíram.
+- Painel de resultados do cliente (print do Roberto, 02/10/2026): abas "Anúncios" e
+  "Crescimento nas redes", períodos 7/14 dias/este mês/mês passado, conversas, investido,
+  custo por conversa, pessoas alcançadas, comparação com o mesmo período do mês anterior, top
+  criativos, botão "Falar com a equipe", atualizado todo dia. No site entra só como exemplo com
+  dados fictícios — nunca o print real (expõe verba de cliente).
+- Rotinas que o Roberto listou como serviço (02/10/2026): IA no dia a dia, painel/dashboard,
+  social media, planejamento estratégico, reunião de alinhamento, relatórios de crescimento,
+  benchmarking de concorrência.
 - Fotos recortadas dos sócios Lucas e Roberto (`public/team/`).
 - Âncora CRM (`~/Developer/lone-crm-3/README.md` e CHANGELOG): WhatsApp-first, com Instagram
   Direct e Messenger no mesmo lugar, funil, agenda com lembrete e atribuição anúncio → conversa →

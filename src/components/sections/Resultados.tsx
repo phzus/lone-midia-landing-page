@@ -10,8 +10,8 @@ export function Resultados() {
             O que nossos <span className="enfase text-[#9db3ff]">clientes</span> falam
           </h2>
           <p className="max-w-xl text-lg leading-relaxed text-ink-soft">
-            Depoimentos gravados com clientes da Lone, na empresa de cada um, contando
-            o que mudou nas vendas.
+            Depoimentos gravados na empresa de cada cliente e publicados no nosso
+            Instagram: o que mudou nas vendas depois da Lone.
           </p>
         </div>
       </Container>

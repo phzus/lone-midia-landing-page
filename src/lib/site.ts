@@ -26,9 +26,11 @@ export function whatsappHref(
   return `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
 }
 
+// Caminhos absolutos ("/#…") para o menu funcionar também nas páginas do blog.
 export const NAV_LINKS = [
-  { label: "Soluções", href: "#solucoes" },
-  { label: "Clientes", href: "#clientes" },
-  { label: "Resultados", href: "#resultados" },
-  { label: "Dúvidas", href: "#duvidas" },
+  { label: "Soluções", href: "/#solucoes" },
+  { label: "Clientes", href: "/#clientes" },
+  { label: "Resultados", href: "/#resultados" },
+  { label: "Blog", href: "/blog" },
+  { label: "Dúvidas", href: "/#duvidas" },
 ] as const;

@@ -4,23 +4,12 @@ import { useRef, useState } from "react";
 import { Anchor, ArrowUpRight, CalendarDays, CircleCheck, Megaphone, MessagesSquare } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
+import { ComEnfase } from "@/components/ui/ComEnfase";
 import { DemoSolucao } from "./Demos";
 import { SOLUCOES } from "@/lib/content";
 import { SITE } from "@/lib/site";
 
 const ICONES = { midia: Megaphone, conteudo: CalendarDays, vendas: MessagesSquare, crm: Anchor } as const;
-
-function ComEnfase({ texto, enfase }: { texto: string; enfase: string }) {
-  const i = texto.indexOf(enfase);
-  if (i < 0) return <>{texto}</>;
-  return (
-    <>
-      {texto.slice(0, i)}
-      <span className="enfase text-[#9db3ff]">{enfase}</span>
-      {texto.slice(i + enfase.length)}
-    </>
-  );
-}
 
 /** As quatro frentes: abas grandes e preenchidas que abrem um painel com o exemplo funcionando. */
 export function Solucoes() {
@@ -121,7 +110,7 @@ export function Solucoes() {
               ))}
             </ul>
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-              <Button href="#formulario" size="lg">
+              <Button href="/#formulario" size="lg">
                 Quero meu diagnóstico
               </Button>
               {s.id === "crm" && (

@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { NAV_LINKS, SITE, whatsappHref } from "@/lib/site";
 import { WhatsAppIcon } from "@/components/ui/BrandIcons";
@@ -34,7 +35,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 bg-brand shadow-[0_6px_18px_-10px_rgba(2,10,38,0.9)]">
       <div ref={barraRef} className="mx-auto flex h-(--header-h) max-w-7xl items-center justify-between gap-4 px-4 sm:px-8">
-        <a href="#inicio" className="shrink-0" aria-label="Lone Mídia — início">
+        <Link href="/" className="shrink-0" aria-label="Lone Mídia — início">
           <Image
             src="/brand/logo.png"
             alt="Lone Mídia"
@@ -43,7 +44,7 @@ export function Header() {
             priority
             className="h-auto w-[118px] brightness-0 invert sm:w-[130px]"
           />
-        </a>
+        </Link>
 
         <nav aria-label="Seções" className="hidden lg:block">
           <ul className="flex items-center gap-8">
@@ -70,12 +71,12 @@ export function Header() {
           >
             <WhatsAppIcon className="h-5 w-5" />
           </a>
-          <a
-            href="#formulario"
+          <Link
+            href="/#formulario"
             className="inline-flex min-h-11 items-center rounded-md bg-white px-4 text-[0.95rem] font-semibold text-brand transition hover:bg-[#eef2ff] sm:px-5"
           >
             Contrate a Lone
-          </a>
+          </Link>
           <button
             ref={abrirRef}
             type="button"
@@ -130,13 +131,13 @@ export function Header() {
           </ul>
 
           <div className="mt-auto flex flex-col gap-3 pb-10">
-            <a
-              href="#formulario"
+            <Link
+              href="/#formulario"
               onClick={() => setOpen(false)}
               className="inline-flex min-h-14 items-center justify-center rounded-md bg-white text-lg font-semibold text-brand"
             >
               Contrate a Lone
-            </a>
+            </Link>
             <a
               href={whatsappHref()}
               target="_blank"

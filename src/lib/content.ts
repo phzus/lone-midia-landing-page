@@ -81,10 +81,11 @@ export const SOLUCOES = [
     texto:
       "Anúncio no Meta e no Google mirado em quem tem perfil e bolso pra comprar de você. Cada real investido entra com meta de venda.",
     itens: [
-      "Auditoria das campanhas que você já roda",
-      "Estrutura de contas no Meta e no Google",
-      "Otimização contínua do orçamento",
-      "Relatório toda semana no seu WhatsApp",
+      "Estrutura de contas e campanhas no Meta e no Google",
+      "Painel de resultados atualizado todo dia",
+      "Relatório de crescimento toda semana no seu WhatsApp",
+      "Benchmarking dos anúncios da concorrência",
+      "IA lendo as campanhas para ajustar mais rápido",
     ],
     demo: "relatorio",
   },
@@ -97,7 +98,7 @@ export const SOLUCOES = [
     texto:
       "Antes de chamar no WhatsApp, o cliente olha o seu perfil. O nosso time de social e design deixa ele pronto pra vender.",
     itens: [
-      "Planejamento de conteúdo do mês",
+      "Planejamento estratégico do mês",
       "Artes e legendas feitas pelo nosso time de design",
       "Datas comemorativas do seu ramo na pauta",
       "Reunião mensal de alinhamento",
@@ -171,14 +172,34 @@ export const JORNADA_LEAD = [
   { hora: "Dia 4", evento: "Venda fechada · R$ 4.800", detalhe: "Atribuída à “Oferta de inverno”", venda: true },
 ] as const;
 
-// Vídeos de depoimento (clientes reais). Frame 4:5; vídeo 16:9 com object-cover —
-// `posX` regula o recorte horizontal (eixo X) p/ enquadrar a pessoa no centro.
+// Depoimentos em vídeo: os 3 reels do @lonemidia escolhidos pelo Roberto (02/10/2026), baixados
+// do Instagram (720x1280, H.264) para tocar no próprio site. Nomes e empresas vêm da legenda e da
+// fala de cada vídeo; cidade só quando o vídeo diz.
 export const TESTIMONIAL_VIDEOS = [
-  { src: "/depoimentos/depoimento-01.mp4", poster: "/depoimentos/depoimento-01.jpg", posX: "50%", name: "Vanessa", company: "Império dos Pisos" },
-  { src: "/depoimentos/depoimento-02.mp4", poster: "/depoimentos/depoimento-02.jpg", posX: "50%", name: "Wanderson", company: "Araruama Tintas" },
-  { src: "/depoimentos/depoimento-03.mp4", poster: "/depoimentos/depoimento-03.jpg", posX: "40%", name: "Cristiane", company: "Contele Solar" },
-  { src: "/depoimentos/depoimento-04.mp4", poster: "/depoimentos/depoimento-04.jpg", posX: "50%", name: "Matheus", company: "Paradise Suplementos" },
-  { src: "/depoimentos/depoimento-05.mp4", poster: "/depoimentos/depoimento-05.jpg", posX: "38%", name: "Bruno", company: "Bruno Tintas" },
+  {
+    src: "/depoimentos/bazar-ribeiro.mp4",
+    poster: "/depoimentos/bazar-ribeiro.jpg",
+    name: "Paulo César",
+    company: "Bazar Ribeiro",
+    cidade: "Saquarema e Maricá",
+    reel: "https://www.instagram.com/reel/Db3ee--sir3/",
+  },
+  {
+    src: "/depoimentos/hentzy-acabamentos.mp4",
+    poster: "/depoimentos/hentzy-acabamentos.jpg",
+    name: "Vitória",
+    company: "Hentzy Acabamentos",
+    cidade: "Rio das Ostras",
+    reel: "https://www.instagram.com/reel/DZyCK8BD5ih/",
+  },
+  {
+    src: "/depoimentos/djana.mp4",
+    poster: "/depoimentos/djana.jpg",
+    name: "Igor",
+    company: "Djana",
+    cidade: "",
+    reel: "https://www.instagram.com/reel/DZqAVDnup-r/",
+  },
 ];
 
 export const DUVIDAS = [

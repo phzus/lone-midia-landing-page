@@ -14,6 +14,7 @@ Variáveis: copie `.env.example` → `.env.local`. Sem elas, integrações (n8n/
 
 ## Páginas
 - `/` — landing single-page (âncoras: `#inicio`/`#formulario`, `#solucoes`, `#clientes`, `#regiao`, `#resultados`, `#duvidas`)
+- `/blog`, `/blog/[slug]` — blog (posts em `src/lib/blog.ts`)
 - `/politica-de-privacidade` — LGPD
 - `/api/lead` — route handler (POST captura; GET diz quais destinos estão configurados)
 - `/sitemap.xml`, `/robots.txt` — SEO; `/og.jpg` — imagem de compartilhamento
@@ -24,10 +25,12 @@ Variáveis: copie `.env.example` → `.env.local`. Sem elas, integrações (n8n/
 | 1 | Barra royal fixa (logo, menu, WhatsApp, "Contrate a Lone") | `src/components/sections/Header.tsx` |
 | 2 | Topo no molde da LP da V4: argumento + formulário (cartão branco) | `Hero.tsx` + `src/components/LeadForm.tsx` |
 | 3 | Soluções em abas (Mídia, Conteúdo, Vendas, CRM) + cartões de exemplo | `Solucoes.tsx` + `Demos.tsx` |
-| 4 | Parede de clientes (21 logos brancos) | `Clientes.tsx` |
+| 4 | Dados e IA: exemplo do painel + rotina (IA, relatórios, reunião, planejamento, benchmarking) | `PainelIA.tsx` |
+| 4b | Parede de clientes (18 logos brancos) | `Clientes.tsx` |
 | 5 | Setores (marquee royal) | `SetoresFaixa.tsx` |
 | 6 | Números + mapa da Região dos Lagos | `RegiaoLagos.tsx` + `MapaLagos.tsx` + `ui/Contador.tsx` |
-| 7 | Depoimentos em vídeo | `Resultados.tsx` + `TestimonialCarousel.tsx` |
+| 7 | Depoimentos: 3 reels verticais | `Resultados.tsx` + `TestimonialCarousel.tsx` |
+| 7b | Destaque do blog (3 posts) | `BlogDestaque.tsx` |
 | 8 | Perguntas frequentes (+ JSON-LD FAQPage) | `Duvidas.tsx` |
 | 9 | Faixa final royal + rodapé | `Footer.tsx` |
 

@@ -20,7 +20,7 @@ export function Footer() {
               te chama no WhatsApp em até 48 horas.
             </p>
           </div>
-          <Button href="#formulario" variant="inverse" size="lg" className="shrink-0">
+          <Button href="/#formulario" variant="inverse" size="lg" className="shrink-0">
             Contrate a Lone
           </Button>
         </Container>
@@ -97,10 +97,10 @@ export function Footer() {
 
           <div className="mt-14 flex flex-col gap-4 border-t border-white/10 pt-6 text-sm text-ink-mute sm:flex-row sm:items-center sm:justify-between">
             <p>Lone Mídia © {new Date().getFullYear()}. Todos os direitos reservados.</p>
-            <a href="#inicio" className="inline-flex min-h-11 items-center gap-2 hover:text-white">
+            <Link href="/" className="inline-flex min-h-11 items-center gap-2 hover:text-white">
               <ArrowUp className="h-4 w-4" aria-hidden="true" />
               Voltar ao topo
-            </a>
+            </Link>
           </div>
         </Container>
       </div>

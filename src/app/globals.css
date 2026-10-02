@@ -127,15 +127,6 @@ body {
   transform: translateY(-28px);
 }
 
-.depo-swiper .swiper-pagination-bullet {
-  background: var(--color-ink-mute);
-  opacity: 0.5;
-}
-.depo-swiper .swiper-pagination-bullet-active {
-  background: var(--color-brand);
-  opacity: 1;
-}
-
 details > summary {
   list-style: none;
 }
