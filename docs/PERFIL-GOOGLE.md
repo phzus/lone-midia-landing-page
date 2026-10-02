@@ -13,6 +13,22 @@ oferecendo soluções abrangentes…"). No Maps, aparece em 6º para "agência d
 fora dos 12 primeiros em Cabo Frio, Búzios e São Pedro. Líderes: B&L (Cabo Frio, 139 avaliações),
 Rank Local (Macaé, 48), Meet Publicidade (Rio das Ostras, 37).
 
+## Feito em 02/10/2026
+
+- **Serviços personalizados** adicionados na categoria principal (Agência de marketing digital), em
+  revisão do Google (até 1 dia): Gestão de tráfego pago · Anúncios no Instagram e Facebook (Meta Ads)
+  · Anúncios no Google (Google Ads) · Social media para empresas · Consultoria comercial e de vendas
+  · Diagnóstico de marketing gratuito · Marketing para comércio local e loja física · Marketing para
+  loja de material de construção · Marketing para empresas de energia solar. Os genéricos que já
+  existiam (e-mail marketing, SEO, logotipo, web design…) ficaram.
+- **CRM/Âncora fora da ficha**, a pedido do Roberto: "cada empresa é cada empresa" — o Âncora é
+  outra empresa e não entra como serviço da Lone no Google.
+- A conta lonemidiamkt@gmail.com gerencia 46 fichas (a maioria de clientes): editar só a "Lone Mídia".
+- A área de atendimento hoje aparece como "Brasil" (polígono enorme no mapa). Trocar para as 10
+  cidades ajuda a busca local.
+- O Econodata mostra o endereço do CNPJ (sala comercial em Araruama). Se o cliente pode ir até lá,
+  dá para mostrar o endereço na ficha; se não, mantém oculto com área de atendimento.
+
 ## 1. Avaliações (o que mais pesa)
 
 Pedir para **todos** os clientes ativos, sem brinde nem desconto em troca (o Google proíbe avaliação
@@ -57,7 +73,6 @@ Responder **todas** as avaliações, citando o serviço e a cidade quando fizer 
 | Tráfego pago (Meta e Google Ads) | Anúncio no Instagram, Facebook e Google com meta de venda, público por raio, painel diário e relatório semanal no WhatsApp. |
 | Social media para empresas | Planejamento do mês, artes e legendas do nosso time de design, datas do seu ramo e reunião mensal. |
 | Consultoria comercial | Diagnóstico do atendimento, script de vendas pelo WhatsApp, pré-venda e quebra de objeções com o seu time. |
-| CRM para WhatsApp (Âncora CRM) | WhatsApp, Instagram Direct e Messenger numa caixa só, com a origem de cada cliente e o rastreio da venda. |
 | Diagnóstico gratuito | Um especialista olha seus anúncios, seu Instagram e seu atendimento e mostra o que mudar para vender mais. |
 
 ## 5. Posts semanais (cada um com link para uma página do site)

@@ -46,7 +46,7 @@ Depois, se der: Guia Visite Cabo Frio, Búzios Negócios e Network, InfoIsInfo M
 > para clientes. Peça seu diagnóstico gratuito em lonemidia.com.
 
 **Serviços:** Tráfego pago (Meta Ads e Google Ads) · Social media para empresas · Consultoria
-comercial · CRM para WhatsApp (Âncora CRM) · Diagnóstico gratuito
+comercial · Diagnóstico gratuito (o Âncora CRM é outra empresa: não listar como serviço da Lone)
 
 **Imagens:** logo em `public/brand/logo.png` (versão branca; fundo escuro) e a capa de
 compartilhamento `public/og.jpg`.
