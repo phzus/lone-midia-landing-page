@@ -1,5 +1,22 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-02 (noite, 3) — blog com dados de mercado e acabamento de SEO ✅ (não publicado)
+Pedido do Roberto: blog só para SEO, "bem construído", com informação de mercado; **não colocar no ar**.
+- **Pesquisa de mercado** feita por um agente separado, com cada número conferido na página da fonte:
+  WhatsApp e Instagram (Opinion Box 2026, DataReportal 2026), avaliações (Harmo/Reclame AQUI),
+  busca local (ajuda do Google), velocidade de resposta (HBR 2011, EUA), IA (RD Station 2026,
+  HubSpot 2025), material de construção (Anamaco, IBGE PMC). Região: Censo 2022 e CEMPRE 2024
+  pela API do IBGE (1.244.491 moradores; 55.681 empresas e organizações nas 10 cidades).
+  Tudo em [BLOG-FONTES.md](BLOG-FONTES.md); o que não deu para verificar ficou de fora.
+- **7 posts** (5 reescritos com dados + 2 novos: "Marketing na Região dos Lagos" e "Marketing para
+  loja de material de construção"), cada um com palavra-chave e lista de fontes com link.
+- **Acabamento:** caminho de navegação, índice "Neste post", JSON-LD BlogPosting (com
+  `citation`, `dateModified`) + BreadcrumbList, autor, "Leia também", imagem de compartilhamento
+  por post em `/og/blog/[slug]` (fora do segmento do post — como `opengraph-image.tsx` o dev do
+  Turbopack quebrava a página com "require is not defined"), feed RSS em `/blog/rss.xml`.
+- Pauta de 15 temas por palavra-chave local/nicho em [BLOG-PAUTA.md](BLOG-PAUTA.md). Volume de
+  busca não medido — validar no Search Console depois de publicar.
+
 ## 2026-10-02 (noite, 2) — blog no molde da V4, abas Conteúdo e CRM, seção de dados menor ✅
 - **Blog na home** como o "Blog posts/notícias" da V4: post em destaque à esquerda (capa, selo,
   título, data, "Ler matéria") e lista de 4 com miniatura à direita. Sem foto: capas desenhadas

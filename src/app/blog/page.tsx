@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: "Blog — marketing, vendas e IA",
   description:
     "Conteúdo da Lone Mídia sobre anúncios, Instagram, atendimento que vende e uso de IA no marketing de empresas da Região dos Lagos.",
-  alternates: { canonical: "/blog" },
+  alternates: { canonical: "/blog", types: { "application/rss+xml": "/blog/rss.xml" } },
 };
 
 export default function BlogPage() {

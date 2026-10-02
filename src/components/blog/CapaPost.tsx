@@ -3,6 +3,8 @@ import {
   Binoculars,
   CalendarCheck,
   Compass,
+  MapPin,
+  PaintRoller,
   Sparkles,
   TrendingUp,
   type LucideIcon,
@@ -11,6 +13,8 @@ import type { Post } from "@/lib/blog";
 
 // Capa desenhada (o site não usa foto): marinho → royal das artes, grade fina e um ícone do tema.
 const POR_SLUG: Record<string, { Icone: LucideIcon; angulo: number }> = {
+  "marketing-na-regiao-dos-lagos": { Icone: MapPin, angulo: 150 },
+  "marketing-para-loja-de-material-de-construcao": { Icone: PaintRoller, angulo: 120 },
   "como-a-lone-usa-ia": { Icone: Sparkles, angulo: 135 },
   "dashboard-de-crescimento-das-redes": { Icone: TrendingUp, angulo: 160 },
   "planejamento-e-reuniao-de-alinhamento": { Icone: CalendarCheck, angulo: 115 },
