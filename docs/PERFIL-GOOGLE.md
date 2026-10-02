@@ -26,10 +26,11 @@ Rank Local (Macaé, 48), Meet Publicidade (Rio das Ostras, 37).
 - A conta lonemidiamkt@gmail.com gerencia 46 fichas (a maioria de clientes): editar só a "Lone Mídia".
 - **Área de cobertura** trocada de "Brasil" para as 10 cidades (Maricá, Saquarema, Araruama,
   Iguaba Grande, São Pedro da Aldeia, Cabo Frio, Arraial do Cabo, Armação dos Búzios, Rio das
-  Ostras, Macaé), em revisão. Depois de salvar, a tela ainda listava "Brasil" junto — conferir
-  depois da revisão e tirar se ficou.
+  Ostras, Macaé). O "Brasil" **não sai pela web**: removido e salvo 3 vezes, volta sempre. Tentar
+  pelo app do Google Maps (Você > Perfil da empresa > Editar > Área de cobertura).
 - **Endereço** passou a aparecer (OK do Roberto): Av. Getúlio Vargas, 221 - Sala 403 - Centro,
-  Araruama - RJ, 28979-129 (o do CNPJ), em revisão. O Google pode pedir nova verificação.
+  Araruama - RJ, 28979-129 (o do CNPJ). Já aparece aplicado na edição, com o alfinete no Centro de
+  Araruama. O Google pode pedir nova verificação.
 - **Pendências de decisão do Roberto vistas na ficha:** (1) há uma mudança de nome pendente, de
   "Lone Mídia" para "Lone Mídia - Agência de Marketing", que não foi feita pelo assistente —
   palavra-chave no nome vai contra a regra do Google e pode suspender a ficha; (2) horário marcado
