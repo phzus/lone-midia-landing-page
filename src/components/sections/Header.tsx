@@ -33,7 +33,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 bg-brand shadow-[0_6px_18px_-10px_rgba(2,10,38,0.9)]">
-      <div ref={barraRef} className="mx-auto flex h-(--header-h) max-w-7xl items-center justify-between gap-4 px-4 sm:px-8">
+      <div ref={barraRef} className="mx-auto flex h-(--header-h) max-w-7xl items-center justify-between gap-3 px-4 sm:gap-4 sm:px-8">
         <Link href="/" className="shrink-0" aria-label="Lone Mídia — início">
           <Image
             src="/brand/logo.png"
@@ -63,9 +63,13 @@ export function Header() {
         <div className="flex items-center gap-2 sm:gap-3">
           <Link
             href="/#formulario"
-            className="inline-flex min-h-11 items-center rounded-md bg-white px-4 text-[0.95rem] font-semibold text-brand transition hover:bg-[#eef2ff] sm:px-5"
+            className="inline-flex min-h-11 items-center whitespace-nowrap rounded-md bg-white px-3 text-[0.9rem] font-semibold text-brand transition hover:bg-[#eef2ff] max-[356px]:hidden sm:px-5 sm:text-[0.95rem]"
           >
-            Contrate a Lone
+            {/* O pedido é o diagnóstico gratuito do formulário; "Contrate a Lone" pedia mais do que o
+                clique entrega. Texto curto no celular para não empurrar a página para o lado; abaixo
+                de 357 px some (o menu e o formulário logo abaixo já levam ao mesmo lugar). */}
+            <span className="sm:hidden">Diagnóstico grátis</span>
+            <span className="max-sm:hidden">Quero meu diagnóstico</span>
           </Link>
           <button
             ref={abrirRef}
@@ -126,7 +130,7 @@ export function Header() {
               onClick={() => setOpen(false)}
               className="inline-flex min-h-14 items-center justify-center rounded-md bg-white text-lg font-semibold text-brand"
             >
-              Contrate a Lone
+              Quero meu diagnóstico
             </Link>
           </div>
         </div>

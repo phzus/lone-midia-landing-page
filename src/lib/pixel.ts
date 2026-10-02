@@ -1,13 +1,19 @@
-// Helpers do Meta Pixel (client). O carregamento do pixel é gated por consentimento
-// no componente MetaPixel; aqui só disparamos eventos se o fbq existir.
+// Eventos de medição (client): Meta Pixel e Google Analytics. O carregamento de cada um é
+// controlado pelo consentimento nos componentes MetaPixel e GoogleAnalytics; aqui só
+// disparamos se o script já estiver na página.
 declare global {
   interface Window {
     fbq?: (...args: unknown[]) => void;
+    gtag?: (...args: unknown[]) => void;
+    dataLayer?: unknown[];
   }
 }
 
 export function trackLead(eventId: string, segmento?: string): void {
-  if (typeof window === "undefined" || typeof window.fbq !== "function") return;
+  if (typeof window === "undefined") return;
+  // Evento recomendado do GA4 para pedido de contato; vira "conversão principal" no painel do GA.
+  window.gtag?.("event", "generate_lead", { currency: "BRL", lead_source: "formulario", segmento });
+  if (typeof window.fbq !== "function") return;
   window.fbq(
     "track",
     "Lead",

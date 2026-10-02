@@ -199,7 +199,7 @@ export function LeadForm() {
           <input
             id="empresa"
             autoComplete="organization"
-            placeholder="Qual o nome da sua empresa?"
+            placeholder="Nome da sua empresa"
             className={cn(inputCls, errors.empresa && "border-[#c8261d]")}
             {...register("empresa")}
           />
@@ -209,14 +209,14 @@ export function LeadForm() {
 
       <div>
         <label htmlFor="emailCorporativo" className={labelCls}>
-          Email corporativo *
+          E-mail *
         </label>
         <input
           id="emailCorporativo"
           type="email"
           inputMode="email"
           autoComplete="email"
-          placeholder="Qual o seu e-mail corporativo?"
+          placeholder="Qual o seu melhor e-mail?"
           className={cn(inputCls, errors.emailCorporativo && "border-[#c8261d]")}
           {...register("emailCorporativo")}
         />
@@ -276,12 +276,12 @@ export function LeadForm() {
 
       <div>
         <label htmlFor="maiorDesafio" className={labelCls}>
-          Qual é o seu maior desafio hoje? *
+          Qual é o seu maior desafio hoje? (opcional)
         </label>
         <textarea
           id="maiorDesafio"
           rows={2}
-          placeholder="Qual o seu maior desafio hoje? Ex.: o lead chega e não fecha"
+          placeholder="Seu maior desafio hoje (opcional)"
           className={cn(inputCls, "resize-none", errors.maiorDesafio && "border-[#c8261d]")}
           {...register("maiorDesafio")}
         />

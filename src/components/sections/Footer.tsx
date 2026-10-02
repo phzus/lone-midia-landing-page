@@ -21,7 +21,7 @@ export function Footer() {
             </p>
           </div>
           <Button href="/#formulario" variant="inverse" size="lg" className="shrink-0">
-            Contrate a Lone
+            Quero meu diagnóstico
           </Button>
         </Container>
       </section>

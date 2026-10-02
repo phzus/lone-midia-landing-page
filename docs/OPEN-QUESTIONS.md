@@ -2,6 +2,24 @@
 
 > Pendências sem resposta, por prioridade. Resolver → mover a info pro doc correto e remover daqui.
 
+## Diagnóstico de 02/10/2026 — decisões do Roberto
+- **Prazo de resposta:** o site promete "até 48h" (formulário, tela de sucesso, chamada final,
+  dúvidas), mas o post do blog cita a HBR (contato na 1ª hora ≈ 7× mais chance). Trocar por
+  "no mesmo dia útil" ou "em até 2h no horário comercial" — só se o time cumprir.
+- **Google Analytics:** criar a propriedade GA4 (conta Google da Lone) e passar o ID `G-…` →
+  vai na variável `NEXT_PUBLIC_GA_ID` da Vercel. Código pronto e testado (02/10).
+- **Search Console:** confirmar o domínio pelo DNS (propriedade de domínio). Se preferir a tag
+  HTML, o código vai em `GOOGLE_SITE_VERIFICATION`.
+- **Pixel da Meta x política:** a política diz que cookie de marketing só liga depois do
+  "Aceitar", mas o Pixel carrega antes (modelo "recusa para desligar", de propósito no código).
+  Ou o Pixel passa a esperar o aceite (perde parte da medição dos anúncios), ou a política muda
+  o texto. O GA já segue a política.
+- **Anti-spam do formulário desligado na Vercel:** sem `TURNSTILE_SECRET_KEY`/site key e sem
+  Upstash, o envio só tem o campo-armadilha. Um robô pode encher o WhatsApp do time de pedido
+  falso. Precisa criar o Turnstile (Cloudflare, grátis) e, opcional, o Upstash.
+- **Casos com número** (2–3 clientes autorizados, antes/depois) e **e-mail do domínio**
+  (contato@lonemidia.com no lugar do Gmail do rodapé).
+
 ## Redesign v2 (30/09/2026) — bloqueia a produção
 0. **Aprovar os 5 posts do blog** (`src/lib/blog.ts`, rascunhos de 02/10) e dizer a empresa/cidade
    da Djana (o reel só diz "Igor da Djana").

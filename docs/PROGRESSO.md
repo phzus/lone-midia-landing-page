@@ -1,5 +1,23 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-02 (noite, 7) — formulário mais leve, botão do topo, Google Analytics pronto ✅ (não publicado)
+Depois do diagnóstico do site, o Roberto mandou seguir com o que não dependia dele.
+- **Formulário:** desafio virou opcional (era obrigatório com mínimo de 10 letras); e-mail deixou
+  de pedir "corporativo" ("Qual o seu melhor e-mail?"); dicas encurtadas para caber no campo em
+  360 px e no computador (a da empresa já cortava). Na mensagem do WhatsApp do time, desafio vazio
+  aparece como "(não preencheu)".
+- **Botão do topo e da chamada final:** "Contrate a Lone" → "Quero meu diagnóstico" (no celular,
+  "Diagnóstico grátis"; cabe de 360 px para cima, abaixo de 357 px o botão some e o menu leva ao
+  formulário). Medido sem rolagem lateral de 320 a 1280 px.
+- **Google Analytics 4:** `components/GoogleAnalytics.tsx`, liga só com `NEXT_PUBLIC_GA_ID` e só
+  depois do "Aceitar" (como a política promete). Evento `generate_lead` no sucesso do formulário.
+  Regras de segurança (CSP) liberam o Google; política de privacidade cita o GA. Testado com ID
+  falso e rede interceptada: nada antes do aceite; depois, script carrega sem bloqueio e o
+  evento chega.
+- **Search Console:** metadado de verificação lido de `GOOGLE_SITE_VERIFICATION` (opcional; o
+  melhor é verificar pelo DNS).
+- Pendências do diagnóstico que dependem do Roberto em [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md).
+
 ## 2026-10-02 (noite, 6) — fundo com qualidade de tela retina; WhatsApp fora do topo ✅ (não publicado)
 - O fundo desfocado da leva anterior parecia imagem de baixa resolução e tinha manchas no
   degradê. Refeito por `scripts/fundo-marca.py` a partir da arte original (agora guardada em

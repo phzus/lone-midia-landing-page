@@ -68,7 +68,7 @@ export function buildLeadMessage(p: LeadNotification): string {
     `✉️ *Email:* ${lead.emailCorporativo}${lead.emailPessoal ? " _(pessoal)_" : ""}`,
     "",
     `🎯 *Maior desafio:*`,
-    lead.maiorDesafio,
+    lead.maiorDesafio || "_(não preencheu)_",
     "",
     `📊 *Origem:* ${origem}`,
     `🕒 ${formatBR(p.submittedAt)}`,

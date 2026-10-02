@@ -17,8 +17,8 @@ export const leadSchema = z.object({
     .string()
     .trim()
     .toLowerCase()
-    .max(180, "Email muito longo")
-    .pipe(z.email("Email inválido")),
+    .max(180, "E-mail muito longo")
+    .pipe(z.email("E-mail inválido")),
   empresa: z
     .string()
     .trim()
@@ -26,11 +26,9 @@ export const leadSchema = z.object({
     .max(120, "Nome muito longo"),
   segmento: z.enum(SEGMENTOS, { message: "Selecione um segmento" }),
   faturamento: z.enum(FATURAMENTO_VALUES, { message: "Selecione a faixa" }),
-  maiorDesafio: z
-    .string()
-    .trim()
-    .min(10, "Conte um pouco mais sobre seu desafio")
-    .max(1000, "Texto muito longo"),
+  // Opcional desde 02/10/2026: o formulário prometia "menos de um minuto" com 7 campos
+  // obrigatórios. Faturamento e segmento já qualificam; o desafio é bônus para a conversa.
+  maiorDesafio: z.string().trim().max(1000, "Texto muito longo").default(""),
   consentimentoLGPD: z
     .boolean()
     .refine((v) => v === true, "É necessário aceitar para continuar"),

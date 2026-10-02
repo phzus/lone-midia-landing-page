@@ -5,6 +5,7 @@ import { SITE } from "@/lib/site";
 import { CIDADES_LAGOS } from "@/lib/content";
 import { MetaPixel } from "@/components/MetaPixel";
 import { FundoMarca } from "@/components/ui/FundoMarca";
+import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { ConsentBanner } from "@/components/ConsentBanner";
 
 // A fonte das LPs da V4 que o Roberto mandou como referência (02/10/2026): grotesca de
@@ -19,6 +20,11 @@ const plex = IBM_Plex_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
+  // Confirmação de dono no Google Search Console pela tag HTML. Melhor ainda é confirmar pelo
+  // DNS (propriedade de domínio, cobre www e sem www); aí esta variável fica vazia.
+  verification: process.env.GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.GOOGLE_SITE_VERIFICATION }
+    : undefined,
   title: {
     default: `${SITE.name} — Assessoria de marketing e vendas na Região dos Lagos`,
     template: `%s · ${SITE.name}`,
@@ -104,6 +110,7 @@ export default function RootLayout({
         <FundoMarca />
         {children}
         <MetaPixel />
+        <GoogleAnalytics />
         <ConsentBanner />
         <script
           type="application/ld+json"

@@ -66,7 +66,8 @@ export default function PoliticaPrivacidade() {
                 No formulário de diagnóstico: nome, WhatsApp, e-mail, empresa,
                 segmento, faixa de faturamento e o desafio que você descreve.
                 Coletamos também dados de navegação e atribuição (cookies de
-                marketing, como o Meta Pixel) mediante o seu consentimento.
+                medição e marketing, como o Google Analytics e o Meta Pixel)
+                mediante o seu consentimento.
               </p>
             </section>
 
@@ -89,7 +90,8 @@ export default function PoliticaPrivacidade() {
               <p className="mt-2">
                 O contato comercial se apoia na execução de procedimentos
                 preliminares a contrato, a seu pedido (art. 7º, V). O uso de
-                cookies de marketing (Meta Pixel) se apoia no seu{" "}
+                cookies de medição e marketing (Google Analytics e Meta Pixel)
+                se apoia no seu{" "}
                 <strong className="text-ink">consentimento</strong> (art. 7º,
                 I), que você pode recusar ou revogar a qualquer momento.
               </p>

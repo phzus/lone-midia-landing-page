@@ -19,8 +19,8 @@
   seta + mapa, FAQ.
 - **HISTÓRIA:** "Marketing que vira venda" → as quatro frentes funcionando (exemplos
   rotulados) → pedido de diagnóstico → quem já vende (logos, segmentos, R$ 70 mi, mapa,
-  vídeos) → dúvidas → "Contrate a Lone".
-- **PRIMEIRA DOBRA (LP da V4):** barra royal com logo, menu e "Contrate a Lone". À esquerda:
+  vídeos) → dúvidas → "Quero meu diagnóstico".
+- **PRIMEIRA DOBRA (LP da V4):** barra royal com logo, menu e "Quero meu diagnóstico" ("Diagnóstico grátis" no celular). À esquerda:
   selo branco "Para empresas que faturam acima de R$ 100 mil/mês", título "Marketing que
   *vira venda* na sua empresa", texto de prova, lista com fios e 4 logos de clientes. À
   direita: cartão branco "Fale com um *especialista*" com o formulário. No celular a ordem é
