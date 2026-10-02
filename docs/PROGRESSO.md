@@ -12,6 +12,14 @@
   /marketing-para/lojas-de-material-de-construcao (limite de ~10 pedidos por dia; o sitemap já cobre).
 - Atenção: há Chrome de outra pessoa (Carlos Augusto, augusto.matos2002@gmail.com) conectado à
   extensão Claude in Chrome da conta do Roberto.
+- **Indexação pedida** (Chrome do Roberto, conta da Lone): home, /agencia-de-marketing, cabo-frio,
+  macae, araruama, /trafego-pago, /calculadora-de-trafego-pago, /marketing-para/lojas-de-material-de-construcao.
+  O guia /quanto-custa-agencia-de-marketing **já estava indexado** (com caminho de navegação válido).
+- **Instagram @lonemidia:** bio trocada (143/150). Antiga, para voltar se quiser: "O crescimento da
+  sua empresa começa aqui 📈 / • Já alavancamos o faturamento de + de 100 clientes / • Comece uma nova
+  história hoje 👇🏻". **Nome não mudou:** conta com Meta Verified só aceita trocar o nome pelo app do
+  celular → "Lone Mídia | Agência de Marketing · Região dos Lagos" (e categoria "Agência de marketing"
+  no lugar de "Produto/serviço").
 
 ## 2026-10-02 (noite, 10) — post "furada?", IndexNow, kits de cadastro ✅ NO AR
 - Post `/blog/marketing-digital-e-furada` (pergunta em 9 das 11 buscas locais), com os motivos de
