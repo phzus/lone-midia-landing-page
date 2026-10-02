@@ -46,7 +46,12 @@ const nextConfig: NextConfig = {
     ];
   },
   async headers() {
-    return [{ source: "/(.*)", headers: securityHeaders }];
+    return [
+      { source: "/(.*)", headers: securityHeaders },
+      // Artes dos posts da ficha do Google: liberadas para outro site buscar (o formulário de
+      // postagem do Google puxa a imagem por aqui). São as mesmas artes públicas do Instagram.
+      { source: "/ficha-google/:path*", headers: [{ key: "Access-Control-Allow-Origin", value: "*" }] },
+    ];
   },
 };
 
