@@ -61,8 +61,8 @@ publicidade de manipulados — conferir na norma antes), páginas de Arraial e I
 
 1. **Ficha do Google** — campanha de avaliações, descrição, área de atendimento, serviços, fotos e
    posts. Kit pronto em [PERFIL-GOOGLE.md](PERFIL-GOOGLE.md). É o que decide a busca "perto de mim".
-2. **Search Console** — confirmar o domínio pelo DNS, enviar `https://www.lonemidia.com/sitemap.xml`
-   e pedir indexação da home (o Google ainda mostra o título antigo).
+2. ~~**Search Console**~~ — feito em 02/10 na conta da Lone (verificação por arquivo HTML, sitemap
+   enviado, indexação da home pedida). Falta pedir indexação das páginas novas principais.
 3. **Preço "a partir de"** — nenhuma agência da região mostra preço; um "a partir de R$ X" na página
    de preço e nas cidades seria diferencial. Só com o número dele.
 4. **Clientes por cidade** — hoje só Cabo Frio (Max), Araruama (Armazém do Ferro, Araruama Tintas,

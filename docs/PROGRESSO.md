@@ -1,5 +1,18 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-02 (noite, 11) — Search Console da conta da Lone ✅
+- Propriedade **https://www.lonemidia.com/** (prefixo de URL) criada e **verificada** na conta
+  lonemidiamkt@gmail.com, pelo arquivo `public/google4d08b5d8bb431f2c.html` — **não remover**.
+  (O TXT `google-site-verification` que já estava no DNS da Cloudflare é de outra conta.)
+- Sitemap `sitemap.xml` enviado (29 endereços; logo após o envio o painel mostrou "não foi possível
+  buscar", normal em propriedade nova — o arquivo abre 200 para o Googlebot).
+- Indexação solicitada da home (estava com o título antigo) e de `/agencia-de-marketing` (este
+  ficou em teste quando o Chrome desconectou; conferir). Faltam pedir: cabo-frio, macae, araruama,
+  /trafego-pago, /quanto-custa-agencia-de-marketing, /calculadora-de-trafego-pago,
+  /marketing-para/lojas-de-material-de-construcao (limite de ~10 pedidos por dia; o sitemap já cobre).
+- Atenção: há Chrome de outra pessoa (Carlos Augusto, augusto.matos2002@gmail.com) conectado à
+  extensão Claude in Chrome da conta do Roberto.
+
 ## 2026-10-02 (noite, 10) — post "furada?", IndexNow, kits de cadastro ✅ NO AR
 - Post `/blog/marketing-digital-e-furada` (pergunta em 9 das 11 buscas locais), com os motivos de
   cancelamento da RD Station 2026; ligado ao guia de preço e ao hub da região.
