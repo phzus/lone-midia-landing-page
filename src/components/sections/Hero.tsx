@@ -1,8 +1,7 @@
 import Image from "next/image";
-import Link from "next/link";
 import { CircleCheck } from "lucide-react";
 import { Container } from "@/components/ui/Container";
-import { LeadForm } from "@/components/LeadForm";
+import { FormularioCartao } from "@/components/FormularioCartao";
 import { CLIENTES } from "@/lib/content";
 
 const PONTOS = [
@@ -44,25 +43,7 @@ export function Hero() {
           </p>
         </div>
 
-        <div
-          id="formulario"
-          className="scroll-mt-[calc(var(--header-h)+16px)] lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center"
-        >
-          <div className="rounded-2xl bg-white p-6 text-night shadow-[0_30px_60px_-24px_rgba(0,0,0,0.75)] sm:p-8">
-            <LeadForm />
-          </div>
-          <p className="mt-4 px-1 text-xs leading-relaxed text-ink-mute">
-            Seus dados ficam com a Lone: não vendemos nem compartilhamos com terceiros.
-            Tratamos tudo conforme a LGPD; veja a{" "}
-            <Link
-              href="/politica-de-privacidade"
-              className="text-ink-soft underline underline-offset-2 hover:text-white"
-            >
-              Política de Privacidade
-            </Link>
-            .
-          </p>
-        </div>
+        <FormularioCartao className="lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center" />
         <div className="lg:col-start-1 lg:row-start-2">
           <ul className="max-w-xl divide-y divide-white/12 border-y border-white/12">
             {PONTOS.map((p) => (

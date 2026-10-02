@@ -1,15 +1,22 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { Anchor, ArrowUpRight, CalendarDays, CircleCheck, Megaphone, MessagesSquare } from "lucide-react";
+import Link from "next/link";
+import { Anchor, ArrowRight, CalendarDays, CircleCheck, Megaphone, MessagesSquare } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { ComEnfase } from "@/components/ui/ComEnfase";
 import { DemoSolucao } from "./Demos";
 import { SOLUCOES } from "@/lib/content";
-import { SITE } from "@/lib/site";
 
 const ICONES = { midia: Megaphone, conteudo: CalendarDays, vendas: MessagesSquare, crm: Anchor } as const;
+// Página de SEO de cada aba (o painel ativo leva para a página completa do serviço).
+const PAGINA_DO_SERVICO = {
+  midia: "/trafego-pago",
+  conteudo: "/social-media",
+  vendas: "/consultoria-comercial",
+  crm: "/crm-para-whatsapp",
+} as const;
 
 /** As quatro frentes: abas grandes e preenchidas que abrem um painel com o exemplo funcionando. */
 export function Solucoes() {
@@ -113,16 +120,12 @@ export function Solucoes() {
               <Button href="/#formulario" size="lg">
                 Quero meu diagnóstico
               </Button>
-              {s.id === "crm" && (
-                <a
-                  href={SITE.ancoraUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-white underline-offset-4 hover:underline"
-                >
-                  Conheça o Âncora CRM <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                </a>
-              )}
+              <Link
+                href={PAGINA_DO_SERVICO[s.id]}
+                className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-white underline-offset-4 hover:underline"
+              >
+                Saiba mais sobre {s.aba === "CRM" ? "o CRM" : s.aba.toLowerCase()} <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
             </div>
           </div>
           <DemoSolucao demo={s.demo} />

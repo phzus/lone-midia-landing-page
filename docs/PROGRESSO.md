@@ -1,5 +1,24 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-02 (noite, 9) — site novo em produção + SEO por cidade, serviço e ramo ✅ NO AR
+O Roberto deu o OK ("pode publicar") e pediu SEO "muito bem construído", da região e do Brasil.
+- **Produção:** o site novo entrou no ar em www.lonemidia.com. O antigo tinha 3 botões de WhatsApp
+  para `wa.me/5500000000000` e canonical em `lonemidia.com.br`; os dois corrigidos.
+- **Pesquisa** ([SEO-PESQUISA.md](SEO-PESQUISA.md)): autocompletar do Google (ninguém busca
+  "assessoria"; busca é "agência de marketing" + cidade), concorrência real por cidade (o topo é da
+  ficha do Google; a Lone não aparece em nenhuma das 11 buscas), dados das 10 cidades com fonte
+  ([SEO-CIDADES.md](SEO-CIDADES.md)).
+- **18 páginas novas** (`src/lib/seo/` + `components/seo/PaginaSeoView.tsx`): hub da região com
+  mapa e tabela, 8 cidades, 4 serviços, 3 ramos, calculadora de tráfego pago e guia de preço. Cada
+  uma com formulário, FAQ, fontes, JSON-LD (Service, BreadcrumbList, FAQPage), imagem de
+  compartilhamento (`/og/p/...`) e links no rodapé. Home com título "agência de marketing e vendas",
+  dados estruturados com catálogo de serviços, abas de soluções levando às páginas. `llms.txt`.
+- Post de construção renomeado para "Ideias de marketing…" (redireciona do endereço antigo).
+- Auditoria: 19 páginas 200, um H1 cada, canonical próprio, descrições ≤160, nenhum link interno
+  quebrado, nenhum erro de console, sem rolagem lateral; calculadora testada com número brasileiro.
+- **Depende do Roberto:** ficha do Google ([PERFIL-GOOGLE.md](PERFIL-GOOGLE.md)), Search Console,
+  preço "a partir de", clientes por cidade, diretórios, bio do Instagram.
+
 ## 2026-10-02 (noite, 8) — segmentos da carteira da Lone no formulário ✅ (não publicado)
 - O Roberto notou que faltava construção. A lista era a genérica do site antigo (e-commerce,
   infoproduto, financeiro). Agora segue a carteira: Material de construção, Tintas e pisos,

@@ -22,7 +22,7 @@
 | # | Post | Palavra-chave | Intenção | Status |
 |---|------|---------------|----------|--------|
 | 1 | Marketing na Região dos Lagos: o mercado de Maricá a Macaé em números | marketing digital Região dos Lagos | local / comercial | rascunho com fontes (02/10) |
-| 2 | Marketing para loja de material de construção: anúncio, Instagram e WhatsApp | marketing para loja de material de construção | nicho / comercial | rascunho com fontes (02/10) |
+| 2 | Ideias de marketing para loja de material de construção | ideias de marketing para loja de material de construção | nicho / informacional | no ar (02/10); a busca comercial ficou com /marketing-para/lojas-de-material-de-construcao |
 | 3 | Como a Lone usa IA no marketing (e onde ela não entra) | IA no marketing para pequenas empresas | informacional | rascunho com fontes |
 | 4 | Painel de anúncios: os 4 números que importam | métricas de anúncios no Instagram e Facebook | informacional | rascunho com fontes |
 | 5 | Dashboard de crescimento das redes | métricas do Instagram para empresas | informacional | rascunho com fontes |

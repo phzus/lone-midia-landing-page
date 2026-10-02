@@ -3,6 +3,7 @@ import { IBM_Plex_Sans } from "next/font/google";
 import "./globals.css";
 import { SITE } from "@/lib/site";
 import { CIDADES_LAGOS } from "@/lib/content";
+import { SERVICOS } from "@/lib/seo/servicos";
 import { MetaPixel } from "@/components/MetaPixel";
 import { FundoMarca } from "@/components/ui/FundoMarca";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
     ? { google: process.env.GOOGLE_SITE_VERIFICATION }
     : undefined,
   title: {
-    default: `${SITE.name} — Assessoria de marketing e vendas na Região dos Lagos`,
+    default: `${SITE.name}: agência de marketing e vendas na Região dos Lagos`,
     template: `%s · ${SITE.name}`,
   },
   description: SITE.description,
@@ -47,12 +48,11 @@ export const metadata: Metadata = {
     apple: "/favicon-dark.png",
   },
   keywords: [
-    "assessoria de marketing",
-    "assessoria de vendas",
-    "tráfego pago",
     "agência de marketing Região dos Lagos",
-    "marketing Cabo Frio",
-    "Lone Growth",
+    "agência de marketing Cabo Frio",
+    "agência de marketing Macaé",
+    "agência de tráfego pago",
+    "assessoria de marketing e vendas",
     "Âncora CRM",
   ],
   authors: [{ name: SITE.name }],
@@ -93,7 +93,18 @@ const orgJsonLd = {
   telephone: `+${SITE.whatsappNumber}`,
   description: SITE.description,
   image: `${SITE.url}/og.jpg`,
+  logo: `${SITE.url}/brand/logo.png`,
+  priceRange: "Sob consulta",
   areaServed: CIDADES_LAGOS.map((c) => ({ "@type": "City", name: c.nome })),
+  knowsAbout: ["tráfego pago", "Meta Ads", "Google Ads", "social media", "consultoria comercial", "CRM para WhatsApp"],
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Serviços da Lone Mídia",
+    itemListElement: SERVICOS.map((p) => ({
+      "@type": "Offer",
+      itemOffered: { "@type": "Service", name: p.servico ?? p.title, url: `${SITE.url}${p.caminho}` },
+    })),
+  },
   sameAs: [SITE.instagram],
 };
 

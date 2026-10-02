@@ -5,8 +5,10 @@ export const SITE = {
   shortName: "Lone Mídia",
   // Domínio de produção: lonemidia.com redireciona para o www (307).
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.lonemidia.com",
+  // "agência de marketing" é o que o empresário digita no Google (ninguém busca "assessoria":
+  // zero sugestões no autocompletar, docs/SEO-PESQUISA.md). Até ~155 caracteres.
   description:
-    "Assessoria de marketing e vendas na Região dos Lagos: tráfego pago, conteúdo, comercial e CRM operados pelo mesmo time. Mais de R$ 70 milhões em faturamento gerado para clientes. Peça seu diagnóstico gratuito.",
+    "Agência de marketing e vendas na Região dos Lagos: tráfego pago, Instagram, WhatsApp e CRM pelo mesmo time. Mais de R$ 70 milhões gerados para clientes.",
   locale: "pt_BR",
   email: "lonemidiamkt@gmail.com",
   instagram: "https://www.instagram.com/lonemidia/", // perfil verificado, conferido em 30/09/2026

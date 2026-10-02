@@ -6,8 +6,9 @@ import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { NAV_LINKS } from "@/lib/site";
 
-/** Barra azul fixa — o equivalente da faixa vermelha da V4. */
-export function Header() {
+/** Barra azul fixa — o equivalente da faixa vermelha da V4. `ctaHref`: páginas com formulário
+ *  próprio (cidade, serviço, segmento) passam "#formulario" para o botão não sair da página. */
+export function Header({ ctaHref = "/#formulario" }: { ctaHref?: string }) {
   const [open, setOpen] = useState(false);
   const barraRef = useRef<HTMLDivElement>(null);
   const abrirRef = useRef<HTMLButtonElement>(null);
@@ -62,7 +63,7 @@ export function Header() {
 
         <div className="flex items-center gap-2 sm:gap-3">
           <Link
-            href="/#formulario"
+            href={ctaHref}
             className="inline-flex min-h-11 items-center whitespace-nowrap rounded-md bg-white px-3 text-[0.9rem] font-semibold text-brand transition hover:bg-[#eef2ff] max-[356px]:hidden sm:px-5 sm:text-[0.95rem]"
           >
             {/* O pedido é o diagnóstico gratuito do formulário; "Contrate a Lone" pedia mais do que o
@@ -126,7 +127,7 @@ export function Header() {
 
           <div className="mt-auto flex flex-col gap-3 pb-10">
             <Link
-              href="/#formulario"
+              href={ctaHref}
               onClick={() => setOpen(false)}
               className="inline-flex min-h-14 items-center justify-center rounded-md bg-white text-lg font-semibold text-brand"
             >

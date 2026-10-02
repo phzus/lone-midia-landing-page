@@ -34,6 +34,17 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Post renomeado em 02/10/2026 (a página /marketing-para/lojas-de-material-de-construcao
+  // ficou com a busca comercial; o post mira "ideias de marketing…").
+  async redirects() {
+    return [
+      {
+        source: "/blog/marketing-para-loja-de-material-de-construcao",
+        destination: "/blog/ideias-de-marketing-para-loja-de-material-de-construcao",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];
   },

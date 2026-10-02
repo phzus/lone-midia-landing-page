@@ -35,7 +35,7 @@ export type Post = {
 };
 
 // Fontes usadas em mais de um post.
-const F = {
+export const F = {
   censo: {
     titulo: "Censo Demográfico 2022: população residente por município (tabela 4709)",
     editora: "IBGE",
@@ -207,13 +207,13 @@ export const POSTS: readonly Post[] = [
     fontes: [F.censo, F.cempre, F.datareportal, F.instagram2026, F.whatsapp2026, F.avaliacoes, F.googleLocal],
   },
   {
-    slug: "marketing-para-loja-de-material-de-construcao",
-    titulo: "Marketing para loja de material de construção: anúncio, Instagram e WhatsApp",
+    slug: "ideias-de-marketing-para-loja-de-material-de-construcao",
+    titulo: "Ideias de marketing para loja de material de construção: anúncio, Instagram e WhatsApp",
     enfase: "loja de material de construção",
     resumo:
       "Um mercado de R$ 238,9 bilhões em que quase todo lojista já vende pelo WhatsApp. Como se destacar quando todo mundo está no digital, e o que fazer antes do cliente entrar na loja.",
     tag: "Varejo",
-    palavraChave: "marketing para loja de material de construção",
+    palavraChave: "ideias de marketing para loja de material de construção",
     data: "2026-10-02",
     autor: "Equipe Lone Mídia",
     corpo: [

@@ -1,0 +1,1342 @@
+{
+  "marica": {
+    "nome": "Maricá",
+    "codigoIbge": "3302700",
+    "populacao2022": 197277,
+    "populacao2010": 127461,
+    "populacao2010Compatibilizada": 127397,
+    "crescimentoPct": 54.9,
+    "crescimentoPctSemCompatibilizar": 54.8,
+    "taxaCrescimentoAnualPct": 3.71,
+    "populacaoEstimada": {
+      "2024": 211986,
+      "2025": 212470,
+      "2026": 212703
+    },
+    "empresas2024": 6108,
+    "empresas2022": 5179,
+    "unidadesLocais2024": 6324,
+    "pessoalOcupado2024": 43759,
+    "pessoalAssalariado2024": 36122,
+    "salarioMedioSM": 2.5,
+    "salarioMedioReais": 3590.37,
+    "anoCempre": 2024,
+    "pib": 134092034000,
+    "pibPerCapita": 679714.48,
+    "anoPib": 2023,
+    "atividadesMaiorValorAdicionado2021": [
+      "Indústrias extrativas",
+      "Demais serviços",
+      "Administração, defesa, educação e saúde públicas e seguridade social"
+    ],
+    "distritos2022": [
+      {
+        "nome": "Maricá",
+        "populacao2022": 79176
+      },
+      {
+        "nome": "Itaipuaçu",
+        "populacao2022": 59470
+      },
+      {
+        "nome": "Inoã",
+        "populacao2022": 35709
+      },
+      {
+        "nome": "Ponta Negra",
+        "populacao2022": 22922
+      }
+    ],
+    "fatos": [
+      {
+        "texto": "A população cresceu 54,9% entre os Censos de 2010 e 2022 (3,71% ao ano), o maior crescimento entre as dez cidades; o número de empresas e organizações atuantes subiu 17,9% de 2022 a 2024, também o maior da lista.",
+        "numero": 54.9,
+        "ano": 2022,
+        "fonte": "IBGE, Censo 2022 (tabela 4709) e CEMPRE (tabela 9509); comparação entre as cidades e variação: cálculo nosso",
+        "url": "https://sidra.ibge.gov.br/tabela/4709"
+      },
+      {
+        "texto": "Maricá teve o 4º maior PIB do Brasil em 2023 (R$ 134,1 bilhões, 1,2% do PIB nacional), à frente de Belo Horizonte e Curitiba. Em 2002 era o 354º.",
+        "numero": 134092034000,
+        "ano": 2023,
+        "fonte": "IBGE, PIB dos Municípios 2023 (apresentação de divulgação, p. 5)",
+        "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/1e2c78c479a33a0071c218abef9afb8b.pdf"
+      },
+      {
+        "texto": "O PIB é puxado pela extração de petróleo atribuída ao município: em 2021 (último ano com detalhe por atividade), a indústria respondeu por 77,1% do valor adicionado e a atividade de maior peso foi \"Indústrias extrativas\". O número não mede o comércio local.",
+        "numero": 77.14,
+        "ano": 2021,
+        "fonte": "IBGE, PIB dos Municípios (tabela 5938, variável 520; base de dados 2010-2023)",
+        "url": "https://sidra.ibge.gov.br/tabela/5938"
+      },
+      {
+        "texto": "Recebeu R$ 4,24 bilhões em royalties e participações especiais do petróleo em 2024, o equivalente a 63% da receita municipal.",
+        "numero": 4236632602.78,
+        "ano": 2024,
+        "fonte": "Estudo do Programa Macrorregional de Caracterização de Rendas Petrolíferas (PMCRP), com dados abertos da ANP, divulgado pela Economia & Negócios em 18/12/2025",
+        "url": "https://economianegocios.com.br/2025/12/18/estudo-revela-proporcao-de-royalties-na-receita-municipal-dos-dez-maiores-recebedores-de-rendas-petroliferas-do-brasil/"
+      },
+      {
+        "texto": "Foi o município que mais recebeu royalties no país entre janeiro e julho de 2026 (R$ 1,907 bilhão), liderando o ranking pelo quarto ano seguido, segundo dados da ANP.",
+        "numero": 1907000000,
+        "ano": 2026,
+        "fonte": "BandNews FM, 13/08/2026, com dados da ANP",
+        "url": "https://www.band.com.br/bandnews-fm/rio-de-janeiro/noticias/marica-lidera-recebimento-de-royalties-de-petroleo-no-pais-202608131806"
+      },
+      {
+        "texto": "A moeda social Mumbuca, que só circula no comércio da cidade, tinha 80 mil contas e 13 mil estabelecimentos cadastrados em 2023, e já tinha injetado mais de R$ 1 bilhão na economia local em 10 anos.",
+        "numero": 13000,
+        "ano": 2023,
+        "fonte": "Agência Brasil, 29/06/2023 (dados da Secretaria de Economia Solidária de Maricá)",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2023-06/moeda-social-de-marica-completa-dez-anos-com-80-mil-contas-correntes"
+      }
+    ],
+    "sazonalidade": [
+      {
+        "texto": "Réveillon 2025/2026 com 10 palcos em vários bairros e queima de fogos simultânea em 7 pontos (Araçatiba, Parque Nanci, Itaipuaçu, Ponta Negra, Barra de Maricá, São José do Imbassaí e Jacaroá).",
+        "fonte": "Prefeitura de Maricá, 29/12/2025",
+        "url": "https://www.marica.rj.gov.br/noticia/reveillon-em-marica-tera-exibicao-especial-do-espetaculo-das-aguas-dancantes-em-aracatiba",
+        "quando": "31/12"
+      },
+      {
+        "texto": "Aniversário do município em 26 de maio (alvará de 26/5/1814).",
+        "fonte": "INEPAC",
+        "url": "http://www.inepac.rj.gov.br/application/assets/img/site/Marica.pdf",
+        "quando": "26/05"
+      }
+    ],
+    "bairros": [],
+    "fontesIbge": [
+      {
+        "tabela": "Localidades (código do município)",
+        "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/3302700"
+      },
+      {
+        "tabela": "4709 — Censo 2022: população residente (var. 93), variação absoluta sobre 2010 compatibilizada (var. 5936) e taxa de crescimento geométrico (var. 10605)",
+        "url": "https://sidra.ibge.gov.br/tabela/4709"
+      },
+      {
+        "tabela": "1378 — Censo 2010: população residente (var. 93, todas as categorias = Total)",
+        "url": "https://sidra.ibge.gov.br/tabela/1378"
+      },
+      {
+        "tabela": "6579 — Estimativas de população (var. 9324), referência 1º de julho",
+        "url": "https://sidra.ibge.gov.br/tabela/6579"
+      },
+      {
+        "tabela": "9509 — CEMPRE: empresas e outras organizações atuantes (367), unidades locais (706), pessoal ocupado total (707) e assalariado (708), salário médio mensal em SM (1606) e em R$ (10143)",
+        "url": "https://sidra.ibge.gov.br/tabela/9509"
+      },
+      {
+        "tabela": "5938 — PIB dos Municípios a preços correntes (var. 37) e participação das atividades no VAB (516, 520, 6574, 528)",
+        "url": "https://sidra.ibge.gov.br/tabela/5938"
+      },
+      {
+        "tabela": "PIB per capita 2023 — base de dados do PIB dos Municípios 2010-2023 (IBGE Cidades, indicador 47001)",
+        "url": "https://ftp.ibge.gov.br/Pib_Municipios/2022_2023/base/base_de_dados_2010_2023_txt.zip"
+      },
+      {
+        "tabela": "9923 — Censo 2022: população residente por distrito",
+        "url": "https://sidra.ibge.gov.br/tabela/9923"
+      },
+      {
+        "tabela": "Panorama IBGE Cidades",
+        "url": "https://cidades.ibge.gov.br/brasil/rj/marica/panorama"
+      }
+    ]
+  },
+  "saquarema": {
+    "nome": "Saquarema",
+    "codigoIbge": "3305505",
+    "populacao2022": 89559,
+    "populacao2010": 74234,
+    "populacao2010Compatibilizada": 74293,
+    "crescimentoPct": 20.5,
+    "crescimentoPctSemCompatibilizar": 20.6,
+    "taxaCrescimentoAnualPct": 1.57,
+    "populacaoEstimada": {
+      "2024": 95201,
+      "2025": 95315,
+      "2026": 95355
+    },
+    "empresas2024": 5469,
+    "empresas2022": 5232,
+    "unidadesLocais2024": 5578,
+    "pessoalOcupado2024": 28327,
+    "pessoalAssalariado2024": 20726,
+    "salarioMedioSM": 2.0,
+    "salarioMedioReais": 2799.78,
+    "anoCempre": 2024,
+    "pib": 64701140000,
+    "pibPerCapita": 722441.52,
+    "anoPib": 2023,
+    "atividadesMaiorValorAdicionado2021": [
+      "Indústrias extrativas",
+      "Demais serviços",
+      "Administração, defesa, educação e saúde públicas e seguridade social"
+    ],
+    "distritos2022": [
+      {
+        "nome": "Bacaxá",
+        "populacao2022": 41913
+      },
+      {
+        "nome": "Saquarema",
+        "populacao2022": 31964
+      },
+      {
+        "nome": "Sampaio Correia",
+        "populacao2022": 15682
+      }
+    ],
+    "fatos": [
+      {
+        "texto": "Saquarema teve o maior PIB per capita do Brasil em 2023: R$ 722.441,52 por habitante.",
+        "numero": 722441.52,
+        "ano": 2023,
+        "fonte": "IBGE, PIB dos Municípios 2023, tabela 4 (100 maiores PIB per capita)",
+        "url": "https://ftp.ibge.gov.br/Pib_Municipios/2022_2023/xlsx/tabelas_completas_2023.xlsx"
+      },
+      {
+        "texto": "PIB de R$ 64,7 bilhões em 2023, o 22º maior do país. Em 2021, a indústria (extração de petróleo) respondeu por 76,3% do valor adicionado, então o número não reflete o tamanho do comércio local.",
+        "numero": 64701140000,
+        "ano": 2023,
+        "fonte": "IBGE, PIB dos Municípios 2023 (tabela 1) e tabela 5938 (2021)",
+        "url": "https://ftp.ibge.gov.br/Pib_Municipios/2022_2023/xlsx/tabelas_completas_2023.xlsx"
+      },
+      {
+        "texto": "Recebeu R$ 2,01 bilhões em royalties e participações especiais em 2024, 66% da receita municipal.",
+        "numero": 2012509846.88,
+        "ano": 2024,
+        "fonte": "Estudo PMCRP com dados da ANP, via Economia & Negócios, 18/12/2025",
+        "url": "https://economianegocios.com.br/2025/12/18/estudo-revela-proporcao-de-royalties-na-receita-municipal-dos-dez-maiores-recebedores-de-rendas-petroliferas-do-brasil/"
+      },
+      {
+        "texto": "A etapa brasileira do Circuito Mundial de Surfe (Vivo Rio Pro, WSL) na Praia de Itaúna tem contrato renovado até 2028; a edição de 2025 teve público recorde de 410 mil pessoas, segundo a prefeitura.",
+        "numero": 410000,
+        "ano": 2025,
+        "fonte": "Prefeitura de Saquarema, 11/09/2025",
+        "url": "https://www.saquarema.rj.gov.br/saquarema-garante-etapa-do-mundial-de-surfe-ate-2028/"
+      },
+      {
+        "texto": "O distrito de Bacaxá (41.913 moradores) é mais populoso que o distrito-sede (31.964) — 47% da população do município.",
+        "numero": 41913,
+        "ano": 2022,
+        "fonte": "IBGE, Censo 2022, tabela 9923 (população por distrito)",
+        "url": "https://sidra.ibge.gov.br/tabela/9923"
+      }
+    ],
+    "sazonalidade": [
+      {
+        "texto": "Etapa brasileira do Mundial de Surfe (WSL) na Praia de Itaúna em junho; em 2026 a janela prevista no calendário da WSL era 12 a 20 de junho, com contrato até 2028.",
+        "fonte": "Prefeitura de Saquarema, 11/09/2025",
+        "url": "https://www.saquarema.rj.gov.br/saquarema-garante-etapa-do-mundial-de-surfe-ate-2028/",
+        "quando": "junho"
+      },
+      {
+        "texto": "Círio de Nazareth, celebrado desde 1630: em 2026, de 30 de agosto a 8 de setembro, com movimento em hotéis, restaurantes e comércio.",
+        "fonte": "ErreJota Notícias, 23/08/2026 (programação da prefeitura e Arquidiocese)",
+        "url": "https://errejotanoticias.com.br/saquarema-prepara-396o-cirio-de-nazareth-com-dez-dias-de-fe-tradicao-e-atracoes-culturais/",
+        "quando": "30/08 a 08/09"
+      },
+      {
+        "texto": "Aniversário do município em 8 de maio.",
+        "fonte": "INEPAC",
+        "url": "http://www.inepac.rj.gov.br/application/assets/img/site/Saquarema.pdf",
+        "quando": "08/05"
+      }
+    ],
+    "bairros": [
+      {
+        "nome": "Bacaxá (2º distrito)",
+        "texto": "Centro comercial do município; 41.913 moradores no Censo 2022.",
+        "fonte": "Wikipédia (centro comercial) + IBGE tabela 9923 (população)",
+        "url": "https://pt.wikipedia.org/wiki/Bacax%C3%A1",
+        "fonteOficial": false
+      }
+    ],
+    "fontesIbge": [
+      {
+        "tabela": "Localidades (código do município)",
+        "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/3305505"
+      },
+      {
+        "tabela": "4709 — Censo 2022: população residente (var. 93), variação absoluta sobre 2010 compatibilizada (var. 5936) e taxa de crescimento geométrico (var. 10605)",
+        "url": "https://sidra.ibge.gov.br/tabela/4709"
+      },
+      {
+        "tabela": "1378 — Censo 2010: população residente (var. 93, todas as categorias = Total)",
+        "url": "https://sidra.ibge.gov.br/tabela/1378"
+      },
+      {
+        "tabela": "6579 — Estimativas de população (var. 9324), referência 1º de julho",
+        "url": "https://sidra.ibge.gov.br/tabela/6579"
+      },
+      {
+        "tabela": "9509 — CEMPRE: empresas e outras organizações atuantes (367), unidades locais (706), pessoal ocupado total (707) e assalariado (708), salário médio mensal em SM (1606) e em R$ (10143)",
+        "url": "https://sidra.ibge.gov.br/tabela/9509"
+      },
+      {
+        "tabela": "5938 — PIB dos Municípios a preços correntes (var. 37) e participação das atividades no VAB (516, 520, 6574, 528)",
+        "url": "https://sidra.ibge.gov.br/tabela/5938"
+      },
+      {
+        "tabela": "PIB per capita 2023 — base de dados do PIB dos Municípios 2010-2023 (IBGE Cidades, indicador 47001)",
+        "url": "https://ftp.ibge.gov.br/Pib_Municipios/2022_2023/base/base_de_dados_2010_2023_txt.zip"
+      },
+      {
+        "tabela": "9923 — Censo 2022: população residente por distrito",
+        "url": "https://sidra.ibge.gov.br/tabela/9923"
+      },
+      {
+        "tabela": "Panorama IBGE Cidades",
+        "url": "https://cidades.ibge.gov.br/brasil/rj/saquarema/panorama"
+      }
+    ]
+  },
+  "araruama": {
+    "nome": "Araruama",
+    "codigoIbge": "3300209",
+    "populacao2022": 129671,
+    "populacao2010": 112008,
+    "populacao2010Compatibilizada": 112228,
+    "crescimentoPct": 15.5,
+    "crescimentoPctSemCompatibilizar": 15.8,
+    "taxaCrescimentoAnualPct": 1.21,
+    "populacaoEstimada": {
+      "2024": 137773,
+      "2025": 137906,
+      "2026": 137922
+    },
+    "empresas2024": 5100,
+    "empresas2022": 4494,
+    "unidadesLocais2024": 5259,
+    "pessoalOcupado2024": 35588,
+    "pessoalAssalariado2024": 29174,
+    "salarioMedioSM": 1.7,
+    "salarioMedioReais": 2348.15,
+    "anoCempre": 2024,
+    "pib": 13156181000,
+    "pibPerCapita": 101458.16,
+    "anoPib": 2023,
+    "atividadesMaiorValorAdicionado2021": [
+      "Demais serviços",
+      "Administração, defesa, educação e saúde públicas e seguridade social",
+      "Indústrias extrativas"
+    ],
+    "distritos2022": [
+      {
+        "nome": "Araruama",
+        "populacao2022": 87838
+      },
+      {
+        "nome": "Iguabinha",
+        "populacao2022": 15143
+      },
+      {
+        "nome": "São Vicente de Paula",
+        "populacao2022": 13036
+      },
+      {
+        "nome": "Morro Grande",
+        "populacao2022": 8767
+      },
+      {
+        "nome": "Praia Seca",
+        "populacao2022": 4887
+      }
+    ],
+    "fatos": [
+      {
+        "texto": "A Lagoa de Araruama, que dá nome à cidade, é o maior sistema lagunar hipersalino em estado permanente da Terra, com cerca de 220 km².",
+        "numero": 220,
+        "ano": null,
+        "fonte": "Geoparque Costões e Lagunas (projeto de geoparque do RJ)",
+        "url": "https://www.geoparquecostoeselagunas.com/araruama/"
+      },
+      {
+        "texto": "Foi o 11º município do Brasil que mais ganhou participação no PIB nacional de 2022 para 2023 (+0,03 ponto percentual); o PIB passou de R$ 9,4 bilhões para R$ 13,2 bilhões.",
+        "numero": 13156181000,
+        "ano": 2023,
+        "fonte": "IBGE, PIB dos Municípios 2023 (apresentação, p. 12) e tabela 5938",
+        "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/1e2c78c479a33a0071c218abef9afb8b.pdf"
+      },
+      {
+        "texto": "Em 2021, as três atividades de maior valor adicionado foram, em ordem: demais serviços, administração pública e indústrias extrativas.",
+        "numero": null,
+        "ano": 2021,
+        "fonte": "IBGE, base de dados do PIB dos Municípios 2010-2023",
+        "url": "https://ftp.ibge.gov.br/Pib_Municipios/2022_2023/base/base_de_dados_2010_2023_txt.zip"
+      },
+      {
+        "texto": "O número de empresas e outras organizações atuantes subiu de 4.494 (2022) para 5.100 (2024), alta de 13,5%.",
+        "numero": 5100,
+        "ano": 2024,
+        "fonte": "IBGE, CEMPRE, tabela 9509 (cálculo da variação: nosso)",
+        "url": "https://sidra.ibge.gov.br/tabela/9509"
+      }
+    ],
+    "sazonalidade": [
+      {
+        "texto": "Aniversário da cidade (6 de fevereiro) com o Record Sunset Rio: 4 noites de shows gratuitos na orla do Centro, de 5 a 8/02/2026.",
+        "fonte": "Prefeitura de Araruama, 26/01/2026",
+        "url": "https://www.araruama.rj.gov.br/noticia/record-sunset-rio-comemora-os-167-anos-de-araruama-com-quatro-dias-de-grandes-shows-nacionais",
+        "quando": "06/02"
+      }
+    ],
+    "bairros": [],
+    "fontesIbge": [
+      {
+        "tabela": "Localidades (código do município)",
+        "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/3300209"
+      },
+      {
+        "tabela": "4709 — Censo 2022: população residente (var. 93), variação absoluta sobre 2010 compatibilizada (var. 5936) e taxa de crescimento geométrico (var. 10605)",
+        "url": "https://sidra.ibge.gov.br/tabela/4709"
+      },
+      {
+        "tabela": "1378 — Censo 2010: população residente (var. 93, todas as categorias = Total)",
+        "url": "https://sidra.ibge.gov.br/tabela/1378"
+      },
+      {
+        "tabela": "6579 — Estimativas de população (var. 9324), referência 1º de julho",
+        "url": "https://sidra.ibge.gov.br/tabela/6579"
+      },
+      {
+        "tabela": "9509 — CEMPRE: empresas e outras organizações atuantes (367), unidades locais (706), pessoal ocupado total (707) e assalariado (708), salário médio mensal em SM (1606) e em R$ (10143)",
+        "url": "https://sidra.ibge.gov.br/tabela/9509"
+      },
+      {
+        "tabela": "5938 — PIB dos Municípios a preços correntes (var. 37) e participação das atividades no VAB (516, 520, 6574, 528)",
+        "url": "https://sidra.ibge.gov.br/tabela/5938"
+      },
+      {
+        "tabela": "PIB per capita 2023 — base de dados do PIB dos Municípios 2010-2023 (IBGE Cidades, indicador 47001)",
+        "url": "https://ftp.ibge.gov.br/Pib_Municipios/2022_2023/base/base_de_dados_2010_2023_txt.zip"
+      },
+      {
+        "tabela": "9923 — Censo 2022: população residente por distrito",
+        "url": "https://sidra.ibge.gov.br/tabela/9923"
+      },
+      {
+        "tabela": "Panorama IBGE Cidades",
+        "url": "https://cidades.ibge.gov.br/brasil/rj/araruama/panorama"
+      }
+    ]
+  },
+  "iguaba-grande": {
+    "nome": "Iguaba Grande",
+    "codigoIbge": "3301876",
+    "populacao2022": 27920,
+    "populacao2010": 22851,
+    "populacao2010Compatibilizada": 22848,
+    "crescimentoPct": 22.2,
+    "crescimentoPctSemCompatibilizar": 22.2,
+    "taxaCrescimentoAnualPct": 1.68,
+    "populacaoEstimada": {
+      "2024": 29577,
+      "2025": 29616,
+      "2026": 29681
+    },
+    "empresas2024": 775,
+    "empresas2022": 669,
+    "unidadesLocais2024": 782,
+    "pessoalOcupado2024": 5947,
+    "pessoalAssalariado2024": 5104,
+    "salarioMedioSM": 1.9,
+    "salarioMedioReais": 2613.34,
+    "anoCempre": 2024,
+    "pib": 814661000,
+    "pibPerCapita": 29178.41,
+    "anoPib": 2023,
+    "atividadesMaiorValorAdicionado2021": [
+      "Administração, defesa, educação e saúde públicas e seguridade social",
+      "Demais serviços",
+      "Comércio e reparação de veículos automotores e motocicletas"
+    ],
+    "distritos2022": [
+      {
+        "nome": "Iguaba Grande",
+        "populacao2022": 27920
+      }
+    ],
+    "fatos": [
+      {
+        "texto": "Desmembrado de São Pedro da Aldeia pela Lei Estadual nº 2.407, de 7/6/1995, e instalado em 1/1/1997 — com Búzios, é um dos dois municípios mais novos da lista.",
+        "numero": null,
+        "ano": 1995,
+        "fonte": "INEPAC (Instituto Estadual do Patrimônio Cultural), ficha do município",
+        "url": "http://www.inepac.rj.gov.br/application/assets/img/site/IguabaGrande.pdf"
+      },
+      {
+        "texto": "A administração pública é a maior atividade da economia: 51,0% do valor adicionado em 2021, seguida por demais serviços e comércio.",
+        "numero": 51.0,
+        "ano": 2021,
+        "fonte": "IBGE, tabela 5938 (variável 528) e base do PIB dos Municípios",
+        "url": "https://sidra.ibge.gov.br/tabela/5938"
+      },
+      {
+        "texto": "O pessoal ocupado em empresas e organizações cresceu de 4.956 (2022) para 5.947 (2024), alta de 20%.",
+        "numero": 5947,
+        "ano": 2024,
+        "fonte": "IBGE, CEMPRE, tabela 9509 (cálculo da variação: nosso)",
+        "url": "https://sidra.ibge.gov.br/tabela/9509"
+      },
+      {
+        "texto": "A população cresceu 22,2% entre os Censos de 2010 e 2022 (taxa de 1,68% ao ano).",
+        "numero": 22.2,
+        "ano": 2022,
+        "fonte": "IBGE, Censo 2022, tabela 4709",
+        "url": "https://sidra.ibge.gov.br/tabela/4709"
+      }
+    ],
+    "sazonalidade": [
+      {
+        "texto": "Aniversário de emancipação em 8 de junho; em 2026 (31 anos) a programação foi de 1 a 8 de junho com shows gratuitos.",
+        "fonte": "Prefeitura de Iguaba Grande, 26/05/2026",
+        "url": "https://iguaba.rj.gov.br/iguaba-grande-celebra-31-anos-com-programacao-especial-entre-os-dias-1o-e-8-de-junho/",
+        "quando": "01 a 08/06"
+      }
+    ],
+    "bairros": [],
+    "fontesIbge": [
+      {
+        "tabela": "Localidades (código do município)",
+        "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/3301876"
+      },
+      {
+        "tabela": "4709 — Censo 2022: população residente (var. 93), variação absoluta sobre 2010 compatibilizada (var. 5936) e taxa de crescimento geométrico (var. 10605)",
+        "url": "https://sidra.ibge.gov.br/tabela/4709"
+      },
+      {
+        "tabela": "1378 — Censo 2010: população residente (var. 93, todas as categorias = Total)",
+        "url": "https://sidra.ibge.gov.br/tabela/1378"
+      },
+      {
+        "tabela": "6579 — Estimativas de população (var. 9324), referência 1º de julho",
+        "url": "https://sidra.ibge.gov.br/tabela/6579"
+      },
+      {
+        "tabela": "9509 — CEMPRE: empresas e outras organizações atuantes (367), unidades locais (706), pessoal ocupado total (707) e assalariado (708), salário médio mensal em SM (1606) e em R$ (10143)",
+        "url": "https://sidra.ibge.gov.br/tabela/9509"
+      },
+      {
+        "tabela": "5938 — PIB dos Municípios a preços correntes (var. 37) e participação das atividades no VAB (516, 520, 6574, 528)",
+        "url": "https://sidra.ibge.gov.br/tabela/5938"
+      },
+      {
+        "tabela": "PIB per capita 2023 — base de dados do PIB dos Municípios 2010-2023 (IBGE Cidades, indicador 47001)",
+        "url": "https://ftp.ibge.gov.br/Pib_Municipios/2022_2023/base/base_de_dados_2010_2023_txt.zip"
+      },
+      {
+        "tabela": "9923 — Censo 2022: população residente por distrito",
+        "url": "https://sidra.ibge.gov.br/tabela/9923"
+      },
+      {
+        "tabela": "Panorama IBGE Cidades",
+        "url": "https://cidades.ibge.gov.br/brasil/rj/iguaba-grande/panorama"
+      }
+    ]
+  },
+  "sao-pedro-da-aldeia": {
+    "nome": "São Pedro da Aldeia",
+    "codigoIbge": "3305208",
+    "populacao2022": 104029,
+    "populacao2010": 87875,
+    "populacao2010Compatibilizada": 87820,
+    "crescimentoPct": 18.5,
+    "crescimentoPctSemCompatibilizar": 18.4,
+    "taxaCrescimentoAnualPct": 1.42,
+    "populacaoEstimada": {
+      "2024": 110556,
+      "2025": 110677,
+      "2026": 110735
+    },
+    "empresas2024": 3480,
+    "empresas2022": 3244,
+    "unidadesLocais2024": 3622,
+    "pessoalOcupado2024": 22083,
+    "pessoalAssalariado2024": 17980,
+    "salarioMedioSM": 2.1,
+    "salarioMedioReais": 2896.04,
+    "anoCempre": 2024,
+    "pib": 3359011000,
+    "pibPerCapita": 32289.18,
+    "anoPib": 2023,
+    "atividadesMaiorValorAdicionado2021": [
+      "Administração, defesa, educação e saúde públicas e seguridade social",
+      "Demais serviços",
+      "Comércio e reparação de veículos automotores e motocicletas"
+    ],
+    "distritos2022": [
+      {
+        "nome": "São Pedro da Aldeia",
+        "populacao2022": 104029
+      }
+    ],
+    "fatos": [
+      {
+        "texto": "Sede da Base Aérea Naval de São Pedro da Aldeia, criada pelo Decreto nº 58.378, de 10/5/1966, e subordinada ao Comando da Força Aeronaval da Marinha.",
+        "numero": null,
+        "ano": 1966,
+        "fonte": "Acervo Arquivístico da Marinha do Brasil",
+        "url": "https://arquivodamarinha.marinha.mil.br/index.php/base-aerea-naval-de-sao-pedro-da-aldeia"
+      },
+      {
+        "texto": "A cidade se apresenta como \"Morada da Aviação Naval\" (nome de exposição da Força Aeronaval com a prefeitura).",
+        "numero": null,
+        "ano": 2022,
+        "fonte": "Prefeitura de São Pedro da Aldeia, 08/08/2022",
+        "url": "https://pmspa.rj.gov.br/exposicao-aberta-em-sao-pedro-da-aldeia-celebra-historia-da-aviacao-naval/"
+      },
+      {
+        "texto": "A administração pública é a atividade de maior valor adicionado (34,5% em 2021), seguida por demais serviços e comércio.",
+        "numero": 34.47,
+        "ano": 2021,
+        "fonte": "IBGE, tabela 5938 (variável 528) e base do PIB dos Municípios",
+        "url": "https://sidra.ibge.gov.br/tabela/5938"
+      },
+      {
+        "texto": "Município criado pelo Decreto Estadual nº 35, de 17/12/1892, desmembrado de Cabo Frio.",
+        "numero": null,
+        "ano": 1892,
+        "fonte": "INEPAC, ficha do município",
+        "url": "http://www.inepac.rj.gov.br/application/assets/img/site/SaoPedrodaAldeia.pdf"
+      }
+    ],
+    "sazonalidade": [
+      {
+        "texto": "Dia do padroeiro São Pedro em 29 de junho, com procissão marítima e terrestre do Porto da Aldeia até o Centro.",
+        "fonte": "Prefeitura de São Pedro da Aldeia, 26/06/2026",
+        "url": "https://pmspa.rj.gov.br/sao-pedro-da-aldeia-celebra-o-dia-do-padroeiro-nesta-segunda-feira-29/",
+        "quando": "29/06"
+      },
+      {
+        "texto": "Aniversário do município em 16 de maio.",
+        "fonte": "INEPAC",
+        "url": "http://www.inepac.rj.gov.br/application/assets/img/site/SaoPedrodaAldeia.pdf",
+        "quando": "16/05"
+      }
+    ],
+    "bairros": [],
+    "fontesIbge": [
+      {
+        "tabela": "Localidades (código do município)",
+        "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/3305208"
+      },
+      {
+        "tabela": "4709 — Censo 2022: população residente (var. 93), variação absoluta sobre 2010 compatibilizada (var. 5936) e taxa de crescimento geométrico (var. 10605)",
+        "url": "https://sidra.ibge.gov.br/tabela/4709"
+      },
+      {
+        "tabela": "1378 — Censo 2010: população residente (var. 93, todas as categorias = Total)",
+        "url": "https://sidra.ibge.gov.br/tabela/1378"
+      },
+      {
+        "tabela": "6579 — Estimativas de população (var. 9324), referência 1º de julho",
+        "url": "https://sidra.ibge.gov.br/tabela/6579"
+      },
+      {
+        "tabela": "9509 — CEMPRE: empresas e outras organizações atuantes (367), unidades locais (706), pessoal ocupado total (707) e assalariado (708), salário médio mensal em SM (1606) e em R$ (10143)",
+        "url": "https://sidra.ibge.gov.br/tabela/9509"
+      },
+      {
+        "tabela": "5938 — PIB dos Municípios a preços correntes (var. 37) e participação das atividades no VAB (516, 520, 6574, 528)",
+        "url": "https://sidra.ibge.gov.br/tabela/5938"
+      },
+      {
+        "tabela": "PIB per capita 2023 — base de dados do PIB dos Municípios 2010-2023 (IBGE Cidades, indicador 47001)",
+        "url": "https://ftp.ibge.gov.br/Pib_Municipios/2022_2023/base/base_de_dados_2010_2023_txt.zip"
+      },
+      {
+        "tabela": "9923 — Censo 2022: população residente por distrito",
+        "url": "https://sidra.ibge.gov.br/tabela/9923"
+      },
+      {
+        "tabela": "Panorama IBGE Cidades",
+        "url": "https://cidades.ibge.gov.br/brasil/rj/sao-pedro-da-aldeia/panorama"
+      }
+    ]
+  },
+  "cabo-frio": {
+    "nome": "Cabo Frio",
+    "codigoIbge": "3300704",
+    "populacao2022": 222161,
+    "populacao2010": 186227,
+    "populacao2010Compatibilizada": 186264,
+    "crescimentoPct": 19.3,
+    "crescimentoPctSemCompatibilizar": 19.3,
+    "taxaCrescimentoAnualPct": 1.48,
+    "populacaoEstimada": {
+      "2024": 238166,
+      "2025": 238438,
+      "2026": 236772
+    },
+    "empresas2024": 11831,
+    "empresas2022": 10935,
+    "unidadesLocais2024": 12387,
+    "pessoalOcupado2024": 66260,
+    "pessoalAssalariado2024": 52743,
+    "salarioMedioSM": 1.8,
+    "salarioMedioReais": 2474.14,
+    "anoCempre": 2024,
+    "pib": 16964472000,
+    "pibPerCapita": 76361.16,
+    "anoPib": 2023,
+    "atividadesMaiorValorAdicionado2021": [
+      "Indústrias extrativas",
+      "Demais serviços",
+      "Administração, defesa, educação e saúde públicas e seguridade social"
+    ],
+    "distritos2022": [
+      {
+        "nome": "Cabo Frio",
+        "populacao2022": 150140
+      },
+      {
+        "nome": "Tamoios",
+        "populacao2022": 72021
+      }
+    ],
+    "fatos": [
+      {
+        "texto": "A Rua dos Biquínis, no bairro da Gamboa, reúne mais de 100 lojas de moda praia e é citada pela prefeitura como o maior shopping de moda praia a céu aberto do mundo, segundo o Guinness.",
+        "numero": 100,
+        "ano": 2022,
+        "fonte": "Secretaria de Turismo de Cabo Frio (página da Rua dos Biquínis, publicada em 23/03/2022)",
+        "url": "https://turismo.cabofrio.rj.gov.br/rua-dos-biquinis-2/"
+      },
+      {
+        "texto": "Em 2018, a associação da Rua dos Biquínis contava 120 lojas e estimava de 12.500 a 15 mil empregos ligados ao polo.",
+        "numero": 120,
+        "ano": 2018,
+        "fonte": "Prefeitura de Cabo Frio, 20/04/2018 (dado da Associação da Rua dos Biquínis)",
+        "url": "https://cabofrio.rj.gov.br/polo-moda-praia-fortalece-economia-de-cabo-frio/"
+      },
+      {
+        "texto": "Recebeu por lei estadual, em 2017, o título de Capital da Moda Praia do Estado do Rio de Janeiro.",
+        "numero": null,
+        "ano": 2017,
+        "fonte": "Folha dos Lagos, 08/04/2017",
+        "url": "https://www.folhadoslagos.com/economia/cabo-frio-e-nomeada-capital-da-moda-praia-do-estado-do-rio-de-janeiro/6685/"
+      },
+      {
+        "texto": "O distrito de Tamoios tem 72.021 moradores, 32% da população da cidade.",
+        "numero": 72021,
+        "ano": 2022,
+        "fonte": "IBGE, Censo 2022, tabela 9923",
+        "url": "https://sidra.ibge.gov.br/tabela/9923"
+      },
+      {
+        "texto": "Criada por alvará de 13/11/1615, é a cidade mais antiga das dez da lista.",
+        "numero": null,
+        "ano": 1615,
+        "fonte": "INEPAC, ficha do município",
+        "url": "http://www.inepac.rj.gov.br/application/assets/img/site/CaboFrio.pdf"
+      }
+    ],
+    "sazonalidade": [
+      {
+        "texto": "Réveillon 2025/2026 com três dias de festa (29 a 31/12) e público estimado pela prefeitura em 1,5 milhão de pessoas na Praia do Forte e em Tamoios.",
+        "fonte": "Prefeitura de Cabo Frio, 01/01/2026",
+        "url": "https://noticias.cabofrio.rj.gov.br/cabo-frio-celebra-a-chegada-de-2026-com-maior-reveillon-da-historia/",
+        "quando": "29 a 31/12"
+      },
+      {
+        "texto": "Aniversário da cidade em 13 de novembro (fundação em 1615).",
+        "fonte": "INEPAC",
+        "url": "http://www.inepac.rj.gov.br/application/assets/img/site/CaboFrio.pdf",
+        "quando": "13/11"
+      }
+    ],
+    "bairros": [
+      {
+        "nome": "Gamboa (Rua dos Biquínis)",
+        "texto": "Polo de moda praia com mais de 100 lojas.",
+        "fonte": "Secretaria de Turismo de Cabo Frio",
+        "url": "https://turismo.cabofrio.rj.gov.br/rua-dos-biquinis-2/",
+        "fonteOficial": true
+      }
+    ],
+    "fontesIbge": [
+      {
+        "tabela": "Localidades (código do município)",
+        "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/3300704"
+      },
+      {
+        "tabela": "4709 — Censo 2022: população residente (var. 93), variação absoluta sobre 2010 compatibilizada (var. 5936) e taxa de crescimento geométrico (var. 10605)",
+        "url": "https://sidra.ibge.gov.br/tabela/4709"
+      },
+      {
+        "tabela": "1378 — Censo 2010: população residente (var. 93, todas as categorias = Total)",
+        "url": "https://sidra.ibge.gov.br/tabela/1378"
+      },
+      {
+        "tabela": "6579 — Estimativas de população (var. 9324), referência 1º de julho",
+        "url": "https://sidra.ibge.gov.br/tabela/6579"
+      },
+      {
+        "tabela": "9509 — CEMPRE: empresas e outras organizações atuantes (367), unidades locais (706), pessoal ocupado total (707) e assalariado (708), salário médio mensal em SM (1606) e em R$ (10143)",
+        "url": "https://sidra.ibge.gov.br/tabela/9509"
+      },
+      {
+        "tabela": "5938 — PIB dos Municípios a preços correntes (var. 37) e participação das atividades no VAB (516, 520, 6574, 528)",
+        "url": "https://sidra.ibge.gov.br/tabela/5938"
+      },
+      {
+        "tabela": "PIB per capita 2023 — base de dados do PIB dos Municípios 2010-2023 (IBGE Cidades, indicador 47001)",
+        "url": "https://ftp.ibge.gov.br/Pib_Municipios/2022_2023/base/base_de_dados_2010_2023_txt.zip"
+      },
+      {
+        "tabela": "9923 — Censo 2022: população residente por distrito",
+        "url": "https://sidra.ibge.gov.br/tabela/9923"
+      },
+      {
+        "tabela": "Panorama IBGE Cidades",
+        "url": "https://cidades.ibge.gov.br/brasil/rj/cabo-frio/panorama"
+      }
+    ]
+  },
+  "arraial-do-cabo": {
+    "nome": "Arraial do Cabo",
+    "codigoIbge": "3300258",
+    "populacao2022": 30986,
+    "populacao2010": 27715,
+    "populacao2010Compatibilizada": 27496,
+    "crescimentoPct": 12.7,
+    "crescimentoPctSemCompatibilizar": 11.8,
+    "taxaCrescimentoAnualPct": 1.0,
+    "populacaoEstimada": {
+      "2024": 32794,
+      "2025": 32822,
+      "2026": 32835
+    },
+    "empresas2024": 1484,
+    "empresas2022": 1418,
+    "unidadesLocais2024": 1538,
+    "pessoalOcupado2024": 10491,
+    "pessoalAssalariado2024": 8877,
+    "salarioMedioSM": 1.7,
+    "salarioMedioReais": 2348.83,
+    "anoCempre": 2024,
+    "pib": 9335374000,
+    "pibPerCapita": 301277.15,
+    "anoPib": 2023,
+    "atividadesMaiorValorAdicionado2021": [
+      "Indústrias extrativas",
+      "Demais serviços",
+      "Administração, defesa, educação e saúde públicas e seguridade social"
+    ],
+    "distritos2022": [
+      {
+        "nome": "Arraial do Cabo",
+        "populacao2022": 30986
+      }
+    ],
+    "fatos": [
+      {
+        "texto": "A Reserva Extrativista Marinha do Arraial do Cabo, criada em 1997 para proteger a pesca artesanal, tem 51.601,46 hectares, incluindo a faixa marinha de três milhas da costa.",
+        "numero": 51601.46,
+        "ano": 1997,
+        "fonte": "ICMBio",
+        "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/resex-marinha-do-arraial-do-cabo"
+      },
+      {
+        "texto": "Os royalties e participações especiais (R$ 547,3 milhões em 2024) equivaleram a 72% da receita municipal — a maior dependência proporcional entre os dez maiores recebedores do país.",
+        "numero": 547273096.61,
+        "ano": 2024,
+        "fonte": "Estudo PMCRP com dados da ANP, via Economia & Negócios, 18/12/2025",
+        "url": "https://economianegocios.com.br/2025/12/18/estudo-revela-proporcao-de-royalties-na-receita-municipal-dos-dez-maiores-recebedores-de-rendas-petroliferas-do-brasil/"
+      },
+      {
+        "texto": "PIB per capita de R$ 301.277 em 2023, o 22º maior do Brasil — efeito da extração de petróleo atribuída ao município (em 2021, indústrias extrativas eram a maior atividade).",
+        "numero": 301277.15,
+        "ano": 2023,
+        "fonte": "IBGE, PIB dos Municípios 2023, tabela 4",
+        "url": "https://ftp.ibge.gov.br/Pib_Municipios/2022_2023/xlsx/tabelas_completas_2023.xlsx"
+      },
+      {
+        "texto": "Emancipado de Cabo Frio pela Lei Estadual nº 839, de 13/5/1985.",
+        "numero": null,
+        "ano": 1985,
+        "fonte": "INEPAC, ficha do município",
+        "url": "http://www.inepac.rj.gov.br/application/assets/img/site/ArraialdoCabo.pdf"
+      }
+    ],
+    "sazonalidade": [
+      {
+        "texto": "No verão 2026 a Secretaria de Turismo projetou população 10 a 15 vezes maior (cerca de 450 mil pessoas), até 700 mil por dia perto do Réveillon e 95% de ocupação hoteleira.",
+        "fonte": "Lagos Informa, 23/12/2025, com dados da Secretaria de Turismo",
+        "url": "https://lagosinforma.com.br/cidades/arraialdocabo/arraial-do-cabo-pode-receber-700-mil-pessoas-no-reveillon-e-projeta-hoteis-cheios-no-verao-de-2026/",
+        "quando": "dezembro a março"
+      },
+      {
+        "texto": "Aniversário do município em 13 de maio.",
+        "fonte": "INEPAC",
+        "url": "http://www.inepac.rj.gov.br/application/assets/img/site/ArraialdoCabo.pdf",
+        "quando": "13/05"
+      }
+    ],
+    "bairros": [],
+    "fontesIbge": [
+      {
+        "tabela": "Localidades (código do município)",
+        "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/3300258"
+      },
+      {
+        "tabela": "4709 — Censo 2022: população residente (var. 93), variação absoluta sobre 2010 compatibilizada (var. 5936) e taxa de crescimento geométrico (var. 10605)",
+        "url": "https://sidra.ibge.gov.br/tabela/4709"
+      },
+      {
+        "tabela": "1378 — Censo 2010: população residente (var. 93, todas as categorias = Total)",
+        "url": "https://sidra.ibge.gov.br/tabela/1378"
+      },
+      {
+        "tabela": "6579 — Estimativas de população (var. 9324), referência 1º de julho",
+        "url": "https://sidra.ibge.gov.br/tabela/6579"
+      },
+      {
+        "tabela": "9509 — CEMPRE: empresas e outras organizações atuantes (367), unidades locais (706), pessoal ocupado total (707) e assalariado (708), salário médio mensal em SM (1606) e em R$ (10143)",
+        "url": "https://sidra.ibge.gov.br/tabela/9509"
+      },
+      {
+        "tabela": "5938 — PIB dos Municípios a preços correntes (var. 37) e participação das atividades no VAB (516, 520, 6574, 528)",
+        "url": "https://sidra.ibge.gov.br/tabela/5938"
+      },
+      {
+        "tabela": "PIB per capita 2023 — base de dados do PIB dos Municípios 2010-2023 (IBGE Cidades, indicador 47001)",
+        "url": "https://ftp.ibge.gov.br/Pib_Municipios/2022_2023/base/base_de_dados_2010_2023_txt.zip"
+      },
+      {
+        "tabela": "9923 — Censo 2022: população residente por distrito",
+        "url": "https://sidra.ibge.gov.br/tabela/9923"
+      },
+      {
+        "tabela": "Panorama IBGE Cidades",
+        "url": "https://cidades.ibge.gov.br/brasil/rj/arraial-do-cabo/panorama"
+      }
+    ]
+  },
+  "buzios": {
+    "nome": "Armação dos Búzios",
+    "codigoIbge": "3300233",
+    "populacao2022": 40006,
+    "populacao2010": 27560,
+    "populacao2010Compatibilizada": 27560,
+    "crescimentoPct": 45.2,
+    "crescimentoPctSemCompatibilizar": 45.2,
+    "taxaCrescimentoAnualPct": 3.15,
+    "populacaoEstimada": {
+      "2024": 42442,
+      "2025": 42527,
+      "2026": 44365
+    },
+    "empresas2024": 3344,
+    "empresas2022": 2967,
+    "unidadesLocais2024": 3499,
+    "pessoalOcupado2024": 21674,
+    "pessoalAssalariado2024": 17692,
+    "salarioMedioSM": 1.7,
+    "salarioMedioReais": 2431.67,
+    "anoCempre": 2024,
+    "pib": 5019621000,
+    "pibPerCapita": 125471.71,
+    "anoPib": 2023,
+    "atividadesMaiorValorAdicionado2021": [
+      "Indústrias extrativas",
+      "Demais serviços",
+      "Administração, defesa, educação e saúde públicas e seguridade social"
+    ],
+    "distritos2022": [
+      {
+        "nome": "Armação dos Búzios",
+        "populacao2022": 40006
+      }
+    ],
+    "fatos": [
+      {
+        "texto": "Emancipado de Cabo Frio em 12/11/1995 (Lei Estadual nº 2.498, de 28/12/1995; instalado em 1/1/1997).",
+        "numero": null,
+        "ano": 1995,
+        "fonte": "Portal da Transparência de Búzios (história) e INEPAC",
+        "url": "https://transparencia.buzios.rj.gov.br/omunicipio"
+      },
+      {
+        "texto": "A visita de Brigitte Bardot em 1964 intensificou a transformação da vila de pescadores em balneário internacional, frequentado sobretudo por franceses e argentinos, segundo o histórico oficial do município.",
+        "numero": null,
+        "ano": 1964,
+        "fonte": "Portal da Transparência de Búzios (história)",
+        "url": "https://transparencia.buzios.rj.gov.br/omunicipio"
+      },
+      {
+        "texto": "A temporada de cruzeiros 2025/2026 (outubro a abril) trouxe cerca de 300 mil turistas, segundo a Secretaria de Turismo.",
+        "numero": 300000,
+        "ano": 2026,
+        "fonte": "ABIH-RJ, 08/04/2026, com dados da Secretaria de Turismo de Búzios",
+        "url": "https://abihrj.com.br/noticias/temporada-de-cruzeiros-em-buzios-2025-2026-termina-com-recorde-de-300-mil-turistas"
+      },
+      {
+        "texto": "Tem a maior densidade de empresas da lista: 3.344 empresas e organizações atuantes em 2024, cerca de 79 por mil habitantes.",
+        "numero": 3344,
+        "ano": 2024,
+        "fonte": "IBGE, CEMPRE (tabela 9509) e Estimativas de População 2024 (tabela 6579); razão calculada por nós",
+        "url": "https://sidra.ibge.gov.br/tabela/9509"
+      },
+      {
+        "texto": "A população cresceu 45,2% entre os Censos de 2010 e 2022 (3,15% ao ano).",
+        "numero": 45.2,
+        "ano": 2022,
+        "fonte": "IBGE, Censo 2022, tabela 4709",
+        "url": "https://sidra.ibge.gov.br/tabela/4709"
+      }
+    ],
+    "sazonalidade": [
+      {
+        "texto": "No verão, a população chega a quadruplicar, segundo a prefeitura. O projeto da Taxa de Turismo Sustentável define a alta temporada de 20 de dezembro até cinco dias após o Carnaval (aprovado em 1º turno em out/2025; sanção não confirmada).",
+        "fonte": "Prefeitura de Búzios, 03/11/2025",
+        "url": "https://buzios.rj.gov.br/buzios-se-alinha-as-principais-cidades-turisticas-do-brasil-com-criacao-da-taxa-de-turismo-sustentavel-para-turistas-e-visitantes/",
+        "quando": "20/12 até o Carnaval"
+      },
+      {
+        "texto": "Temporada de cruzeiros de outubro a abril (2025/2026: cerca de 300 mil turistas).",
+        "fonte": "ABIH-RJ, 08/04/2026",
+        "url": "https://abihrj.com.br/noticias/temporada-de-cruzeiros-em-buzios-2025-2026-termina-com-recorde-de-300-mil-turistas",
+        "quando": "outubro a abril"
+      },
+      {
+        "texto": "Aniversário de emancipação em 12 de novembro.",
+        "fonte": "INEPAC",
+        "url": "http://www.inepac.rj.gov.br/application/assets/img/site/ArmacaodosBuzios.pdf",
+        "quando": "12/11"
+      }
+    ],
+    "bairros": [
+      {
+        "nome": "Centro (Rua das Pedras)",
+        "texto": "Onde se concentra a maioria das lojas da cidade; rua só para pedestres, com lojas e restaurantes.",
+        "fonte": "Guia Melhores Destinos (não oficial, 2016)",
+        "url": "https://guia.melhoresdestinos.com.br/compras-em-buzios-193-2360-p.html",
+        "fonteOficial": false
+      }
+    ],
+    "fontesIbge": [
+      {
+        "tabela": "Localidades (código do município)",
+        "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/3300233"
+      },
+      {
+        "tabela": "4709 — Censo 2022: população residente (var. 93), variação absoluta sobre 2010 compatibilizada (var. 5936) e taxa de crescimento geométrico (var. 10605)",
+        "url": "https://sidra.ibge.gov.br/tabela/4709"
+      },
+      {
+        "tabela": "1378 — Censo 2010: população residente (var. 93, todas as categorias = Total)",
+        "url": "https://sidra.ibge.gov.br/tabela/1378"
+      },
+      {
+        "tabela": "6579 — Estimativas de população (var. 9324), referência 1º de julho",
+        "url": "https://sidra.ibge.gov.br/tabela/6579"
+      },
+      {
+        "tabela": "9509 — CEMPRE: empresas e outras organizações atuantes (367), unidades locais (706), pessoal ocupado total (707) e assalariado (708), salário médio mensal em SM (1606) e em R$ (10143)",
+        "url": "https://sidra.ibge.gov.br/tabela/9509"
+      },
+      {
+        "tabela": "5938 — PIB dos Municípios a preços correntes (var. 37) e participação das atividades no VAB (516, 520, 6574, 528)",
+        "url": "https://sidra.ibge.gov.br/tabela/5938"
+      },
+      {
+        "tabela": "PIB per capita 2023 — base de dados do PIB dos Municípios 2010-2023 (IBGE Cidades, indicador 47001)",
+        "url": "https://ftp.ibge.gov.br/Pib_Municipios/2022_2023/base/base_de_dados_2010_2023_txt.zip"
+      },
+      {
+        "tabela": "9923 — Censo 2022: população residente por distrito",
+        "url": "https://sidra.ibge.gov.br/tabela/9923"
+      },
+      {
+        "tabela": "Panorama IBGE Cidades",
+        "url": "https://cidades.ibge.gov.br/brasil/rj/armacao-dos-buzios/panorama"
+      }
+    ]
+  },
+  "rio-das-ostras": {
+    "nome": "Rio das Ostras",
+    "codigoIbge": "3304524",
+    "populacao2022": 156491,
+    "populacao2010": 105676,
+    "populacao2010Compatibilizada": 105680,
+    "crescimentoPct": 48.1,
+    "crescimentoPctSemCompatibilizar": 48.1,
+    "taxaCrescimentoAnualPct": 3.33,
+    "populacaoEstimada": {
+      "2024": 168099,
+      "2025": 168455,
+      "2026": 168626
+    },
+    "empresas2024": 6753,
+    "empresas2022": 5822,
+    "unidadesLocais2024": 6995,
+    "pessoalOcupado2024": 43587,
+    "pessoalAssalariado2024": 35619,
+    "salarioMedioSM": 3.5,
+    "salarioMedioReais": 5010.98,
+    "anoCempre": 2024,
+    "pib": 10599898000,
+    "pibPerCapita": 67734.87,
+    "anoPib": 2023,
+    "atividadesMaiorValorAdicionado2021": [
+      "Indústrias extrativas",
+      "Demais serviços",
+      "Administração, defesa, educação e saúde públicas e seguridade social"
+    ],
+    "distritos2022": [
+      {
+        "nome": "Rio das Ostras",
+        "populacao2022": 156491
+      }
+    ],
+    "fatos": [
+      {
+        "texto": "A Zona Especial de Negócios (ZEN), implantada em 2004 com 1 milhão de m², abriga 52 empresas concessionárias e 17 autorizadas, com predominância de serviços de apoio a petróleo e gás.",
+        "numero": 69,
+        "ano": 2026,
+        "fonte": "Prefeitura de Rio das Ostras (página da ZEN)",
+        "url": "https://www.riodasostras.rj.gov.br/zen/"
+      },
+      {
+        "texto": "Salário médio mensal de 3,5 salários mínimos (R$ 5.010,98) nas empresas e organizações do município em 2024 — o 2º maior da lista, atrás de Macaé.",
+        "numero": 3.5,
+        "ano": 2024,
+        "fonte": "IBGE, CEMPRE, tabela 9509",
+        "url": "https://sidra.ibge.gov.br/tabela/9509"
+      },
+      {
+        "texto": "A população cresceu 48,1% entre os Censos de 2010 e 2022 (3,33% ao ano), o 2º maior crescimento da lista.",
+        "numero": 48.1,
+        "ano": 2022,
+        "fonte": "IBGE, Censo 2022, tabela 4709",
+        "url": "https://sidra.ibge.gov.br/tabela/4709"
+      },
+      {
+        "texto": "Emancipado de Casimiro de Abreu pela Lei Estadual nº 1.984, de 10/4/1992.",
+        "numero": null,
+        "ano": 1992,
+        "fonte": "INEPAC, ficha do município",
+        "url": "http://www.inepac.rj.gov.br/application/assets/img/site/RiodasOstras.pdf"
+      }
+    ],
+    "sazonalidade": [
+      {
+        "texto": "Rio das Ostras Jazz & Blues Festival no feriado de Corpus Christi (2026: 4 a 7 de junho), gratuito, apontado pela prefeitura como o maior evento da baixa temporada.",
+        "fonte": "Prefeitura de Rio das Ostras, 19/12/2025",
+        "url": "https://www.riodasostras.rj.gov.br/rio-das-ostras-confirma-datas-do-jazz-blues-festival-2026/",
+        "quando": "Corpus Christi (junho)"
+      },
+      {
+        "texto": "Aniversário do município em 10 de abril.",
+        "fonte": "INEPAC",
+        "url": "http://www.inepac.rj.gov.br/application/assets/img/site/RiodasOstras.pdf",
+        "quando": "10/04"
+      }
+    ],
+    "bairros": [
+      {
+        "nome": "Zona Especial de Negócios (ZEN)",
+        "texto": "Área empresarial de 1 milhão de m² com 69 empresas, maioria de apoio a petróleo e gás.",
+        "fonte": "Prefeitura de Rio das Ostras",
+        "url": "https://www.riodasostras.rj.gov.br/zen/",
+        "fonteOficial": true
+      }
+    ],
+    "fontesIbge": [
+      {
+        "tabela": "Localidades (código do município)",
+        "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/3304524"
+      },
+      {
+        "tabela": "4709 — Censo 2022: população residente (var. 93), variação absoluta sobre 2010 compatibilizada (var. 5936) e taxa de crescimento geométrico (var. 10605)",
+        "url": "https://sidra.ibge.gov.br/tabela/4709"
+      },
+      {
+        "tabela": "1378 — Censo 2010: população residente (var. 93, todas as categorias = Total)",
+        "url": "https://sidra.ibge.gov.br/tabela/1378"
+      },
+      {
+        "tabela": "6579 — Estimativas de população (var. 9324), referência 1º de julho",
+        "url": "https://sidra.ibge.gov.br/tabela/6579"
+      },
+      {
+        "tabela": "9509 — CEMPRE: empresas e outras organizações atuantes (367), unidades locais (706), pessoal ocupado total (707) e assalariado (708), salário médio mensal em SM (1606) e em R$ (10143)",
+        "url": "https://sidra.ibge.gov.br/tabela/9509"
+      },
+      {
+        "tabela": "5938 — PIB dos Municípios a preços correntes (var. 37) e participação das atividades no VAB (516, 520, 6574, 528)",
+        "url": "https://sidra.ibge.gov.br/tabela/5938"
+      },
+      {
+        "tabela": "PIB per capita 2023 — base de dados do PIB dos Municípios 2010-2023 (IBGE Cidades, indicador 47001)",
+        "url": "https://ftp.ibge.gov.br/Pib_Municipios/2022_2023/base/base_de_dados_2010_2023_txt.zip"
+      },
+      {
+        "tabela": "9923 — Censo 2022: população residente por distrito",
+        "url": "https://sidra.ibge.gov.br/tabela/9923"
+      },
+      {
+        "tabela": "Panorama IBGE Cidades",
+        "url": "https://cidades.ibge.gov.br/brasil/rj/rio-das-ostras/panorama"
+      }
+    ]
+  },
+  "macae": {
+    "nome": "Macaé",
+    "codigoIbge": "3302403",
+    "populacao2022": 246391,
+    "populacao2010": 206728,
+    "populacao2010Compatibilizada": 206753,
+    "crescimentoPct": 19.2,
+    "crescimentoPctSemCompatibilizar": 19.2,
+    "taxaCrescimentoAnualPct": 1.47,
+    "populacaoEstimada": {
+      "2024": 264138,
+      "2025": 264439,
+      "2026": 264583
+    },
+    "empresas2024": 11337,
+    "empresas2022": 10267,
+    "unidadesLocais2024": 12083,
+    "pessoalOcupado2024": 160446,
+    "pessoalAssalariado2024": 146861,
+    "salarioMedioSM": 5.6,
+    "salarioMedioReais": 7939.45,
+    "anoCempre": 2024,
+    "pib": 22394860000,
+    "pibPerCapita": 90891.55,
+    "anoPib": 2023,
+    "atividadesMaiorValorAdicionado2021": [
+      "Demais serviços",
+      "Administração, defesa, educação e saúde públicas e seguridade social",
+      "Indústrias extrativas"
+    ],
+    "distritos2022": [
+      {
+        "nome": "Macaé",
+        "populacao2022": 232473
+      },
+      {
+        "nome": "Córrego do Ouro",
+        "populacao2022": 4690
+      },
+      {
+        "nome": "Glicério",
+        "populacao2022": 3455
+      },
+      {
+        "nome": "Sana",
+        "populacao2022": 2190
+      },
+      {
+        "nome": "Frade",
+        "populacao2022": 1833
+      },
+      {
+        "nome": "Cachoeiros de Macaé",
+        "populacao2022": 1750
+      }
+    ],
+    "fatos": [
+      {
+        "texto": "Lei estadual de 2011 (Lei nº 6.081, sancionada em 21/11/2011) declarou Macaé \"Capital do Petróleo\"; a prefeitura informava na época mais de 4.500 empresas do setor de petróleo e gás no município.",
+        "numero": 4500,
+        "ano": 2011,
+        "fonte": "Prefeitura de Macaé, 24/11/2011",
+        "url": "https://macae.rj.gov.br/noticias/leitura/noticia/agora-e-lei-macae-e-oficialmente-a-capital-do-petroleo"
+      },
+      {
+        "texto": "A Lei estadual nº 10.178, de 9/11/2023, mudou o título para \"Capital da Energia\".",
+        "numero": null,
+        "ano": 2023,
+        "fonte": "Jusbrasil (texto da lei; título e ementa conferidos em busca, a página bloqueia leitura automática)",
+        "url": "https://www.jusbrasil.com.br/legislacao/2051284632/lei-10178-23-rio-de-janeiro-rj"
+      },
+      {
+        "texto": "A Bacia de Campos, cuja base operacional fica em Macaé, respondeu por 20% da produção nacional de petróleo e gás em 2025.",
+        "numero": 20,
+        "ano": 2025,
+        "fonte": "CNN Brasil, 04/06/2026, análise do Ineep com dados da ANP",
+        "url": "https://www.cnnbrasil.com.br/infra/ineep-producao-de-petroleo-na-bacia-de-campos-cresce-mas-ainda-e-a-terceira-menor-em-25-anos/"
+      },
+      {
+        "texto": "Salário médio mensal de 5,6 salários mínimos (R$ 7.939,45) em 2024 — o dobro da média nacional (2,8) e o maior da lista; 160.446 pessoas ocupadas em empresas e organizações.",
+        "numero": 5.6,
+        "ano": 2024,
+        "fonte": "IBGE, CEMPRE, tabela 9509; média Brasil na divulgação do CEMPRE 2024",
+        "url": "https://sidra.ibge.gov.br/tabela/9509"
+      },
+      {
+        "texto": "Recebeu R$ 1,40 bilhão em royalties e participações especiais em 2024, 30% da receita municipal.",
+        "numero": 1402558746.79,
+        "ano": 2024,
+        "fonte": "Estudo PMCRP com dados da ANP, via Economia & Negócios, 18/12/2025",
+        "url": "https://economianegocios.com.br/2025/12/18/estudo-revela-proporcao-de-royalties-na-receita-municipal-dos-dez-maiores-recebedores-de-rendas-petroliferas-do-brasil/"
+      }
+    ],
+    "sazonalidade": [
+      {
+        "texto": "Macaé Energy (Firjan), encontro do setor de energia, óleo e gás: 3ª edição de 17 a 19/03/2026, com cerca de 6 mil inscritos.",
+        "fonte": "TN Petróleo, 17/03/2026",
+        "url": "https://tnpetroleo.com.br/noticia/macae-energy-2026-consolida-municipio-como-capital-nacional-da-energia/",
+        "quando": "março"
+      },
+      {
+        "texto": "Brasil Offshore, feira internacional de petróleo e gás: a 10ª edição foi de 25 a 28/06/2019, com 50 mil visitantes esperados. Não achamos fonte oficial de edição posterior.",
+        "fonte": "Prefeitura de Macaé, 25/06/2019",
+        "url": "https://www.macae.rj.gov.br/noticias/leitura/noticia/comeca-a-10-edicao-da-brasil-offshore",
+        "quando": "junho (2019)"
+      },
+      {
+        "texto": "Aniversário do município em 29 de julho.",
+        "fonte": "INEPAC",
+        "url": "http://www.inepac.rj.gov.br/application/assets/img/site/Macae.pdf",
+        "quando": "29/07"
+      }
+    ],
+    "bairros": [],
+    "fontesIbge": [
+      {
+        "tabela": "Localidades (código do município)",
+        "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/3302403"
+      },
+      {
+        "tabela": "4709 — Censo 2022: população residente (var. 93), variação absoluta sobre 2010 compatibilizada (var. 5936) e taxa de crescimento geométrico (var. 10605)",
+        "url": "https://sidra.ibge.gov.br/tabela/4709"
+      },
+      {
+        "tabela": "1378 — Censo 2010: população residente (var. 93, todas as categorias = Total)",
+        "url": "https://sidra.ibge.gov.br/tabela/1378"
+      },
+      {
+        "tabela": "6579 — Estimativas de população (var. 9324), referência 1º de julho",
+        "url": "https://sidra.ibge.gov.br/tabela/6579"
+      },
+      {
+        "tabela": "9509 — CEMPRE: empresas e outras organizações atuantes (367), unidades locais (706), pessoal ocupado total (707) e assalariado (708), salário médio mensal em SM (1606) e em R$ (10143)",
+        "url": "https://sidra.ibge.gov.br/tabela/9509"
+      },
+      {
+        "tabela": "5938 — PIB dos Municípios a preços correntes (var. 37) e participação das atividades no VAB (516, 520, 6574, 528)",
+        "url": "https://sidra.ibge.gov.br/tabela/5938"
+      },
+      {
+        "tabela": "PIB per capita 2023 — base de dados do PIB dos Municípios 2010-2023 (IBGE Cidades, indicador 47001)",
+        "url": "https://ftp.ibge.gov.br/Pib_Municipios/2022_2023/base/base_de_dados_2010_2023_txt.zip"
+      },
+      {
+        "tabela": "9923 — Censo 2022: população residente por distrito",
+        "url": "https://sidra.ibge.gov.br/tabela/9923"
+      },
+      {
+        "tabela": "Panorama IBGE Cidades",
+        "url": "https://cidades.ibge.gov.br/brasil/rj/macae/panorama"
+      }
+    ]
+  }
+}
