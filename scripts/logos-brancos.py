@@ -10,13 +10,30 @@ import glob, math, os
 from PIL import Image
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-SOLIDOS = {'06', '21'}  # Auto Repare e Vila Agropet perdiam o texto cinza
+# Método por arquivo. Padrão: luminância (claro vira branco, escuro vira vazado).
+#   solido       — tudo que é opaco vira branco (logo de um tom, ou colorido sobre transparente)
+#   fundo-branco — logo sobre fundo branco: o que não é branco vira branco, o branco some
+#   vaza-cor     — o branco fica, a cor vira vazado (Engetec: raio vazado no círculo branco)
+METODO = {
+    '06': 'solido', '21': 'solido',  # Auto Repare e Vila Agropet perdiam o texto cinza
+    '22': 'fundo-branco',            # ACM Distribuidora (recorte do print do WhatsApp)
+    '23': 'solido',                  # Max Contabilidade
+    '25': 'fundo-branco',            # Arte em Manipulação: o contorno branco separa pilão e pote
+    '26': 'vaza-cor',                # Engetec
+}
 
 def branco(im, nome):
     px = list(im.getdata())
+    metodo = METODO.get(nome, 'luminancia')
+    if metodo == 'fundo-branco':
+        out = [(255, 255, 255, int(a * max(0, min(1, (max(255-r, 255-g, 255-b) - 40) / 70)))) for r, g, b, a in px]
+        n = Image.new('RGBA', im.size); n.putdata(out); return n.crop(n.getbbox())
+    if metodo == 'vaza-cor':
+        out = [(255, 255, 255, a if (max(r, g, b) - min(r, g, b)) < 60 and min(r, g, b) > 170 else 0) for r, g, b, a in px]
+        n = Image.new('RGBA', im.size); n.putdata(out); return n.crop(n.getbbox())
     lums = sorted(int(0.299*r + 0.587*g + 0.114*b) for r, g, b, a in px if a > 128)
     p5, p95 = lums[len(lums)*5//100], lums[len(lums)*95//100]
-    solido = nome in SOLIDOS or (p95 - p5) < 60
+    solido = metodo == 'solido' or (p95 - p5) < 60
     out = []
     for r, g, b, a in px:
         if solido:

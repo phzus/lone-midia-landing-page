@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import {
   LAGOA_ARARUAMA_D,
+  LAGOA_ROTULO,
   MAPA_VIEWBOX,
   MUNICIPIOS_LAGOS,
   VIZINHOS_D,
@@ -11,28 +12,31 @@ import { CIDADES_LAGOS } from "@/lib/content";
 
 // Posição do rótulo de cada cidade em relação ao pino (unidades do viewBox).
 const ROTULO: Record<number, { dx: number; dy: number; lado: "esq" | "dir" }> = {
-  3305505: { dx: 26, dy: -38, lado: "dir" },
-  3300209: { dx: -26, dy: -38, lado: "esq" },
-  3301876: { dx: -14, dy: -84, lado: "esq" },
-  3305208: { dx: 14, dy: -84, lado: "dir" },
-  3300704: { dx: 26, dy: -38, lado: "dir" },
-  3300258: { dx: 26, dy: -38, lado: "dir" },
-  3300233: { dx: -26, dy: -38, lado: "esq" },
+  3302700: { dx: -20, dy: -34, lado: "esq" }, // Maricá
+  3305505: { dx: -22, dy: -34, lado: "esq" }, // Saquarema
+  3300209: { dx: -16, dy: -76, lado: "esq" }, // Araruama
+  3301876: { dx: -14, dy: -96, lado: "esq" }, // Iguaba Grande
+  3305208: { dx: 22, dy: -44, lado: "dir" }, // São Pedro da Aldeia
+  3300704: { dx: 22, dy: -14, lado: "dir" }, // Cabo Frio
+  3300258: { dx: 22, dy: -22, lado: "dir" }, // Arraial do Cabo
+  3300233: { dx: -14, dy: -86, lado: "esq" }, // Armação dos Búzios
+  3304524: { dx: -22, dy: -34, lado: "esq" }, // Rio das Ostras
+  3302403: { dx: -22, dy: -34, lado: "esq" }, // Macaé
 };
 
 const PINO =
   "M0 0C-4 -12 -19 -22 -19 -38A19 19 0 1 1 19 -38C19 -22 4 -12 0 0Z";
 
-/** Região dos Lagos desenhada com a malha municipal do IBGE: terra branca com
- *  espessura, Lagoa de Araruama em azul-noite e um pino por cidade com cliente. */
+/** De Maricá a Macaé, com a malha municipal do IBGE: terra branca com espessura,
+ *  Lagoa de Araruama em azul-marinho e um pino numerado por cidade com cliente. */
 export function MapaLagos() {
   const ref = useRef<HTMLDivElement>(null);
   // No celular o mapa tem ~375px: os pinos crescem e trazem o número que casa com a lista.
-  const [escala, setEscala] = useState(1);
+  const [escala, setEscala] = useState(0.85);
 
   useEffect(() => {
     const mq = window.matchMedia("(max-width: 639px)");
-    const aplica = () => setEscala(mq.matches ? 1.5 : 1);
+    const aplica = () => setEscala(mq.matches ? 1.3 : 0.85);
     aplica();
     mq.addEventListener("change", aplica);
     return () => mq.removeEventListener("change", aplica);
@@ -90,8 +94,8 @@ export function MapaLagos() {
         </g>
         <path d={LAGOA_ARARUAMA_D} fill="#031248" stroke="#1f4bfa" strokeWidth={1.2} />
         <text
-          x={540}
-          y={462}
+          x={LAGOA_ROTULO[0]}
+          y={LAGOA_ROTULO[1]}
           textAnchor="middle"
           className="hidden sm:inline"
           fill="#9fb4ff"

@@ -1,5 +1,19 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-02 (tarde) — parede de clientes e mapa com 10 cidades ✅
+- **Logos:** entraram ACM Distribuidora, Max Contabilidade, Reformar, Arte em Manipulação e
+  Engetec; saíram (por enquanto) Clara Mamede, Estação Fitness, Ponto Auto, Drogaria Solar, Auto
+  Repare, Dinho Cell, Inovar e Vila Agropet (originais em `logos-guardados/`). Parede com 18 =
+  6×3 no desktop e 3×6 no celular. Mercadão da Construção aguarda o arquivo.
+- `scripts/logos-brancos.py` ganhou método por arquivo: `fundo-branco` (ACM, Arte), `solido`
+  (Max), `vaza-cor` (Engetec: raio vazado no círculo branco); Reformar recortado só no logo de
+  cima, parando na pílula "Casa & Construção" (a régua de linhas pegava o selo da Coral junto).
+- **Mapa:** Maricá, Rio das Ostras e Macaé entram como cidades com cliente; malha regerada
+  (norte cortado logo acima da sede de Macaé, senão o interior do município achatava o litoral);
+  rótulos reposicionados; pinos 0,85× no desktop e 1,3× no celular; "10 cidades com cliente"
+  volta aos números. Setores e textos ajustados aos clientes que ficaram.
+- Os prints que o Roberto mandou eram da prévia antiga (`hgiarc6bh`); a `io4mwdyux` já era a v3.1.
+
 ## 2026-10-02 — v3.1: fonte da LP da V4 e formulário no topo ✅
 Pedido do Roberto (prints da prévia + LP da V4 "Faça de 2026 o ano mais lucrativo"): trocar a
 fonte, melhorar "Tudo que sua empresa precisa…" e o formulário. [ADR 0009](adr/0009-plex-e-formulario-no-topo.md).

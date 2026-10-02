@@ -3,11 +3,10 @@
 > Pendências sem resposta, por prioridade. Resolver → mover a info pro doc correto e remover daqui.
 
 ## Redesign v2 (30/09/2026) — bloqueia a produção
-1. **Cidades do mapa** — o Roberto confirmou "só Região dos Lagos", mas não a lista de cidades com
-   cliente ativo. `CIDADES_LAGOS` em `src/lib/content.ts` está com as 7 cidades (Saquarema, Araruama,
-   Iguaba Grande, São Pedro da Aldeia, Cabo Frio, Arraial do Cabo, Búzios) marcadas `CONFIRMAR`. Depois da
-   revisão, a página não afirma mais "7 cidades com cliente" nem "De Saquarema a Búzios"; os pinos seguem
-   no mapa. Confirmada a lista, dá para voltar o 4º número (comentário em `RegiaoLagos.tsx`).
+1. ~~Cidades do mapa~~ → **resolvido em 02/10**: 10 cidades (as 7 da Região dos Lagos + Maricá,
+   Rio das Ostras e Macaé); o número "10 cidades com cliente" voltou.
+   **Novo:** falta o **logo do Mercadão da Construção** para a parede (não está no Mac; a
+   proposta só tem o nome em texto). Com 19 logos, rever as colunas da grade (hoje 6×3 / 3×6).
 2. **Push no GitHub** — o repositório é do Pedro (`phzus`); o token fine-grained da Lone só lê
    (push → 403). Opções: Pedro transfere o repo para `lonemidiamkt-collab`, ou Pedro dá o push, ou a
    publicação continua pela CLI da Vercel (e o GitHub fica atrás — o próximo push do Pedro na `main`

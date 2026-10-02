@@ -2,9 +2,10 @@
 
 O mapa da seção `#regiao` é um SVG desenhado com dados oficiais, não uma imagem.
 
-- **Municípios:** malha do IBGE (API v3, qualidade máxima). Destaque: Saquarema, Araruama, Iguaba
-  Grande, São Pedro da Aldeia, Cabo Frio, Arraial do Cabo e Armação dos Búzios. Contexto (cinza):
-  Maricá, Rio Bonito, Silva Jardim, Casimiro de Abreu e Rio das Ostras.
+- **Municípios:** malha do IBGE (API v3, qualidade máxima). Destaque (cidades com cliente, 02/10/2026):
+  Maricá, Saquarema, Araruama, Iguaba Grande, São Pedro da Aldeia, Cabo Frio, Arraial do Cabo,
+  Armação dos Búzios, Rio das Ostras e Macaé. Contexto: os vizinhos (Niterói a Quissamã). O norte
+  é cortado logo acima da sede de Macaé — o interior do município sobe a serra e achataria o litoral.
 - **Lagoa de Araruama:** contorno do OpenStreetMap (© contribuidores do OSM, licença ODbL).
 - **Projeção:** equirretangular corrigida por `cos(-22,85°)`, simplificada por Douglas-Peucker.
 

@@ -20,8 +20,8 @@ def baixa(nome, url):
         with open(caminho, 'wb') as f:
             f.write(dados)
     return json.load(open(caminho))
-CORE = [(3305505,'Saquarema',-22.9203,-42.5103),(3300209,'Araruama',-22.8729,-42.3432),(3301876,'Iguaba Grande',-22.8392,-42.2289),(3305208,'São Pedro da Aldeia',-22.8392,-42.1028),(3300704,'Cabo Frio',-22.8894,-42.0286),(3300258,'Arraial do Cabo',-22.9661,-42.0278),(3300233,'Armação dos Búzios',-22.7469,-41.8817)]
-CTX = [3302700,3304300,3305604,3301306,3304524]
+CORE = [(3302700,'Maricá',-22.9194,-42.8186),(3305505,'Saquarema',-22.9203,-42.5103),(3300209,'Araruama',-22.8729,-42.3432),(3301876,'Iguaba Grande',-22.8392,-42.2289),(3305208,'São Pedro da Aldeia',-22.8392,-42.1028),(3300704,'Cabo Frio',-22.8894,-42.0286),(3300258,'Arraial do Cabo',-22.9661,-42.0278),(3300233,'Armação dos Búzios',-22.7469,-41.8817),(3304524,'Rio das Ostras',-22.5269,-41.9450),(3302403,'Macaé',-22.3708,-41.7869)]
+CTX = [3304300,3305604,3301306,3305752,3301900,3303302,3304904,3300936,3301405,3305901,3303401,3300803,3304151]
 lat0 = math.radians(-22.85)
 def proj(lon, lat): return (lon*math.cos(lat0), -lat)
 def rings_of(g):
@@ -33,6 +33,8 @@ lagoa = rings_of(baixa('lagoa.json', 'https://nominatim.openstreetmap.org/search
 pts=[p for m,*_ in CORE for poly in polys[m] for ring in poly for p in ring]
 minx,maxx=min(p[0] for p in pts),max(p[0] for p in pts); miny,maxy=min(p[1] for p in pts),max(p[1] for p in pts)
 padx=(maxx-minx)*0.04; minx-=padx; maxx+=padx; miny-=(maxy-miny)*0.1; maxy+=(maxy-miny)*0.06
+# O interior de Macaé sobe até a serra; o mapa é do litoral, então o norte para logo acima da sede.
+miny = max(miny, 22.20)
 W=1000; H=round(W*(maxy-miny)/(maxx-minx))
 def tx(p): return ((p[0]-minx)/(maxx-minx)*W, (p[1]-miny)/(maxy-miny)*H)
 def dp(points, eps):
@@ -58,6 +60,8 @@ def path(rings_list, eps=0.6):
 core=[{'id':m,'nome':n,'d':path(polys[m]),'sede':[round(v,1) for v in tx(proj(lon,lat))]} for m,n,lat,lon in CORE]
 ctx=path([poly for m in CTX for poly in polys[m]], eps=1.2)
 lag=path(lagoa, eps=0.5)
+lag_pts=[tx(p) for poly in lagoa for ring in poly for p in ring]
+lag_centro=[round(sum(p[0] for p in lag_pts)/len(lag_pts),1), round(sum(p[1] for p in lag_pts)/len(lag_pts)+14,1)]
 ts = f'''// Gerado de dados oficiais: malha municipal do IBGE (API v3, qualidade máxima) e
 // contorno da Lagoa de Araruama do OpenStreetMap (© contribuidores do OSM, ODbL).
 // Projeção equirretangular corrigida pela latitude (-22,85°), simplificada por
@@ -79,6 +83,9 @@ export const MUNICIPIOS_LAGOS: readonly Municipio[] = {json.dumps(core, ensure_a
 export const VIZINHOS_D = {json.dumps(ctx)};
 
 export const LAGOA_ARARUAMA_D = {json.dumps(lag)};
+
+/** Onde escrever "Lagoa de Araruama" (centro da lagoa). */
+export const LAGOA_ROTULO = {json.dumps(lag_centro)} as const;
 '''
 open(os.path.join(AQUI, '..', 'src', 'lib', 'mapa-lagos.ts'), 'w').write(ts)
 print(W,H,len(ts))

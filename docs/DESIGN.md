@@ -76,8 +76,10 @@ Caixa alta só no `.kicker` e no `.selo`. (A Barlow Condensed da v3 foi reprovad
   de exemplo. Setas do teclado navegam; no celular as abas viram 2×2 sem ícone.
 - **Cartão de exemplo** — branco, título condensado, selo "Exemplo"; é o que ocupa o lugar
   de foto em cada solução (relatório, calendário, conversa, jornada no Âncora).
-- **Parede de clientes** — 21 logos brancos em 3×7 / 7×3, grade com fios royal.
-- **Mapa** — terra branca com espessura, Lagoa de Araruama em `navy`, pinos royal numerados.
+- **Parede de clientes** — 18 logos brancos em 6×3 / 3×6, grade com fios royal (a quantidade
+  tem que fechar as linhas; ver comentário em `CLIENTES`).
+- **Mapa** — de Maricá a Macaé: terra branca com espessura, Lagoa de Araruama em `navy`, pinos
+  royal numerados (legenda numerada no celular).
 
 ## Imagem
 

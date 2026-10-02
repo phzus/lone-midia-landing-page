@@ -8,11 +8,11 @@ export const NUMEROS = [
   { valor: 70, prefixo: "+", sufixo: "", rotulo: "clientes ativos hoje", fonte: "Roberto, 30/09/2026" },
 ] as const;
 
-// Sedes da Região dos Lagos (ids do IBGE, iguais aos de src/lib/mapa-lagos.ts).
-// CONFIRMAR: o Roberto pediu o mapa só da Região dos Lagos; a lista de cidades com
-// cliente ativo ainda não veio. Cidade sem cliente → apagar a linha (o pino e o
-// número de cidades se ajustam sozinhos).
+// Cidades com cliente ativo (ids do IBGE, iguais aos de src/lib/mapa-lagos.ts), do oeste para o
+// leste — a ordem vira o número do pino. Roberto, 02/10/2026: além das 7 da Região dos Lagos que
+// estavam no mapa, "temos clientes de Macaé, Rio das Ostras também, Maricá".
 export const CIDADES_LAGOS = [
+  { id: 3302700, nome: "Maricá" },
   { id: 3305505, nome: "Saquarema" },
   { id: 3300209, nome: "Araruama" },
   { id: 3301876, nome: "Iguaba Grande" },
@@ -20,6 +20,8 @@ export const CIDADES_LAGOS = [
   { id: 3300704, nome: "Cabo Frio" },
   { id: 3300258, nome: "Arraial do Cabo" },
   { id: 3300233, nome: "Armação dos Búzios" },
+  { id: 3304524, nome: "Rio das Ostras" },
+  { id: 3302403, nome: "Macaé" },
 ] as const;
 
 // Ramos dos clientes que aparecem na parede de logos e nos depoimentos.
@@ -28,42 +30,40 @@ export const SETORES = [
   "Tintas",
   "Pisos e revestimentos",
   "Madeireiras",
+  "Distribuidoras",
+  "Farmácia de manipulação",
+  "Contabilidade",
+  "Energia solar",
+  "Elétrica",
   "Pet shop e veterinária",
   "Estética",
-  "Farmácia",
-  "Academia",
   "Suplementos",
-  "Automotivo",
-  "Energia solar",
-  "Móveis",
-  "Celulares",
-  "Agropecuária",
-  "Contabilidade",
 ] as const;
 
 // Versões brancas geradas de public/logos/ (scripts/logos-brancos.py).
 // w/h: tamanho de exibição que equilibra a área visual de cada marca.
+// Roberto, 02/10/2026: saíram (por enquanto) Clara Mamede, Estação Fitness, Ponto Auto, Drogaria
+// Solar, Auto Repare, Dinho Cell, Inovar e Vila Agropet — originais em logos-guardados/. Entraram ACM,
+// Max, Reformar, Arte em Manipulação e Engetec. FALTA o logo do Mercadão da Construção.
+// 18 logos = 3 linhas de 6 no desktop e 6 de 3 no celular; mudando a quantidade, rever as colunas.
 export const CLIENTES = [
   { nome: "Império dos Pisos", src: "/clientes/05.png", w: 122, h: 46 },
   { nome: "Araruama Tintas", src: "/clientes/18.png", w: 94, h: 60 },
   { nome: "Bruno Tintas", src: "/clientes/11.png", w: 162, h: 35 },
   { nome: "Armazém do Ferro", src: "/clientes/17.png", w: 135, h: 41 },
+  { nome: "ACM Distribuidora", src: "/clientes/22.png", w: 110, h: 51 },
+  { nome: "Reformar Casa & Construção", src: "/clientes/24.png", w: 125, h: 45 },
   { nome: "Contele Solar Energy", src: "/clientes/14.png", w: 123, h: 46 },
+  { nome: "Max Contabilidade", src: "/clientes/23.png", w: 137, h: 41 },
   { nome: "Madeireira D'Aldeia", src: "/clientes/13.png", w: 148, h: 38 },
-  { nome: "Clara Mamede Pet Shop", src: "/clientes/01.png", w: 132, h: 43 },
-  { nome: "Dinho Cell", src: "/clientes/02.png", w: 111, h: 50 },
-  { nome: "Inovar Móveis para Escritório", src: "/clientes/03.png", w: 149, h: 38 },
-  { nome: "Ponto Auto", src: "/clientes/04.png", w: 92, h: 61 },
-  { nome: "Auto Repare", src: "/clientes/06.png", w: 184, h: 30 },
-  { nome: "Bodyskin", src: "/clientes/09.png", w: 128, h: 44 },
-  { nome: "Estação Fitness", src: "/clientes/07.png", w: 190, h: 23 },
-  { nome: "Veterinária Regional", src: "/clientes/10.png", w: 90, h: 62 },
   { nome: "Madeirão", src: "/clientes/08.png", w: 178, h: 31 },
-  { nome: "Drogaria Solar", src: "/clientes/16.png", w: 118, h: 47 },
+  { nome: "Arte em Manipulação", src: "/clientes/25.png", w: 114, h: 49 },
+  { nome: "Engetec", src: "/clientes/26.png", w: 158, h: 35 },
+  { nome: "Bodyskin", src: "/clientes/09.png", w: 128, h: 44 },
+  { nome: "Veterinária Regional", src: "/clientes/10.png", w: 90, h: 62 },
   { nome: "WT Shoping", src: "/clientes/12.png", w: 65, h: 64 },
   { nome: "MR Distribuidora", src: "/clientes/15.png", w: 72, h: 64 },
   { nome: "Lagos Padrão", src: "/clientes/20.png", w: 93, h: 60 },
-  { nome: "Vila Agropet", src: "/clientes/21.png", w: 79, h: 64 },
   { nome: "Atlas", src: "/clientes/19.png", w: 64, h: 64 },
 ] as const;
 
@@ -195,7 +195,7 @@ export const DUVIDAS = [
   {
     pergunta: "Pra que tipo de empresa é?",
     resposta:
-      "Pra empresa que já vende e quer vender mais, com previsibilidade. Hoje atendemos de loja de material de construção a clínica de estética, academia e farmácia.",
+      "Pra empresa que já vende e quer vender mais, com previsibilidade. Hoje atendemos de loja de material de construção a farmácia de manipulação, contabilidade e clínica de estética, de Maricá a Macaé.",
   },
   {
     pergunta: "Quanto custa?",

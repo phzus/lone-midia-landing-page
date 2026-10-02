@@ -66,11 +66,15 @@ anúncio à conversa e a conversa à venda.
 - Serviço de conteúdo/social: a Lone produz feed de cliente (ex.: @max_contabilidade), com
   time de design, pauta com datas comemorativas por nicho, reunião mensal e relatório
   semanal no WhatsApp do cliente (rotinas do lone-os).
-- 21 logos de clientes em `public/logos/` (Clara Mamede, Dinho Cell, Inovar, Ponto
-  Auto, Império dos Pisos, Auto Repare, Estação Fitness, Madeirão, Bodyskin,
-  Veterinária Regional, Bruno Tintas, WT Shoping, Madeireira D'Aldeia, Contele,
-  MR Distribuidora, Drogaria Solar, Armazém do Ferro, Araruama Tintas, Atlas,
-  Lagos Padrão, Vila Agropet).
+- 18 logos na parede (`public/clientes/`, originais em `public/logos/`), lista do Roberto em
+  02/10/2026: Império dos Pisos, Araruama Tintas, Bruno Tintas, Armazém do Ferro, ACM
+  Distribuidora, Reformar Casa & Construção, Contele Solar, Max Contabilidade, Madeireira
+  D'Aldeia, Madeirão, Arte em Manipulação, Engetec, Bodyskin, Veterinária Regional, WT Shoping,
+  MR Distribuidora, Lagos Padrão, Atlas. Fora "por enquanto" (em `logos-guardados/`): Clara
+  Mamede, Estação Fitness, Ponto Auto, Drogaria Solar, Auto Repare, Dinho Cell, Inovar, Vila
+  Agropet. Falta o logo do Mercadão da Construção.
+- Cidades com cliente (Roberto, 02/10/2026): Maricá, Saquarema, Araruama, Iguaba Grande, São
+  Pedro da Aldeia, Cabo Frio, Arraial do Cabo, Búzios, Rio das Ostras e Macaé.
 - 5 depoimentos em vídeo (`public/depoimentos/`): Vanessa (Império dos Pisos),
   Wanderson (Araruama Tintas), Cristiane (Contele Solar), Matheus (Paradise
   Suplementos), Bruno (Bruno Tintas).
@@ -85,9 +89,7 @@ anúncio à conversa e a conversa à venda.
   estratégica, diagnóstico do atendimento, script de WhatsApp, organização do
   pré-venda, quebra de objeções, reuniões estratégicas.
 - **Não existe** (não inventar): métricas por case, prêmios, certificações de
-  parceiro Meta/Google, CNPJ no site, sobrenome do Lucas, lista confirmada de
-  cidades com cliente (os pinos do mapa aguardam confirmação; o site não afirma "N cidades com
-  cliente" até lá).
+  parceiro Meta/Google, CNPJ no site, sobrenome do Lucas.
 
 ## Product Principles
 
