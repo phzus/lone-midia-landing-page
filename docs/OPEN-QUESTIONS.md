@@ -34,8 +34,8 @@
 3. **Correção urgente ainda não publicada** — commit `fix(seo/contato)` na `main` local: canonical
    apontava para `lonemidia.com.br` e o WhatsApp para `wa.me/5500000000000`. Precisa de deploy de
    produção autorizado.
-4. **Clientes ativos: +70 ou +80?** O Roberto disse +70 (30/09); a bio do Instagram diz
-   "+80 empresas ativas". O site usa +70 (`NUMEROS` em `content.ts`, marcado CONFIRMAR).
+4. ~~**Clientes ativos: +70 ou +80?**~~ → **RESOLVIDO (02/10/2026):** +70, confirmado de novo pelo
+   Roberto ao pedir os posts da ficha do Google ("3 anos de assessoria, mais de 70 clientes ativos").
 5. **Aba "Conteúdo"** — entrou porque a Lone produz feed de cliente; a bio do Instagram só fala
    em tráfego + comercial. Se não for para vender social pelo site, tirar a aba em `SOLUCOES`.
 6. **Área de clientes e mapa** — na pergunta de 30/09 o Roberto marcou só os vídeos como "o que

@@ -1,5 +1,14 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-02 (noite, 12) — ficha do Google: descrição nova e 2 postagens ✅ NO AR
+- Duas postagens publicadas na ficha "Lone Mídia" com as artes de `public/ficha-google/`: "Entenda o
+  que a Lone faz" e "Por que nos contratar" (3 anos, +70 clientes ativos, +R$ 70 milhões, G4
+  Traction). Botão "Saiba mais" para o site com UTM própria de cada post, para a planilha mostrar
+  quantos pedidos vieram de cada um. A cópia para as fichas dos clientes foi pulada nas duas.
+- Descrição da ficha reescrita (em revisão do Google). Texto em [PERFIL-GOOGLE.md](PERFIL-GOOGLE.md).
+- "+70 clientes ativos" confirmado pelo Roberto: saiu o CONFIRMAR de `content.ts` e a pergunta 4 de
+  [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md). Nada visual mudou no site (sem deploy).
+
 ## 2026-10-02 (noite, 11) — Search Console da conta da Lone ✅
 - Propriedade **https://www.lonemidia.com/** (prefixo de URL) criada e **verificada** na conta
   lonemidiamkt@gmail.com, pelo arquivo `public/google4d08b5d8bb431f2c.html` — **não remover**.

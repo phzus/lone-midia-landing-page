@@ -38,11 +38,15 @@ Depois, se der: Guia Visite Cabo Frio, Búzios Negócios e Network, InfoIsInfo M
 
 **Descrição longa:**
 
-> A Lone Mídia é uma assessoria de marketing e vendas da Região dos Lagos. Cuidamos do tráfego pago
-> no Meta e no Google, do Instagram (planejamento, artes e legendas pelo nosso time de design), da
-> consultoria comercial para o atendimento no WhatsApp. Tudo pelo mesmo time, com relatório semanal no WhatsApp, painel de resultados
-> e reunião mensal. Atendemos empresas de Maricá a Macaé. Mais de R$ 70 milhões em faturamento gerado
-> para clientes. Peça seu diagnóstico gratuito em lonemidia.com.
+> A Lone Mídia é uma assessoria de marketing e vendas da Região dos Lagos, com 3 anos de mercado e
+> mais de 70 clientes ativos. Cuidamos do tráfego pago no Instagram, Facebook e Google, do Instagram
+> da sua empresa (planejamento, artes e legendas do nosso time de design) e da consultoria comercial
+> para o atendimento no WhatsApp fechar mais. Tudo pelo mesmo time, com painel de resultados,
+> relatório semanal e reunião mensal. Já são mais de R$ 70 milhões em faturamento gerado para os
+> nossos clientes. Participamos do G4 Traction. Atendemos de Maricá a Macaé. Peça seu diagnóstico
+> gratuito em lonemidia.com.
+
+(Mesmo texto da ficha do Google, de 02/10/2026; onde couber, repetir igual.)
 
 **Serviços:** Tráfego pago (Meta Ads e Google Ads) · Social media para empresas · Consultoria
 comercial · Diagnóstico gratuito (o Âncora CRM é outra empresa: não listar como serviço da Lone)

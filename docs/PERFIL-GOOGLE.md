@@ -35,6 +35,16 @@ Rank Local (Macaé, 48), Meet Publicidade (Rio das Ostras, 37).
   Mídia" (alguém tinha mudado para "Lone Mídia - Agência de Marketing", contra a regra do Google);
   horário segunda a sexta 8h–18h, sábado e domingo fechados; chat com WhatsApp
   https://wa.me/5522981530700. Site segue cadastrado como https://lonemidia.com/ (redireciona).
+- **Descrição nova** (674/750, em revisão do Google), com os números que o Roberto passou (3 anos,
+  +70 clientes ativos, +R$ 70 milhões, G4 Traction) — texto na seção 3.
+- **Duas postagens publicadas** (Atualização, botão "Saiba mais"), só na ficha da Lone: depois de
+  publicar, o Google oferece **"Copiar postagem" para as outras 45 fichas (clientes) — sempre "Pular"**.
+  1. Arte "Entenda o que a Lone faz" — o que a Lone faz (tráfego, Instagram, comercial, painel e
+     relatório) e as cidades; link com `utm_campaign=post-o-que-a-lone-faz`.
+  2. Arte "Por que nos contratar" — 3 anos, +70 clientes ativos, +R$ 70 milhões, G4 Traction (G4
+     Educação), mesmo time, painel/relatório/reunião; link com `utm_campaign=post-por-que-contratar`.
+  As artes ficam em `public/ficha-google/` (servidas com CORS aberto para o upload pelo navegador);
+  texto de post sem telefone nem link (o Google recusa) — o contato vai no botão.
 - Já depois das mudanças, o painel mostrava "Agência de marketing digital em Araruama, Rio de
   Janeiro" e "Áreas atendidas: Araruama e as proximidades", e a busca já trazia a página nova
   "Agência de marketing em Araruama - Lone Mídia".
@@ -68,12 +78,15 @@ Responder **todas** as avaliações, citando o serviço e a cidade quando fizer 
 
 ## 3. Descrição (até 750 caracteres, sem link e sem telefone)
 
-> A Lone Mídia é uma assessoria de marketing e vendas da Região dos Lagos. Cuidamos do tráfego pago
-> no Meta e no Google, do Instagram (planejamento, artes e legendas pelo nosso time de design), da
-> consultoria comercial para o atendimento no WhatsApp. Tudo pelo mesmo time, com relatório semanal no WhatsApp, painel de resultados
-> e reunião mensal. Atendemos empresas de Maricá a Macaé: Cabo Frio, Araruama, São Pedro da Aldeia,
-> Saquarema, Búzios, Rio das Ostras e região. Mais de R$ 70 milhões em faturamento gerado para
-> clientes. Peça seu diagnóstico gratuito.
+Esta é a que está na ficha desde 02/10/2026 (674 caracteres):
+
+> A Lone Mídia é uma assessoria de marketing e vendas da Região dos Lagos, com 3 anos de mercado e
+> mais de 70 clientes ativos. Cuidamos do tráfego pago no Instagram, Facebook e Google, do Instagram
+> da sua empresa (planejamento, artes e legendas do nosso time de design) e da consultoria comercial
+> para o atendimento no WhatsApp fechar mais. Tudo pelo mesmo time, com painel de resultados,
+> relatório semanal e reunião mensal. Já são mais de R$ 70 milhões em faturamento gerado para os
+> nossos clientes, de lojas de material de construção e tintas a energia solar, contabilidade e
+> estética. Participamos do G4 Traction. Atendemos de Maricá a Macaé. Peça seu diagnóstico gratuito.
 
 ## 4. Serviços (cada um com a descrição curta)
 
@@ -85,6 +98,8 @@ Responder **todas** as avaliações, citando o serviço e a cidade quando fizer 
 | Diagnóstico gratuito | Um especialista olha seus anúncios, seu Instagram e seu atendimento e mostra o que mudar para vender mais. |
 
 ## 5. Posts semanais (cada um com link para uma página do site)
+
+Já publicados em 02/10/2026: "Entenda o que a Lone faz" e "Por que nos contratar" (ver acima). Próximos:
 
 - Calculadora: "Quanto investir em tráfego pago? Faça a conta com a sua meta" → `/calculadora-de-trafego-pago`
 - Preço: "Quanto custa uma agência de marketing em 2026 (com fontes)" → `/quanto-custa-agencia-de-marketing`

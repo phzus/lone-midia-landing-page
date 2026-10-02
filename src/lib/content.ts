@@ -4,8 +4,8 @@
 export const NUMEROS = [
   { valor: 70, prefixo: "R$ ", sufixo: " mi", rotulo: "de faturamento gerado para clientes", fonte: "Roberto, 30/09/2026" },
   { valor: 200, prefixo: "+", sufixo: "", rotulo: "clientes atendidos", fonte: "arte fixada no Instagram @lonemidia" },
-  // CONFIRMAR: o Roberto disse +70 (30/09); a bio do Instagram diz "+80 empresas ativas".
-  { valor: 70, prefixo: "+", sufixo: "", rotulo: "clientes ativos hoje", fonte: "Roberto, 30/09/2026" },
+  // +70 confirmado de novo pelo Roberto em 02/10/2026 (a bio antiga do Instagram dizia "+80").
+  { valor: 70, prefixo: "+", sufixo: "", rotulo: "clientes ativos hoje", fonte: "Roberto, 30/09 e 02/10/2026" },
 ] as const;
 
 // Cidades com cliente ativo (ids do IBGE, iguais aos de src/lib/mapa-lagos.ts), do oeste para o
