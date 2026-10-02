@@ -1,5 +1,18 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-02 (noite, 8) — segmentos da carteira da Lone no formulário ✅ (não publicado)
+- O Roberto notou que faltava construção. A lista era a genérica do site antigo (e-commerce,
+  infoproduto, financeiro). Agora segue a carteira: Material de construção, Tintas e pisos,
+  Madeireira, Distribuidora e atacado, Outras lojas e varejo, Farmácia e manipulação, Saúde e
+  estética, Contabilidade e serviços, Energia solar e elétrica, Pet shop e veterinária, Indústria,
+  Imobiliário, Educação, E-commerce, Outro. O texto vai como está para a planilha e o WhatsApp.
+- Em notebook (1024–1279 px) a coluna do formulário é estreita e os campos em par cortavam o texto
+  escolhido: entre `lg` e `xl` os pares empilham. "Abaixo de R$ 100 mil/mês" virou "Abaixo de
+  R$ 100 mil" (cortava a partir de 1280 px). Medido de 360 a 1440 px: nenhum texto cortado.
+- Destino do pedido (sem mudança): mensagem no WhatsApp da Lone e linha na planilha Google, em
+  paralelo (ver INTEGRACOES.md). Os valores na Vercel estão marcados como sensíveis; não dá para
+  ler e confirmar o número de destino pela CLI.
+
 ## 2026-10-02 (noite, 7) — formulário mais leve, botão do topo, Google Analytics pronto ✅ (não publicado)
 Depois do diagnóstico do site, o Roberto mandou seguir com o que não dependia dele.
 - **Formulário:** desafio virou opcional (era obrigatório com mínimo de 10 letras); e-mail deixou

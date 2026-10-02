@@ -250,16 +250,25 @@ export const DUVIDAS = [
 ] as const;
 
 // ---- Opções do formulário (compartilhadas com lead-schema.ts) ----
+// Segmentos do formulário, na ordem da carteira da Lone (os mesmos ramos de SETORES e da parede
+// de clientes). A lista antiga era genérica (infoproduto, financeiro) e não tinha construção,
+// que é o ramo da maioria dos clientes — o Roberto reclamou em 02/10/2026. O texto escolhido vai
+// como está para a planilha e para a mensagem do WhatsApp do time.
 export const SEGMENTOS = [
-  "E-commerce",
-  "Serviços",
-  "Saúde & Estética",
-  "Educação",
-  "Imobiliário",
-  "Financeiro",
+  "Material de construção",
+  "Tintas e pisos",
+  "Madeireira",
+  "Distribuidora e atacado",
+  "Outras lojas e varejo",
+  "Farmácia e manipulação",
+  "Saúde e estética",
+  "Contabilidade e serviços",
+  "Energia solar e elétrica",
+  "Pet shop e veterinária",
   "Indústria",
-  "Varejo físico",
-  "Infoproduto",
+  "Imobiliário",
+  "Educação",
+  "E-commerce",
   "Outro",
 ] as const;
 
@@ -275,7 +284,7 @@ export const FATURAMENTO_FAIXAS: ReadonlyArray<{
   value: (typeof FATURAMENTO_VALUES)[number];
   label: string;
 }> = [
-  { value: "ate_100k", label: "Abaixo de R$ 100 mil/mês" },
+  { value: "ate_100k", label: "Abaixo de R$ 100 mil" },
   { value: "100k_300k", label: "R$ 100 mil a R$ 300 mil" },
   { value: "300k_500k", label: "R$ 300 mil a R$ 500 mil" },
   { value: "500k_1mi", label: "R$ 500 mil a R$ 1 mi" },
