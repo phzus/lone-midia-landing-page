@@ -1,5 +1,13 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-03 — aba "Mídia" virou "Anúncio", com os símbolos do Meta e do Google Ads ✅ NO AR
+- Pedido do Roberto: "nessa parte de mídia, na verdade tem que ser anúncio". Aba "Anúncio", resumo
+  "Meta Ads e Google Ads", painel "01 / 04 · Anúncio" e link "Saiba mais sobre anúncios".
+- O megafone deu lugar a um bloco branco com os símbolos coloridos do Meta e do Google Ads
+  (`MetaIcon` e `GoogleAdsIcon` em `BrandIcons.tsx`, traçados dos SVGs do Wikimedia Commons).
+- Teste da arte dos sócios (formato) fica no ramo `teste/arte-socios`, na pasta
+  `~/dev/lone-midia-site-teste` (prévia local na porta 3011); não entra em publicação.
+
 ## 2026-10-03 — arte do time de design na chamada final ✅ NO AR
 - A faixa azul "Pronto pra sua empresa vender mais?" (fim de todas as páginas, em `Footer.tsx`)
   virou a arte que o Roberto mandou (`public/chamada/pronto-para-vender-mais.webp`, 1912×823),

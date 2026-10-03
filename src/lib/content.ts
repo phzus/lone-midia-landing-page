@@ -82,8 +82,8 @@ export type Demo = "relatorio" | "crescimento" | "conversa" | "ancora";
 export const SOLUCOES = [
   {
     id: "midia",
-    aba: "Mídia",
-    resumo: "Anúncio no Meta e no Google",
+    aba: "Anúncio", // Roberto, 03/10/2026: "na verdade tem que ser anúncio" (era "Mídia")
+    resumo: "Meta Ads e Google Ads",
     titulo: "Tráfego pago que traz cliente, não curtida",
     enfase: "cliente, não curtida",
     texto:
