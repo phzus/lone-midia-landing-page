@@ -1,5 +1,16 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-03 — aba Anúncio: "Onde o seu cliente vê o anúncio" ✅ NO AR
+- O "Resultado do mês" fictício saiu: o Roberto achou "sem sentido". Pesquisa em 13 agências (V4,
+  Agência Mestre, Nagase, Case, Monks, Construmarketing, Criativando, Mix7, Upster, KlientBoost,
+  Disruptive, WebFX, Directive): **nenhuma usa resultado inventado como prova**; 12 de 13 mostram caso
+  real com 1-2 números; a V4, na aba de mídia, mostra só os logos das plataformas.
+- No lugar: Instagram e Facebook (quem ainda não conhece a loja) → Google (quem já procura) → WhatsApp
+  da loja com a origem anotada. Sem número.
+- **Próximo passo combinado:** caso real em ficha, no estilo da Criativando ("Drogaria na Zona Oeste ·
+  Facebook Ads · R$ 700/mês · 1.383 conversas em 6 meses"), com números do lone-os (metric_snapshots)
+  de um cliente que o Roberto escolher; nome só com autorização do cliente.
+
 ## 2026-10-03 — aba Anúncio: "Resultado do mês" com gráfico no lugar da tabela de campanhas ✅ NO AR
 - Pedido do Roberto: "R$ 1.000 investidos, 80 mensagens, X em vendas, com um gráfico". Três números
   (Investido R$ 1.000 · Mensagens 80, R$ 12,50 cada · Em vendas R$ 10.200, 12 vendas) e um gráfico de

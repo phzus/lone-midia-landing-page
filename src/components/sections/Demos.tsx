@@ -1,9 +1,8 @@
 import Image from "next/image";
-import { MessageCircle } from "lucide-react";
-import { InstagramIcon, WhatsAppIcon } from "@/components/ui/BrandIcons";
+import { ArrowDown, MessageCircle } from "lucide-react";
+import { GoogleAdsIcon, InstagramIcon, MetaIcon, WhatsAppIcon } from "@/components/ui/BrandIcons";
 import {
   ANCORA_EXEMPLO,
-  ANUNCIO_EXEMPLO,
   CONVERSA_EXEMPLO,
   CRESCIMENTO_EXEMPLO,
   type Demo,
@@ -25,55 +24,52 @@ function Cartao({ titulo, rotulo, children }: { titulo: string; rotulo: string; 
   );
 }
 
-// Reais sem centavos quando o valor é inteiro (R$ 1.000), com centavos quando não é (R$ 12,50).
-const reais = (v: number) => {
-  const casas = v % 1 ? 2 : 0;
-  return v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", minimumFractionDigits: casas, maximumFractionDigits: casas });
-};
-
-function Anuncio() {
-  const { investimento, custoPorConversa, taxaFechamento, ticketMedio, vendasPorSemana } = ANUNCIO_EXEMPLO;
-  const conversas = Math.round(investimento / custoPorConversa);
-  const vendas = Math.round(conversas * taxaFechamento);
-  const semanas = vendasPorSemana.map((n) => n * ticketMedio);
-  const maior = Math.max(...semanas);
-  const kpis = [
-    { rotulo: "Investido", valor: reais(investimento), nota: "Meta e Google" },
-    { rotulo: "Mensagens", valor: String(conversas), nota: `${reais(custoPorConversa)} cada` },
-    { rotulo: "Em vendas", valor: reais(vendas * ticketMedio), nota: `${vendas} vendas`, destaque: true },
+// Onde o anúncio aparece e para onde ele leva. Sem número: ninguém entre 13 agências pesquisadas em
+// 03/10/2026 usa resultado inventado como prova; a V4 mostra só as plataformas na aba de mídia. Quando
+// houver um caso real autorizado, ele entra aqui (docs/PROGRESSO.md).
+function Canais() {
+  const canais = [
+    {
+      icones: (
+        <>
+          <InstagramIcon className="h-5 w-5 text-[#E1306C]" />
+          <MetaIcon className="h-[14px] w-auto" />
+        </>
+      ),
+      titulo: "Instagram e Facebook",
+      texto: "Mostra a sua loja para quem ainda não te conhece, no raio certo da cidade.",
+    },
+    {
+      icones: <GoogleAdsIcon className="h-5 w-auto" />,
+      titulo: "Google",
+      texto: "Aparece para quem já está procurando o que você vende.",
+    },
   ];
   return (
-    <Cartao titulo="Resultado do mês" rotulo="Exemplo">
-      {/* No celular, vendas em linha inteira embaixo (o valor não cabe num terço do cartão). */}
-      <dl className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
-        {kpis.map((k) => (
-          <div key={k.rotulo} className={`rounded-lg bg-[#f1f4fb] p-3 ${k.destaque ? "col-span-2 sm:col-span-1" : ""}`}>
-            <dt className="text-[0.7rem] leading-tight text-[#5a6380]">{k.rotulo}</dt>
-            <dd className="mt-1 whitespace-nowrap text-base font-semibold tabular-nums sm:text-lg">{k.valor}</dd>
-            <dd className={`text-xs font-semibold ${k.destaque ? "text-[#1a8a4a]" : "text-[#5a6380]"}`}>{k.nota}</dd>
-          </div>
+    <Cartao titulo="Onde o seu cliente vê o anúncio" rotulo="Meta e Google">
+      <ul className="mt-4 space-y-2">
+        {canais.map((c) => (
+          <li key={c.titulo} className="flex items-start gap-3 rounded-lg bg-[#f1f4fb] p-3.5">
+            <span className="flex h-10 w-14 shrink-0 items-center justify-center gap-1 rounded-md bg-white shadow-sm">{c.icones}</span>
+            <span>
+              <span className="block font-semibold">{c.titulo}</span>
+              <span className="block text-sm text-[#5a6380]">{c.texto}</span>
+            </span>
+          </li>
         ))}
-      </dl>
-      <div className="mt-4 rounded-lg border border-[#e3e8f5] p-3">
-        <p className="text-xs font-semibold text-[#3d4560]">Vendas por semana</p>
-        <div className="mt-2 flex h-32 items-end gap-3" aria-hidden="true">
-          {semanas.map((v, i) => (
-            <div key={i} className="flex h-full flex-1 flex-col items-center">
-              <div className="flex w-full flex-1 flex-col items-center justify-end">
-                <span className="mb-1 text-[0.7rem] font-semibold tabular-nums text-[#3d4560]">{reais(v)}</span>
-                <div
-                  className={`w-full max-w-12 rounded-t-md ${i === semanas.length - 1 ? "bg-brand" : "bg-[#9db3ff]"}`}
-                  style={{ height: `${(v / maior) * 70}%` }}
-                />
-              </div>
-              <span className="mt-1.5 text-[0.7rem] text-[#5a6380]">Sem. {i + 1}</span>
-            </div>
-          ))}
-        </div>
+      </ul>
+      <div className="flex justify-center py-1.5 text-brand" aria-hidden="true">
+        <ArrowDown className="h-5 w-5" />
       </div>
-      <p className="mt-4 rounded-md bg-brand px-4 py-2.5 text-sm font-semibold text-white">
-        {vendas} vendas no mês, com a origem de cada uma no CRM
-      </p>
+      <div className="flex items-start gap-3 rounded-lg bg-[#e8f8ee] p-3.5">
+        <span className="flex h-10 w-14 shrink-0 items-center justify-center rounded-md bg-[#25D366] text-white">
+          <WhatsAppIcon className="h-5 w-5" />
+        </span>
+        <span>
+          <span className="block font-semibold">No WhatsApp da sua loja</span>
+          <span className="block text-sm text-[#3d5a47]">Cada conversa chega com a origem anotada: qual anúncio trouxe e se virou venda.</span>
+        </span>
+      </div>
     </Cartao>
   );
 }
@@ -204,7 +200,7 @@ function Ancora() {
 }
 
 export function DemoSolucao({ demo }: { demo: Demo }) {
-  if (demo === "anuncio") return <Anuncio />;
+  if (demo === "anuncio") return <Canais />;
   if (demo === "crescimento") return <Crescimento />;
   if (demo === "conversa") return <Conversa />;
   return <Ancora />;

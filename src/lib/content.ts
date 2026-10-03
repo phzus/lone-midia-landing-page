@@ -160,18 +160,6 @@ export const SOLUCOES = [
 }>;
 
 // EXEMPLOS (dados fictícios, rotulados na tela) que mostram cada frente funcionando.
-// Resultado de um mês na aba Anúncio (pedido do Roberto, 03/10/2026: "R$ 1.000 investidos, 80
-// mensagens, X em vendas, com um gráfico"). Mesma conta da calculadora de tráfego: verba ÷ custo por
-// conversa = conversas; conversas × taxa de fechamento = vendas; vendas × ticket médio = faturamento.
-// As vendas por semana somam o total (2 + 3 + 3 + 4 = 12 vendas).
-export const ANUNCIO_EXEMPLO = {
-  investimento: 1000,
-  custoPorConversa: 12.5, // 80 conversas
-  taxaFechamento: 0.15, // 12 vendas
-  ticketMedio: 850, // R$ 10.200
-  vendasPorSemana: [2, 3, 3, 4],
-} as const;
-
 export const CONVERSA_EXEMPLO = [
   { de: "lead", texto: "Oi! Vi o anúncio. Quanto tá o porcelanato?" },
   { de: "loja", texto: "Oi, Carla! Pra te passar o valor certinho: é pra qual ambiente e mais ou menos quantos m²?" },
