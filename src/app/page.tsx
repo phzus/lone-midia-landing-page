@@ -1,6 +1,7 @@
 import { Header } from "@/components/sections/Header";
 import { Hero } from "@/components/sections/Hero";
 import { Solucoes } from "@/components/sections/Solucoes";
+import { FaixaSocios } from "@/components/sections/FaixaSocios";
 import { PainelIA } from "@/components/sections/PainelIA";
 import { Clientes } from "@/components/sections/Clientes";
 import { SetoresFaixa } from "@/components/sections/SetoresFaixa";
@@ -20,6 +21,7 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
+        <FaixaSocios />
         <Solucoes />
         <PainelIA />
         <Clientes />

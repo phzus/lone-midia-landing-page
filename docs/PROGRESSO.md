@@ -1,5 +1,16 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-03 — arte dos sócios entre o formulário e "O que a Lone faz" ✅ NO AR
+- Arte final do time de design (`public/socios/estudamos-com-quem-e-referencia.webp`), com a cópia da
+  opção 2 sugerida ao Roberto: "Estudamos com quem é referência no Brasil para a sua empresa vender
+  mais" — Lucas Bueno (placa de mestre Subido PRO) e Roberto Lino (troféu G4 Traction).
+  **Muda a decisão de 30/09** ("sem foto nenhuma, nem dos sócios"): agora os sócios aparecem, nessa arte.
+- As duas artes (sócios e "Pronto para vender mais") usam o mesmo molde, `ArteBanner.tsx`: imagem
+  inteira e clicável até o formulário, título oculto no HTML, e no celular/tablet (abaixo de lg) a frase
+  e o botão de verdade embaixo, porque as letras pequenas da arte não se leem.
+- Ideal ainda: versão em pé da arte dos sócios (1080×1350) para o celular.
+- O ramo/pasta de teste (`teste/arte-socios`, `~/dev/lone-midia-site-teste`) foi apagado.
+
 ## 2026-10-03 — "Clientes Lone" virou "Alguns dos nossos clientes" ✅ NO AR
 - Título da seção de logos trocado a pedido do Roberto (com "clientes" em ênfase, como os outros
   títulos); saiu o "Algumas das marcas:" do fim do texto, que ficou repetido.
