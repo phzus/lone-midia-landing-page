@@ -75,7 +75,7 @@ export const CLIENTES = [
   { nome: "Atlas", src: "/clientes/19.png", w: 64, h: 64 },
 ] as const;
 
-export type Demo = "funil" | "crescimento" | "conversa" | "ancora";
+export type Demo = "anuncio" | "crescimento" | "conversa" | "ancora";
 
 // As quatro frentes que a Lone opera. Entregáveis: proposta comercial (docs/BRIEFING-CLIENTE.md),
 // rotina do lone-os (relatório semanal, reunião mensal, datas comemorativas) e README do Âncora.
@@ -95,7 +95,7 @@ export const SOLUCOES = [
       "Benchmarking dos anúncios da concorrência",
       "IA lendo as campanhas para ajustar mais rápido",
     ],
-    demo: "funil",
+    demo: "anuncio",
   },
   {
     id: "conteudo",
@@ -160,14 +160,16 @@ export const SOLUCOES = [
 }>;
 
 // EXEMPLOS (dados fictícios, rotulados na tela) que mostram cada frente funcionando.
-// Funil de um mês na aba Anúncio (pedido do Roberto, 03/10/2026: "R$ 1.000 investidos, X mensagens,
-// X vendas"). Mesma conta da calculadora de tráfego: verba ÷ custo por conversa = conversas;
-// conversas × taxa de fechamento = vendas; vendas × ticket médio = faturamento.
-export const FUNIL_EXEMPLO = {
+// Resultado de um mês na aba Anúncio (pedido do Roberto, 03/10/2026: "R$ 1.000 investidos, 80
+// mensagens, X em vendas, com um gráfico"). Mesma conta da calculadora de tráfego: verba ÷ custo por
+// conversa = conversas; conversas × taxa de fechamento = vendas; vendas × ticket médio = faturamento.
+// As vendas por semana somam o total (2 + 3 + 3 + 4 = 12 vendas).
+export const ANUNCIO_EXEMPLO = {
   investimento: 1000,
   custoPorConversa: 12.5, // 80 conversas
   taxaFechamento: 0.15, // 12 vendas
   ticketMedio: 850, // R$ 10.200
+  vendasPorSemana: [2, 3, 3, 4],
 } as const;
 
 export const CONVERSA_EXEMPLO = [

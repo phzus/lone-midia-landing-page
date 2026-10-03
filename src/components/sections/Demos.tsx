@@ -3,9 +3,9 @@ import { MessageCircle } from "lucide-react";
 import { InstagramIcon, WhatsAppIcon } from "@/components/ui/BrandIcons";
 import {
   ANCORA_EXEMPLO,
+  ANUNCIO_EXEMPLO,
   CONVERSA_EXEMPLO,
   CRESCIMENTO_EXEMPLO,
-  FUNIL_EXEMPLO,
   type Demo,
 } from "@/lib/content";
 
@@ -31,33 +31,48 @@ const reais = (v: number) => {
   return v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", minimumFractionDigits: casas, maximumFractionDigits: casas });
 };
 
-function Funil() {
-  const { investimento, custoPorConversa, taxaFechamento, ticketMedio } = FUNIL_EXEMPLO;
+function Anuncio() {
+  const { investimento, custoPorConversa, taxaFechamento, ticketMedio, vendasPorSemana } = ANUNCIO_EXEMPLO;
   const conversas = Math.round(investimento / custoPorConversa);
   const vendas = Math.round(conversas * taxaFechamento);
-  const etapas = [
-    { valor: reais(investimento), rotulo: "investidos no anúncio", detalhe: "Meta e Google", largura: "w-full", cor: "bg-[#e6ecff] text-night" },
-    { valor: `${conversas} mensagens`, rotulo: "no WhatsApp", detalhe: `${reais(custoPorConversa)} cada`, largura: "w-[93%] sm:w-[86%]", cor: "bg-[#9db3ff] text-night" },
-    { valor: `${vendas} vendas`, rotulo: "fechadas", detalhe: `${Math.round(taxaFechamento * 100)}% das conversas`, largura: "w-[86%] sm:w-[72%]", cor: "bg-brand text-white" },
+  const semanas = vendasPorSemana.map((n) => n * ticketMedio);
+  const maior = Math.max(...semanas);
+  const kpis = [
+    { rotulo: "Investido", valor: reais(investimento), nota: "Meta e Google" },
+    { rotulo: "Mensagens", valor: String(conversas), nota: `${reais(custoPorConversa)} cada` },
+    { rotulo: "Em vendas", valor: reais(vendas * ticketMedio), nota: `${vendas} vendas`, destaque: true },
   ];
   return (
-    <Cartao titulo="Do anúncio à venda, em um mês" rotulo="Exemplo">
-      <ol className="mt-5 space-y-2" aria-label="Funil do anúncio à venda">
-        {etapas.map((e) => (
-          <li
-            key={e.rotulo}
-            className={`mx-auto flex min-h-14 items-center justify-between gap-3 rounded-lg px-3 py-2 sm:px-4 ${e.largura} ${e.cor}`}
-          >
-            <span className="leading-tight">
-              <span className="block whitespace-nowrap text-base font-semibold tabular-nums min-[360px]:text-lg sm:text-xl">{e.valor}</span>
-              <span className="block text-xs opacity-80">{e.rotulo}</span>
-            </span>
-            <span className="min-w-0 text-right text-xs font-medium tabular-nums opacity-80">{e.detalhe}</span>
-          </li>
+    <Cartao titulo="Resultado do mês" rotulo="Exemplo">
+      {/* No celular, vendas em linha inteira embaixo (o valor não cabe num terço do cartão). */}
+      <dl className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
+        {kpis.map((k) => (
+          <div key={k.rotulo} className={`rounded-lg bg-[#f1f4fb] p-3 ${k.destaque ? "col-span-2 sm:col-span-1" : ""}`}>
+            <dt className="text-[0.7rem] leading-tight text-[#5a6380]">{k.rotulo}</dt>
+            <dd className="mt-1 whitespace-nowrap text-base font-semibold tabular-nums sm:text-lg">{k.valor}</dd>
+            <dd className={`text-xs font-semibold ${k.destaque ? "text-[#1a8a4a]" : "text-[#5a6380]"}`}>{k.nota}</dd>
+          </div>
         ))}
-      </ol>
-      <p className="mt-4 rounded-md bg-night px-4 py-2.5 text-sm font-semibold text-white">
-        {reais(vendas * ticketMedio)} em vendas, com a origem de cada uma no CRM
+      </dl>
+      <div className="mt-4 rounded-lg border border-[#e3e8f5] p-3">
+        <p className="text-xs font-semibold text-[#3d4560]">Vendas por semana</p>
+        <div className="mt-2 flex h-32 items-end gap-3" aria-hidden="true">
+          {semanas.map((v, i) => (
+            <div key={i} className="flex h-full flex-1 flex-col items-center">
+              <div className="flex w-full flex-1 flex-col items-center justify-end">
+                <span className="mb-1 text-[0.7rem] font-semibold tabular-nums text-[#3d4560]">{reais(v)}</span>
+                <div
+                  className={`w-full max-w-12 rounded-t-md ${i === semanas.length - 1 ? "bg-brand" : "bg-[#9db3ff]"}`}
+                  style={{ height: `${(v / maior) * 70}%` }}
+                />
+              </div>
+              <span className="mt-1.5 text-[0.7rem] text-[#5a6380]">Sem. {i + 1}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+      <p className="mt-4 rounded-md bg-brand px-4 py-2.5 text-sm font-semibold text-white">
+        {vendas} vendas no mês, com a origem de cada uma no CRM
       </p>
     </Cartao>
   );
@@ -189,7 +204,7 @@ function Ancora() {
 }
 
 export function DemoSolucao({ demo }: { demo: Demo }) {
-  if (demo === "funil") return <Funil />;
+  if (demo === "anuncio") return <Anuncio />;
   if (demo === "crescimento") return <Crescimento />;
   if (demo === "conversa") return <Conversa />;
   return <Ancora />;

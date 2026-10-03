@@ -1,12 +1,14 @@
 # Progresso — Landing Page (Lone Mídia)
 
-## 2026-10-03 — aba Anúncio: funil "do anúncio à venda" no lugar da tabela de campanhas ✅ NO AR
-- Pedido do Roberto: "R$ 1.000 investidos, X mensagens, X vendas". O cartão de exemplo virou um funil:
-  R$ 1.000 → 80 mensagens no WhatsApp (R$ 12,50 cada) → 12 vendas (15% das conversas) → R$ 10.200 em
-  vendas, com a origem no CRM. Rotulado "Exemplo" (não é cliente real); a conta é a mesma da
-  calculadora (`FUNIL_EXEMPLO` em `content.ts`, o cartão calcula o resto). Trocar por um caso real
-  só com número do cliente e autorização dele.
-
+## 2026-10-03 — aba Anúncio: "Resultado do mês" com gráfico no lugar da tabela de campanhas ✅ NO AR
+- Pedido do Roberto: "R$ 1.000 investidos, 80 mensagens, X em vendas, com um gráfico". Três números
+  (Investido R$ 1.000 · Mensagens 80, R$ 12,50 cada · Em vendas R$ 10.200, 12 vendas) e um gráfico de
+  barras de vendas por semana (2, 3, 3 e 4 vendas × R$ 850). Rotulado "Exemplo" (não é cliente real);
+  a conta é a mesma da calculadora (`ANUNCIO_EXEMPLO` em `content.ts`, o cartão calcula o resto).
+- Antes tentei um funil em faixas que estreitavam; o Roberto achou feio. O formato que ele aprovou é o
+  mesmo do cartão "Crescimento nas redes" (números em quadros + gráfico).
+- No celular, "Em vendas" ocupa a linha inteira (não cabe num terço do cartão).
+- Trocar por um caso real só com número do cliente e autorização dele.
 ## 2026-10-03 — arte dos sócios entre o formulário e "O que a Lone faz" ✅ NO AR
 - Arte final do time de design (`public/socios/estudamos-com-quem-e-referencia.webp`), com a cópia da
   opção 2 sugerida ao Roberto: "Estudamos com quem é referência no Brasil para a sua empresa vender
