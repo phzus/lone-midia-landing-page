@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 import Link from "next/link";
-import { Anchor, ArrowRight, CalendarDays, CircleCheck, MessagesSquare } from "lucide-react";
+import { Anchor, ArrowRight, CalendarDays, CircleCheck, Megaphone, MessagesSquare } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { GoogleAdsIcon, MetaIcon } from "@/components/ui/BrandIcons";
@@ -10,8 +10,7 @@ import { ComEnfase } from "@/components/ui/ComEnfase";
 import { DemoSolucao } from "./Demos";
 import { SOLUCOES } from "@/lib/content";
 
-// A aba de anúncio leva os símbolos do Meta e do Google Ads (pedido do Roberto, 03/10/2026).
-const ICONES = { conteudo: CalendarDays, vendas: MessagesSquare, crm: Anchor } as const;
+const ICONES = { midia: Megaphone, conteudo: CalendarDays, vendas: MessagesSquare, crm: Anchor } as const;
 const SAIBA_MAIS = { midia: "anúncios", conteudo: "conteúdo", vendas: "vendas", crm: "o CRM" } as const;
 // Página de SEO de cada aba (o painel ativo leva para a página completa do serviço).
 const PAGINA_DO_SERVICO = {
@@ -61,7 +60,7 @@ export function Solucoes() {
         >
           {SOLUCOES.map((sol, i) => {
             const sel = i === ativa;
-            const Icone = sol.id === "midia" ? null : ICONES[sol.id];
+            const Icone = ICONES[sol.id];
             return (
               <button
                 key={sol.id}
@@ -81,21 +80,21 @@ export function Solucoes() {
                     : "border-white/12 bg-coal text-ink-soft hover:border-brand/60 hover:text-white"
                 }`}
               >
-                {Icone ? (
-                  <span
-                    className={`hidden h-10 w-10 shrink-0 place-items-center rounded-lg sm:grid ${sel ? "bg-white/15" : "bg-white/5"}`}
-                  >
-                    <Icone className={`h-5 w-5 ${sel ? "text-white" : "text-brand-ink"}`} aria-hidden="true" />
-                  </span>
-                ) : (
-                  <span className="hidden h-10 shrink-0 items-center gap-1.5 rounded-lg bg-white px-2 sm:flex">
-                    <MetaIcon className="h-[13px] w-auto" />
-                    <GoogleAdsIcon className="h-[17px] w-auto" />
-                  </span>
-                )}
+                <span
+                  className={`hidden h-10 w-10 shrink-0 place-items-center rounded-lg sm:grid ${sel ? "bg-white/15" : "bg-white/5"}`}
+                >
+                  <Icone className={`h-5 w-5 ${sel ? "text-white" : "text-brand-ink"}`} aria-hidden="true" />
+                </span>
                 <span className="min-w-0">
                   <span className="block text-lg font-semibold text-white">{sol.aba}</span>
-                  <span className={`block text-sm leading-snug ${sel ? "text-on-brand-soft" : "text-ink-mute"}`}>
+                  <span className={`flex items-center gap-2 text-sm leading-snug ${sel ? "text-on-brand-soft" : "text-ink-mute"}`}>
+                    {/* Anúncio: os símbolos do Meta e do Google Ads vão na descrição (Roberto, 03/10/2026). */}
+                    {sol.id === "midia" && (
+                      <span className="inline-flex h-6 shrink-0 items-center gap-1 rounded-md bg-white px-1.5">
+                        <MetaIcon className="h-[11px] w-auto" />
+                        <GoogleAdsIcon className="h-[14px] w-auto" />
+                      </span>
+                    )}
                     {sol.resumo}
                   </span>
                 </span>
