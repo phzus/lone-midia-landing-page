@@ -1,5 +1,14 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-03 — arte do time de design na chamada final ✅ NO AR
+- A faixa azul "Pronto pra sua empresa vender mais?" (fim de todas as páginas, em `Footer.tsx`)
+  virou a arte que o Roberto mandou (`public/chamada/pronto-para-vender-mais.webp`, 1912×823),
+  inteira e clicável até o formulário — o botão "Entre em contato com a Lone" é parte da imagem.
+- Abaixo de 1024 px as letras pequenas da arte não se leem: embaixo dela entram a frase e o botão
+  "Quero meu diagnóstico" de verdade. O título continua no HTML (oculto) para leitor de tela e Google.
+- Se o designer tiver a arte em resolução maior (2× = ~2400 px de largura), trocar o arquivo: em tela
+  retina a 1216 px ela fica levemente macia.
+
 ## 2026-10-02 (noite, 13) — Unamar no mapa ✅ NO AR
 - Pedido do Roberto: "falta no mapa adicionar Unamar, Cabo Frio, temos clientes lá". Unamar ganhou
   pino próprio (nº 9, entre Búzios e Rio das Ostras), na posição do OpenStreetMap; continua contando

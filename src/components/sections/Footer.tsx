@@ -19,20 +19,37 @@ export function Footer({ ctaHref = "/#formulario" }: { ctaHref?: string }) {
 
   return (
     <footer>
-      <section className="bg-brand py-16 sm:py-20" aria-labelledby="chamada-final">
-        <Container className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-end">
-          <div>
-            <h2 id="chamada-final" className="display max-w-3xl text-[clamp(2.2rem,4.8vw,3.5rem)] font-medium text-white">
-              Pronto pra sua empresa vender mais?
-            </h2>
-            <p className="mt-5 max-w-xl text-lg text-on-brand-soft">
-              O diagnóstico é gratuito e leva menos de um minuto pra pedir. A gente
-              te chama no WhatsApp em até 48 horas.
+      {/* Arte do time de design (Roberto, 03/10/2026), inteira e clicável: o botão "Entre em
+          contato" faz parte da imagem. Abaixo de lg as letras pequenas da arte ficam ilegíveis,
+          então a frase e o botão de verdade aparecem embaixo dela. */}
+      <section className="py-14 sm:py-20" aria-labelledby="chamada-final">
+        <Container>
+          <h2 id="chamada-final" className="sr-only">
+            Pronto para a sua empresa vender mais?
+          </h2>
+          <a
+            href={ctaHref}
+            className="group block overflow-hidden rounded-2xl shadow-[0_24px_60px_-20px_rgba(31,75,250,0.55)] ring-1 ring-white/10 transition-shadow duration-300 hover:ring-brand/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-night"
+          >
+            <Image
+              src="/chamada/pronto-para-vender-mais.webp"
+              alt="Pedir meu diagnóstico gratuito: leva menos de 1 minuto, e a Lone chama no WhatsApp em até 48 horas. Mais de 200 clientes atendidos."
+              width={1912}
+              height={823}
+              sizes="(min-width: 1280px) 1216px, calc(100vw - 32px)"
+              unoptimized
+              className="h-auto w-full transition-transform duration-500 group-hover:scale-[1.015]"
+            />
+          </a>
+          <div className="mt-6 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between lg:hidden">
+            <p className="max-w-xl text-ink-soft">
+              O diagnóstico é gratuito e leva menos de 1 minuto para pedir. A gente te chama no
+              WhatsApp em até 48 horas.
             </p>
+            <Button href={ctaHref} size="lg" className="shrink-0">
+              Quero meu diagnóstico
+            </Button>
           </div>
-          <Button href={ctaHref} variant="inverse" size="lg" className="shrink-0">
-            Quero meu diagnóstico
-          </Button>
         </Container>
       </section>
 
