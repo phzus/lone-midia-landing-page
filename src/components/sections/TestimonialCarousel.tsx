@@ -1,7 +1,7 @@
 "use client";
 
-import { useRef, useState } from "react";
-import { Play, Pause } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { ChevronLeft, ChevronRight, Play, Pause } from "lucide-react";
 import { InstagramIcon } from "@/components/ui/BrandIcons";
 import { TESTIMONIAL_VIDEOS } from "@/lib/content";
 
@@ -111,9 +111,13 @@ function VideoReel({
   );
 }
 
-/** Três reels lado a lado no desktop; no celular a fileira rola na horizontal com encaixe. */
+/** Uma fileira que rola na horizontal com encaixe: 4 reels por vez no desktop, 3 no tablet e um e
+ *  pouco no celular. Setas a partir do md; no celular, arrastar. */
 export function TestimonialCarousel() {
   const activeRef = useRef<HTMLVideoElement | null>(null);
+  const listaRef = useRef<HTMLUListElement>(null);
+  const [inicio, setInicio] = useState(true);
+  const [fim, setFim] = useState(false);
 
   // Um vídeo tocando por vez (evita áudios sobrepostos).
   const handleActivate = (video: HTMLVideoElement) => {
@@ -121,16 +125,58 @@ export function TestimonialCarousel() {
     activeRef.current = video;
   };
 
+  const atualizaSetas = () => {
+    const el = listaRef.current;
+    if (!el) return;
+    setInicio(el.scrollLeft < 8);
+    setFim(el.scrollLeft + el.clientWidth > el.scrollWidth - 8);
+  };
+
+  useEffect(() => {
+    atualizaSetas();
+    window.addEventListener("resize", atualizaSetas);
+    return () => window.removeEventListener("resize", atualizaSetas);
+  }, []);
+
+  // Anda um cartão por clique (largura do cartão + o espaço entre eles).
+  const rolar = (direcao: 1 | -1) => {
+    const el = listaRef.current;
+    const cartao = el?.querySelector("li");
+    if (!el || !cartao) return;
+    const passo = cartao.getBoundingClientRect().width + parseFloat(getComputedStyle(el).columnGap || "0");
+    el.scrollBy({ left: direcao * passo, behavior: "smooth" });
+  };
+
+  const seta =
+    "grid h-11 w-11 place-items-center rounded-full border border-white/20 text-white transition hover:border-brand hover:bg-brand disabled:pointer-events-none disabled:opacity-30";
+
   return (
-    <ul
-      aria-label="Depoimentos em vídeo"
-      className="flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:px-8 md:mx-auto md:grid md:max-w-5xl md:grid-cols-3 md:gap-6 md:overflow-visible"
-    >
-      {TESTIMONIAL_VIDEOS.map((v) => (
-        <li key={v.src} className="w-[72%] shrink-0 snap-center sm:w-[46%] md:w-auto">
-          <VideoReel item={v} onActivate={handleActivate} />
-        </li>
-      ))}
-    </ul>
+    // No desktop o recorte fica na borda do conteúdo (lg:px-8 fora da lista): os 4 cartões fecham a
+    // largura sem fresta do 5º. No celular a fileira vai até a borda da tela, mostrando o próximo.
+    <div className="mx-auto max-w-7xl lg:px-8">
+      <ul
+        ref={listaRef}
+        onScroll={atualizaSetas}
+        aria-label="Depoimentos em vídeo"
+        className="flex snap-x snap-mandatory scroll-px-4 gap-4 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:scroll-px-8 sm:px-8 lg:scroll-px-0 lg:gap-6 lg:px-0"
+      >
+        {TESTIMONIAL_VIDEOS.map((v) => (
+          <li
+            key={v.src}
+            className="w-[72%] shrink-0 snap-start sm:w-[calc((100%-1rem)/2)] md:w-[calc((100%-2rem)/3)] lg:w-[calc((100%-4.5rem)/4)]"
+          >
+            <VideoReel item={v} onActivate={handleActivate} />
+          </li>
+        ))}
+      </ul>
+      <div className="mt-6 hidden justify-end gap-3 px-8 md:flex lg:px-0">
+        <button type="button" onClick={() => rolar(-1)} disabled={inicio} aria-label="Depoimentos anteriores" className={seta}>
+          <ChevronLeft className="h-5 w-5" aria-hidden="true" />
+        </button>
+        <button type="button" onClick={() => rolar(1)} disabled={fim} aria-label="Próximos depoimentos" className={seta}>
+          <ChevronRight className="h-5 w-5" aria-hidden="true" />
+        </button>
+      </div>
+    </div>
   );
 }

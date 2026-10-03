@@ -9,9 +9,11 @@ import { Resultados } from "@/components/sections/Resultados";
 import { BlogDestaque } from "@/components/sections/BlogDestaque";
 import { Duvidas } from "@/components/sections/Duvidas";
 import { Footer } from "@/components/sections/Footer";
+import { ChamadaFinal } from "@/components/sections/ChamadaFinal";
 
 // Primeira dobra = LP da V4 (argumento + formulário); depois soluções e a prova (clientes, setores,
-// números + mapa, vídeos) e dúvidas. Todo CTA volta para o formulário do topo.
+// números + mapa, vídeos), a chamada final logo depois dos depoimentos, o blog e as dúvidas no fim
+// (ordem pedida pelo Roberto em 03/10/2026). Todo CTA volta para o formulário do topo.
 export default function Home() {
   return (
     <>
@@ -24,10 +26,11 @@ export default function Home() {
         <SetoresFaixa />
         <RegiaoLagos />
         <Resultados />
+        <ChamadaFinal />
         <BlogDestaque />
         <Duvidas />
       </main>
-      <Footer />
+      <Footer chamada={false} />
     </>
   );
 }

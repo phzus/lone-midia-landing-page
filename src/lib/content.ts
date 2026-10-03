@@ -69,7 +69,7 @@ export const CLIENTES = [
   { nome: "Engetec", src: "/clientes/26.png", w: 158, h: 35 },
   { nome: "Bodyskin", src: "/clientes/09.png", w: 128, h: 44 },
   { nome: "Veterinária Regional", src: "/clientes/10.png", w: 90, h: 62 },
-  { nome: "WT Shoping", src: "/clientes/12.png", w: 65, h: 64 },
+  { nome: "WT Shopping", src: "/clientes/12.png", w: 65, h: 64 },
   { nome: "MR Distribuidora", src: "/clientes/15.png", w: 72, h: 64 },
   { nome: "Lagos Padrão", src: "/clientes/20.png", w: 93, h: 60 },
   { nome: "Atlas", src: "/clientes/19.png", w: 64, h: 64 },
@@ -199,9 +199,9 @@ export const ANCORA_EXEMPLO = {
 } as const;
 
 
-// Depoimentos em vídeo: os 3 reels do @lonemidia escolhidos pelo Roberto (02/10/2026), baixados
-// do Instagram (720x1280, H.264) para tocar no próprio site. Nomes e empresas vêm da legenda e da
-// fala de cada vídeo; cidade só quando o vídeo diz.
+// Depoimentos em vídeo: reels do @lonemidia escolhidos pelo Roberto (3 em 02/10/2026, mais 3 em
+// 03/10/2026), baixados do Instagram (720x1280, H.264) para tocar no próprio site. Nomes e empresas
+// vêm da legenda e da fala de cada vídeo; cidade só quando o vídeo ou a legenda diz.
 export const TESTIMONIAL_VIDEOS = [
   {
     src: "/depoimentos/bazar-ribeiro.mp4",
@@ -226,6 +226,30 @@ export const TESTIMONIAL_VIDEOS = [
     company: "Djana",
     cidade: "",
     reel: "https://www.instagram.com/reel/DZqAVDnup-r/",
+  },
+  {
+    src: "/depoimentos/mercadao-da-construcao.mp4",
+    poster: "/depoimentos/mercadao-da-construcao.jpg",
+    name: "Diego", // "Meu nome é Diego" (fala) e legenda do reel
+    company: "Mercadão da Construção",
+    cidade: "",
+    reel: "https://www.instagram.com/reel/DYiNlGtjbAU/",
+  },
+  {
+    src: "/depoimentos/calabria-decoracoes.mp4",
+    poster: "/depoimentos/calabria-decoracoes.jpg",
+    name: "Kayo", // legenda: "o depoimento do Kayo", "a maior loja de móveis de Iguaba"
+    company: "Calábria Decorações",
+    cidade: "Iguaba Grande",
+    reel: "https://www.instagram.com/reel/DXKguB5APfa/",
+  },
+  {
+    src: "/depoimentos/wt-shopping.mp4",
+    poster: "/depoimentos/wt-shopping.jpg",
+    name: "Lu", // fala do Roberto no vídeo: "o que a Lu aqui da WT"
+    company: "WT Shopping",
+    cidade: "",
+    reel: "https://www.instagram.com/reel/DZDixVSB_qk/",
   },
 ];
 

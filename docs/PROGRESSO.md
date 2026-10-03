@@ -1,5 +1,18 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-03 — 6 depoimentos, nova ordem do fim da página e rodapé enxuto ✅ NO AR
+- **Depoimentos:** +3 reels que o Roberto mandou — Diego (Mercadão da Construção), Kayo (Calábria
+  Decorações, Iguaba Grande) e Lu (WT Shopping). Nomes pela fala/legenda de cada vídeo; cidade só
+  quando dita. A grade de 3 virou fileira com encaixe: 4 por vez no desktop com setas, arrastar no
+  celular. Mesmo com 6 vídeos a seção ficou do mesmo tamanho. Corrigido o alt "WT Shoping".
+- **Ordem da home** (pedido dele): depoimentos → arte "Pronto para vender mais" → blog → perguntas
+  frequentes no fim → rodapé. A arte virou `ChamadaFinal.tsx`; nas outras páginas continua em cima do
+  rodapé (`<Footer chamada={false} />` só na home).
+- **Rodapé enxuto** ("muito grande e muita informação"): saiu a coluna "Navegue" (repetia o menu do
+  topo); logo, frase e contatos numa linha; links das cidades/serviços/ramos em texto corrido
+  (continuam todos, pelo SEO); Política, Âncora e "voltar ao topo" numa linha. ~835 → 398 px no
+  desktop. Página inicial 8.760 → 8.292 px mesmo com 3 vídeos a mais.
+
 ## 2026-10-03 — aba "Mídia" virou "Anúncio", com os símbolos do Meta e do Google Ads na descrição ✅ NO AR
 - Pedido do Roberto: "nessa parte de mídia, na verdade tem que ser anúncio". Aba "Anúncio", resumo
   "Meta Ads e Google Ads", painel "01 / 04 · Anúncio" e link "Saiba mais sobre anúncios".
