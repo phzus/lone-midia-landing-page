@@ -1,8 +1,9 @@
 import Image from "next/image";
-import { ArrowDown, MessageCircle } from "lucide-react";
-import { GoogleAdsIcon, InstagramIcon, MetaIcon, WhatsAppIcon } from "@/components/ui/BrandIcons";
+import { MessageCircle } from "lucide-react";
+import { InstagramIcon, WhatsAppIcon } from "@/components/ui/BrandIcons";
 import {
   ANCORA_EXEMPLO,
+  CASOS,
   CONVERSA_EXEMPLO,
   CRESCIMENTO_EXEMPLO,
   type Demo,
@@ -24,52 +25,42 @@ function Cartao({ titulo, rotulo, children }: { titulo: string; rotulo: string; 
   );
 }
 
-// Onde o anúncio aparece e para onde ele leva. Sem número: ninguém entre 13 agências pesquisadas em
-// 03/10/2026 usa resultado inventado como prova; a V4 mostra só as plataformas na aba de mídia. Quando
-// houver um caso real autorizado, ele entra aqui (docs/PROGRESSO.md).
-function Canais() {
-  const canais = [
-    {
-      icones: (
-        <>
-          <InstagramIcon className="h-5 w-5 text-[#E1306C]" />
-          <MetaIcon className="h-[14px] w-auto" />
-        </>
-      ),
-      titulo: "Instagram e Facebook",
-      texto: "Mostra a sua loja para quem ainda não te conhece, no raio certo da cidade.",
-    },
-    {
-      icones: <GoogleAdsIcon className="h-5 w-auto" />,
-      titulo: "Google",
-      texto: "Aparece para quem já está procurando o que você vende.",
-    },
+// Caso real na aba Anúncio (Roberto, 03/10/2026: "pode até colocar um gráfico que sai do resultado
+// antigo para o novo"). Antes era "Onde o seu cliente vê o anúncio", que ficou até haver um caso com
+// número; ninguém entre 13 agências pesquisadas usa resultado inventado (docs/MELHORIAS-2026-10.md).
+function CasoAnuncio() {
+  const c = CASOS[0];
+  const barras = [
+    { rotulo: c.rotuloAntes, valor: c.valorAntes, altura: (c.antes / c.depois) * 100, cor: "bg-[#9db3ff]" },
+    { rotulo: c.rotuloDepois, valor: c.valorDepois, altura: 100, cor: "bg-brand" },
   ];
+  const vezes = (c.depois / c.antes).toLocaleString("pt-BR", { maximumFractionDigits: 1 });
   return (
-    <Cartao titulo="Onde o seu cliente vê o anúncio" rotulo="Meta e Google">
-      <ul className="mt-4 space-y-2">
-        {canais.map((c) => (
-          <li key={c.titulo} className="flex items-start gap-3 rounded-lg bg-[#f1f4fb] p-3.5">
-            <span className="flex h-10 w-14 shrink-0 items-center justify-center gap-1 rounded-md bg-white shadow-sm">{c.icones}</span>
-            <span>
-              <span className="block font-semibold">{c.titulo}</span>
-              <span className="block text-sm text-[#5a6380]">{c.texto}</span>
-            </span>
-          </li>
-        ))}
-      </ul>
-      <div className="flex justify-center py-1.5 text-brand" aria-hidden="true">
-        <ArrowDown className="h-5 w-5" />
+    <Cartao titulo="Resultado real" rotulo="Caso de cliente">
+      <p className="mt-4 leading-tight">
+        <span className="block font-semibold">{c.cliente}</span>
+        <span className="block text-sm text-[#5a6380]">{c.ramo}</span>
+      </p>
+      <div className="mt-4 rounded-lg border border-[#e3e8f5] p-4">
+        <p className="text-xs font-semibold text-[#3d4560]">Faturamento por mês</p>
+        <div className="mt-3 flex h-44 items-end justify-center gap-6 sm:gap-10" aria-hidden="true">
+          {barras.map((b, i) => (
+            <div key={b.rotulo} className="flex h-full w-24 flex-col items-center sm:w-28">
+              <div className="flex w-full flex-1 flex-col items-center justify-end">
+                <span className={`mb-1.5 font-semibold tabular-nums ${i ? "text-lg text-brand" : "text-sm text-[#3d4560]"}`}>{b.valor}</span>
+                <div className={`w-full rounded-t-md ${b.cor}`} style={{ height: `${b.altura * 0.78}%` }} />
+              </div>
+              <span className="mt-2 text-xs text-[#5a6380]">{b.rotulo}</span>
+            </div>
+          ))}
+        </div>
       </div>
-      <div className="flex items-start gap-3 rounded-lg bg-[#e8f8ee] p-3.5">
-        <span className="flex h-10 w-14 shrink-0 items-center justify-center rounded-md bg-[#25D366] text-white">
-          <WhatsAppIcon className="h-5 w-5" />
-        </span>
-        <span>
-          <span className="block font-semibold">No WhatsApp da sua loja</span>
-          <span className="block text-sm text-[#3d5a47]">Cada conversa chega com a origem anotada: qual anúncio trouxe e se virou venda.</span>
-        </span>
-      </div>
+      <p className="mt-4 rounded-md bg-brand px-4 py-2.5 text-sm font-semibold text-white">
+        Faturamento {vezes}x maior em 3 meses, com a Lone
+      </p>
+      <a href="#resultados" className="mt-3 inline-flex min-h-10 items-center text-sm font-semibold text-brand underline-offset-4 hover:underline">
+        Ver o depoimento do {c.depoimento} →
+      </a>
     </Cartao>
   );
 }
@@ -200,7 +191,7 @@ function Ancora() {
 }
 
 export function DemoSolucao({ demo }: { demo: Demo }) {
-  if (demo === "anuncio") return <Canais />;
+  if (demo === "anuncio") return <CasoAnuncio />;
   if (demo === "crescimento") return <Crescimento />;
   if (demo === "conversa") return <Conversa />;
   return <Ancora />;

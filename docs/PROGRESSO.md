@@ -1,5 +1,14 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-03 — casos reais com gráfico (Mercadão e Djana) ✅ NO AR
+- Números do Roberto: **Mercadão da Construção**, faturamento por mês de R$ 200 mil para R$ 500 mil em
+  3 meses; **Djana**, +80% de faturamento (sem período informado; o texto diz "com a Lone"). `CASOS` em
+  `content.ts`.
+- Aba Anúncio: "Resultado real" do Mercadão com gráfico de barras antes → 3 meses depois (2,5x) e link
+  para o depoimento do Diego. Substituiu o "Onde o seu cliente vê o anúncio".
+- Acima dos vídeos de depoimento: faixa com os dois casos (`CasosReais.tsx`), barras na proporção real.
+- Contrato (fidelidade, aviso prévio, conta de anúncio): o Roberto não quer falar disso no site.
+
 ## 2026-10-03 — melhorias da pesquisa de mercado (lote 1) ✅ NO AR
 Decisões do Roberto: prazo de resposta "menos de 4h" (ficou "em menos de 4 horas úteis", porque o
 time atende seg–sex 8h–18h), **sem preço no site**, CNPJ e endereço no site.

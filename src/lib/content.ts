@@ -193,6 +193,38 @@ export const ANCORA_EXEMPLO = {
 } as const;
 
 
+// Casos reais com número (Roberto, 03/10/2026: Mercadão "em 3 meses saiu de 200 para 500" e Djana
+// "crescimento de 80%", os dois em faturamento). Só o que ele informou: o Mercadão em R$ mil por mês;
+// a Djana em %, sem período (não informado). Os dois aparecem com nome nos depoimentos em vídeo.
+export const CASOS = [
+  {
+    cliente: "Mercadão da Construção",
+    ramo: "Material de construção",
+    depoimento: "Diego",
+    antes: 200,
+    depois: 500,
+    destaque: "R$ 200 mil → R$ 500 mil",
+    legenda: "de faturamento por mês, em 3 meses",
+    rotuloAntes: "Antes",
+    rotuloDepois: "3 meses depois",
+    valorAntes: "R$ 200 mil",
+    valorDepois: "R$ 500 mil",
+  },
+  {
+    cliente: "Djana",
+    ramo: "",
+    depoimento: "Igor",
+    antes: 100,
+    depois: 180,
+    destaque: "+80%",
+    legenda: "de faturamento com a Lone",
+    rotuloAntes: "Antes",
+    rotuloDepois: "Com a Lone",
+    valorAntes: "",
+    valorDepois: "+80%",
+  },
+] as const;
+
 // Depoimentos em vídeo: reels do @lonemidia escolhidos pelo Roberto (3 em 02/10/2026, mais 3 em
 // 03/10/2026), baixados do Instagram (720x1280, H.264) para tocar no próprio site. Nomes e empresas
 // vêm da legenda e da fala de cada vídeo; cidade só quando o vídeo ou a legenda diz.
