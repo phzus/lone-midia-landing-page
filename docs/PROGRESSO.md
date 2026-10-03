@@ -1,5 +1,9 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-03 — "Clientes Lone" virou "Alguns dos nossos clientes" ✅ NO AR
+- Título da seção de logos trocado a pedido do Roberto (com "clientes" em ênfase, como os outros
+  títulos); saiu o "Algumas das marcas:" do fim do texto, que ficou repetido.
+
 ## 2026-10-03 — 6 depoimentos, nova ordem do fim da página e rodapé enxuto ✅ NO AR
 - **Depoimentos:** +3 reels que o Roberto mandou — Diego (Mercadão da Construção), Kayo (Calábria
   Decorações, Iguaba Grande) e Lu (WT Shopping). Nomes pela fala/legenda de cada vídeo; cidade só

@@ -10,12 +10,14 @@ export function Clientes() {
       <Container>
         <div className="mx-auto max-w-3xl text-center">
           <Users className="mx-auto h-7 w-7 text-brand" aria-hidden="true" />
-          <h2 className="display mt-3 text-[clamp(2.1rem,4.4vw,3.25rem)] font-medium">Clientes Lone</h2>
+          <h2 className="display mt-3 text-[clamp(2.1rem,4.4vw,3.25rem)] font-medium">
+            {/* Roberto, 03/10/2026: era "Clientes Lone". */}
+            Alguns dos nossos <span className="enfase text-[#9db3ff]">clientes</span>
+          </h2>
           <div className="fio mx-auto mt-5 max-w-xl" />
           <p className="mt-5 text-lg text-ink-soft">
             Tem loja de piso, tinta e material de construção, distribuidora,
             farmácia de manipulação e contabilidade vendendo mais com a Lone.
-            Algumas das marcas:
           </p>
         </div>
 
