@@ -1,6 +1,5 @@
 import { Container } from "@/components/ui/Container";
 import { TestimonialCarousel } from "./TestimonialCarousel";
-import { CasosReais } from "./CasosReais";
 import { NotaGoogle } from "@/components/ui/NotaGoogle";
 
 export function Resultados() {
@@ -19,11 +18,8 @@ export function Resultados() {
             <NotaGoogle className="mt-3" />
           </div>
         </div>
-        <div className="mt-10">
-          <CasosReais />
-        </div>
       </Container>
-      <div className="mt-10">
+      <div className="mt-12">
         <TestimonialCarousel />
       </div>
     </section>

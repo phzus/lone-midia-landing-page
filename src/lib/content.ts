@@ -196,6 +196,7 @@ export const ANCORA_EXEMPLO = {
 // Casos reais com número (Roberto, 03/10/2026: Mercadão "em 3 meses saiu de 200 para 500" e Djana
 // "crescimento de 80%", os dois em faturamento). Só o que ele informou: o Mercadão em R$ mil por mês;
 // a Djana em %, sem período (não informado). Os dois aparecem com nome nos depoimentos em vídeo.
+// Hoje só o Mercadão aparece (aba Anúncio); a faixa com os dois acima dos vídeos saiu a pedido dele.
 export const CASOS = [
   {
     cliente: "Mercadão da Construção",

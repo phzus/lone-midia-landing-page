@@ -6,7 +6,8 @@
   `content.ts`.
 - Aba Anúncio: "Resultado real" do Mercadão com gráfico de barras antes → 3 meses depois (2,5x) e link
   para o depoimento do Diego. Substituiu o "Onde o seu cliente vê o anúncio".
-- Acima dos vídeos de depoimento: faixa com os dois casos (`CasosReais.tsx`), barras na proporção real.
+- ~~Acima dos vídeos de depoimento: faixa com os dois casos~~ → **retirada** no mesmo dia ("não gostei
+  muito, vamos retirar isso do site"). Fica só o caso do Mercadão na aba Anúncio.
 - Contrato (fidelidade, aviso prévio, conta de anúncio): o Roberto não quer falar disso no site.
 
 ## 2026-10-03 — melhorias da pesquisa de mercado (lote 1) ✅ NO AR
