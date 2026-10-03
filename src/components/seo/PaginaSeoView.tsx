@@ -302,8 +302,9 @@ function SecaoView({
                 <dt className="mt-2 text-sm leading-snug text-ink-soft">
                   {n.rotulo}
                   {n.fonte !== undefined && fontes?.[n.fonte] && (
-                    <a href="#fontes" className="ml-1 text-ink-mute hover:text-white" aria-label={`Fonte: ${fontes[n.fonte].editora}`}>
+                    <a href="#fontes" className="ml-1 text-ink-mute underline decoration-dotted underline-offset-2 hover:text-white">
                       [{n.fonte + 1}]
+                      <span className="sr-only"> fonte: {fontes[n.fonte].editora}</span>
                     </a>
                   )}
                 </dt>
