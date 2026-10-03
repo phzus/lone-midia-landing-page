@@ -15,8 +15,10 @@ const ok = (extra: Record<string, unknown> = {}) =>
 /**
  * Diagnóstico de configuração — diz quais destinos estão prontos, sem expor
  * nenhum valor secreto (só os NOMES das envs que faltam). Útil pra checar o deploy.
+ * Em produção responde só `{ ok: true }`: os nomes das envs não precisam ficar públicos.
  */
 export function GET() {
+  if (process.env.VERCEL_ENV === "production") return ok();
   const missing = (keys: string[]) => keys.filter((k) => !process.env[k]);
   const whatsapp = missing([
     "EVOLUTION_API_URL",
@@ -50,12 +52,17 @@ function hashIp(ip: string): string {
     .slice(0, 16);
 }
 
+// Em produção, sem NEXT_PUBLIC_SITE_URL na Vercel, vale o domínio oficial (antes a checagem ficava
+// desligada). www e sem www contam como o mesmo site.
 function originAllowed(req: Request): boolean {
-  const allowed = process.env.NEXT_PUBLIC_SITE_URL;
+  const allowed =
+    process.env.NEXT_PUBLIC_SITE_URL ??
+    (process.env.VERCEL_ENV === "production" ? "https://www.lonemidia.com" : undefined);
   const origin = req.headers.get("origin");
   if (!allowed || !origin) return true; // dev/local ou fetch same-origin sem header
   try {
-    return new URL(origin).host === new URL(allowed).host;
+    const host = (u: string) => new URL(u).host.replace(/^www\./, "");
+    return host(origin) === host(allowed);
   } catch {
     return false;
   }
@@ -81,13 +88,43 @@ async function verifyTurnstile(
   }
 }
 
+// Limite de reserva, na memória da função, enquanto o Upstash não está configurado (03/10/2026: sem
+// ele não havia limite nenhum, e cada envio vira mensagem no WhatsApp do time pela Evolution). Vale
+// por instância do servidor, então é aproximado, mas barra disparo em massa simples: 5 envios por
+// IP e 30 no total a cada 10 minutos, e o mesmo pedido repetido não é reenviado.
+const JANELA_MS = 10 * 60 * 1000;
+const enviosPorIp = new Map<string, number[]>();
+let enviosGerais: number[] = [];
+const pedidosRecentes = new Map<string, number>();
+
+function limiteLocal(ip: string): boolean {
+  const agora = Date.now();
+  const recentes = (lista: number[]) => lista.filter((t) => agora - t < JANELA_MS);
+  enviosGerais = recentes(enviosGerais);
+  const doIp = recentes(enviosPorIp.get(ip) ?? []);
+  if (doIp.length >= 5 || enviosGerais.length >= 30) return false;
+  doIp.push(agora);
+  enviosPorIp.set(ip, doIp);
+  enviosGerais.push(agora);
+  if (enviosPorIp.size > 5000) enviosPorIp.clear(); // não deixa o mapa crescer sem fim
+  return true;
+}
+
+function pedidoRepetido(id: string): boolean {
+  const agora = Date.now();
+  for (const [k, t] of pedidosRecentes) if (agora - t > JANELA_MS) pedidosRecentes.delete(k);
+  if (pedidosRecentes.has(id)) return true;
+  pedidosRecentes.set(id, agora);
+  return false;
+}
+
 // Rate-limit Upstash (instanciado só se as envs existirem)
 let ratelimit: { limit: (k: string) => Promise<{ success: boolean }> } | null =
   null;
 async function checkRateLimit(ip: string): Promise<boolean> {
   const url = process.env.UPSTASH_REDIS_REST_URL;
   const token = process.env.UPSTASH_REDIS_REST_TOKEN;
-  if (!url || !token) return true; // sem upstash → não limita (dev)
+  if (!url || !token) return limiteLocal(ip); // sem Upstash → limite na memória
   if (!ratelimit) {
     const { Ratelimit } = await import("@upstash/ratelimit");
     const { Redis } = await import("@upstash/redis");
@@ -164,8 +201,10 @@ export async function POST(req: Request) {
 
   // Anti-spam barato ANTES de trabalho caro → 200 falso (não revela bloqueio)
   if (typeof raw._gotcha === "string" && raw._gotcha.length > 0) return ok();
+  // _ts é o horário em que o formulário apareceu na tela: sem ele (envio feito fora do site) ou com
+  // menos de 2,5 s até o envio, é robô.
   const ts = Number(raw._ts);
-  if (Number.isFinite(ts) && Date.now() - ts < 2500) return ok();
+  if (!Number.isFinite(ts) || Date.now() - ts < 2500) return ok();
 
   const ip = getIp(req);
   if (!(await checkRateLimit(ip))) {
@@ -241,6 +280,9 @@ export async function POST(req: Request) {
       ambiente: process.env.VERCEL_ENV ?? "development",
     },
   };
+
+  // Mesmo e-mail + WhatsApp no mesmo dia já enviado há pouco (clique duplo, reenvio): não repete.
+  if (pedidoRepetido(id)) return ok({ id, degraded: false });
 
   const notification: LeadNotification = {
     id,

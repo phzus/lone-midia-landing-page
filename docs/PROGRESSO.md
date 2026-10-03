@@ -1,5 +1,27 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-03 — segurança: Next 16.3.8 e formulário blindado ✅ NO AR
+- **Next.js 16.2.7 → 16.3.8.** A versão antiga tinha falhas conhecidas, 3 críticas: execução remota de
+  código no `next/og` (que o site usa nas imagens de compartilhamento), na otimização de imagem com
+  AVIF e em servidor Windows; mais SSRF, DoS e cache confusion (altas e moderadas). Consulta feita
+  direto na base de vulnerabilidades do npm (o projeto usa bun.lock; `npm audit` sem lockfile não
+  audita nada). `bun.lock` atualizado com `npx bun@1.3.14 install` (sem bun instalado no Mac);
+  build de produção local passou.
+- **/api/lead:**
+  - Sem Upstash e sem Turnstile na Vercel, não havia limite nenhum de envios. Agora há limite na
+    memória da função: 5 por IP e 30 no total a cada 10 min.
+  - O mesmo pedido repetido não é reenviado.
+  - `_ts` virou obrigatório: sem ele, o envio é descartado em silêncio.
+  - A origem é checada em produção mesmo sem `NEXT_PUBLIC_SITE_URL` (www e sem www contam como o
+    mesmo site).
+  - `GET` em produção responde só `{ ok: true }`: antes mostrava os nomes das envs configuradas.
+- Testado na prévia só com envios barrados (sem `_ts`, inválidos): 422 × 5 e 429 no 6º.
+- **Ainda recomendado:** Turnstile (chaves no Cloudflare da Lone) ou Upstash, para limite de verdade
+  entre instâncias.
+- **Disco do Mac lotou durante a auditoria** (1,6 GB livres). Foram limpos o cache do npm (3,6 GB) e os
+  arquivos temporários da sessão; ficaram 5,4 GB livres. A causa de fundo é o WhatsApp (memória do
+  Roberto).
+
 ## 2026-10-03 — casos reais com gráfico (Mercadão e Djana) ❌ RETIRADOS no mesmo dia
 - Números do Roberto: **Mercadão da Construção**, faturamento por mês de R$ 200 mil para R$ 500 mil em
   3 meses; **Djana**, +80% de faturamento (sem período informado; o texto diz "com a Lone"). `CASOS` em
