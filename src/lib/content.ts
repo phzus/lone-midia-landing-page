@@ -199,7 +199,7 @@ export const ANCORA_EXEMPLO = {
 export const TESTIMONIAL_VIDEOS = [
   {
     src: "/depoimentos/bazar-ribeiro.mp4",
-    poster: "/depoimentos/bazar-ribeiro.jpg",
+    poster: "/depoimentos/bazar-ribeiro.webp",
     name: "Paulo César",
     company: "Bazar Ribeiro",
     cidade: "Saquarema e Maricá",
@@ -207,7 +207,7 @@ export const TESTIMONIAL_VIDEOS = [
   },
   {
     src: "/depoimentos/hentzy-acabamentos.mp4",
-    poster: "/depoimentos/hentzy-acabamentos.jpg",
+    poster: "/depoimentos/hentzy-acabamentos.webp",
     name: "Vitória",
     company: "Hentzy Acabamentos",
     cidade: "Rio das Ostras",
@@ -215,7 +215,7 @@ export const TESTIMONIAL_VIDEOS = [
   },
   {
     src: "/depoimentos/djana.mp4",
-    poster: "/depoimentos/djana.jpg",
+    poster: "/depoimentos/djana.webp",
     name: "Igor",
     company: "Djana",
     cidade: "",
@@ -223,7 +223,7 @@ export const TESTIMONIAL_VIDEOS = [
   },
   {
     src: "/depoimentos/mercadao-da-construcao.mp4",
-    poster: "/depoimentos/mercadao-da-construcao.jpg",
+    poster: "/depoimentos/mercadao-da-construcao.webp",
     name: "Diego", // "Meu nome é Diego" (fala) e legenda do reel
     company: "Mercadão da Construção",
     cidade: "",
@@ -231,7 +231,7 @@ export const TESTIMONIAL_VIDEOS = [
   },
   {
     src: "/depoimentos/calabria-decoracoes.mp4",
-    poster: "/depoimentos/calabria-decoracoes.jpg",
+    poster: "/depoimentos/calabria-decoracoes.webp",
     name: "Kayo", // legenda: "o depoimento do Kayo", "a maior loja de móveis de Iguaba"
     company: "Calábria Decorações",
     cidade: "Iguaba Grande",
@@ -239,7 +239,7 @@ export const TESTIMONIAL_VIDEOS = [
   },
   {
     src: "/depoimentos/wt-shopping.mp4",
-    poster: "/depoimentos/wt-shopping.jpg",
+    poster: "/depoimentos/wt-shopping.webp",
     name: "Lu", // fala do Roberto no vídeo: "o que a Lu aqui da WT"
     company: "WT Shopping",
     cidade: "",

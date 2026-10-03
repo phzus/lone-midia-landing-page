@@ -1,5 +1,15 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-03 — consertos da auditoria: Meta, robots.txt e peso da página ✅ NO AR
+- **API de Conversões da Meta estava bloqueada pelo próprio site.** O Pixel da Lone (1486183085339158)
+  tem um gateway da API de Conversões ("openbridge" na config do Pixel: um endereço na AWS e outro no
+  Google Cloud), e a CSP do `next.config.ts` não liberava os dois no `connect-src`. Resultado: só o
+  envio pelo navegador chegava na Meta. Liberados os dois endereços.
+- `robots.txt` sem a diretiva `Host` (não é padrão; o Lighthouse marcava o arquivo como inválido).
+- Capas dos 6 vídeos em WebP (~370 → ~235 KB) e as duas artes com cópia de 960 px para o celular
+  (~200 → ~45 KB cada), escolhida pelo navegador via `srcSet` em `ArteBanner.tsx`.
+- Lighthouse antes (celular): desempenho 83, acessibilidade 100, boas práticas 75, SEO 92.
+
 ## 2026-10-03 — aba Anúncio: "Onde o seu cliente vê o anúncio" ✅ NO AR
 - O "Resultado do mês" fictício saiu: o Roberto achou "sem sentido". Pesquisa em 13 agências (V4,
   Agência Mestre, Nagase, Case, Monks, Construmarketing, Criativando, Mix7, Upster, KlientBoost,
