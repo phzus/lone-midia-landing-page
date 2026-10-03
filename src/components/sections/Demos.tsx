@@ -5,7 +5,7 @@ import {
   ANCORA_EXEMPLO,
   CONVERSA_EXEMPLO,
   CRESCIMENTO_EXEMPLO,
-  RELATORIO_EXEMPLO,
+  FUNIL_EXEMPLO,
   type Demo,
 } from "@/lib/content";
 
@@ -25,30 +25,39 @@ function Cartao({ titulo, rotulo, children }: { titulo: string; rotulo: string; 
   );
 }
 
-function Relatorio() {
-  const total = RELATORIO_EXEMPLO.reduce((s, r) => s + r.leads, 0);
+// Reais sem centavos quando o valor é inteiro (R$ 1.000), com centavos quando não é (R$ 12,50).
+const reais = (v: number) => {
+  const casas = v % 1 ? 2 : 0;
+  return v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", minimumFractionDigits: casas, maximumFractionDigits: casas });
+};
+
+function Funil() {
+  const { investimento, custoPorConversa, taxaFechamento, ticketMedio } = FUNIL_EXEMPLO;
+  const conversas = Math.round(investimento / custoPorConversa);
+  const vendas = Math.round(conversas * taxaFechamento);
+  const etapas = [
+    { valor: reais(investimento), rotulo: "investidos no anúncio", detalhe: "Meta e Google", largura: "w-full", cor: "bg-[#e6ecff] text-night" },
+    { valor: `${conversas} mensagens`, rotulo: "no WhatsApp", detalhe: `${reais(custoPorConversa)} cada`, largura: "w-[93%] sm:w-[86%]", cor: "bg-[#9db3ff] text-night" },
+    { valor: `${vendas} vendas`, rotulo: "fechadas", detalhe: `${Math.round(taxaFechamento * 100)}% das conversas`, largura: "w-[86%] sm:w-[72%]", cor: "bg-brand text-white" },
+  ];
   return (
-    <Cartao titulo="Relatório da semana" rotulo="Exemplo">
-      <table className="mt-4 w-full text-left text-sm">
-        <thead className="text-xs uppercase tracking-[0.06em] text-[#5a6380]">
-          <tr>
-            <th className="pb-2 font-semibold">Campanha</th>
-            <th className="pb-2 text-right font-semibold">Leads</th>
-            <th className="pb-2 text-right font-semibold">Custo por lead</th>
-          </tr>
-        </thead>
-        <tbody className="tabular-nums">
-          {RELATORIO_EXEMPLO.map((r) => (
-            <tr key={r.campanha} className="border-t border-[#eef1f8]">
-              <td className="py-2.5 font-medium">{r.campanha}</td>
-              <td className="py-2.5 text-right">{r.leads}</td>
-              <td className="py-2.5 text-right">{r.custo}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-      <p className="mt-4 rounded-md bg-brand px-4 py-2.5 text-sm font-semibold text-white">
-        {total} leads na semana, com a origem de cada um no CRM
+    <Cartao titulo="Do anúncio à venda, em um mês" rotulo="Exemplo">
+      <ol className="mt-5 space-y-2" aria-label="Funil do anúncio à venda">
+        {etapas.map((e) => (
+          <li
+            key={e.rotulo}
+            className={`mx-auto flex min-h-14 items-center justify-between gap-3 rounded-lg px-3 py-2 sm:px-4 ${e.largura} ${e.cor}`}
+          >
+            <span className="leading-tight">
+              <span className="block whitespace-nowrap text-base font-semibold tabular-nums min-[360px]:text-lg sm:text-xl">{e.valor}</span>
+              <span className="block text-xs opacity-80">{e.rotulo}</span>
+            </span>
+            <span className="min-w-0 text-right text-xs font-medium tabular-nums opacity-80">{e.detalhe}</span>
+          </li>
+        ))}
+      </ol>
+      <p className="mt-4 rounded-md bg-night px-4 py-2.5 text-sm font-semibold text-white">
+        {reais(vendas * ticketMedio)} em vendas, com a origem de cada uma no CRM
       </p>
     </Cartao>
   );
@@ -180,7 +189,7 @@ function Ancora() {
 }
 
 export function DemoSolucao({ demo }: { demo: Demo }) {
-  if (demo === "relatorio") return <Relatorio />;
+  if (demo === "funil") return <Funil />;
   if (demo === "crescimento") return <Crescimento />;
   if (demo === "conversa") return <Conversa />;
   return <Ancora />;
