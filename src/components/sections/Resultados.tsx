@@ -1,5 +1,6 @@
 import { Container } from "@/components/ui/Container";
 import { TestimonialCarousel } from "./TestimonialCarousel";
+import { NotaGoogle } from "@/components/ui/NotaGoogle";
 
 export function Resultados() {
   return (
@@ -9,10 +10,13 @@ export function Resultados() {
           <h2 className="display text-[clamp(2.1rem,4.4vw,3.25rem)] font-medium">
             O que nossos <span className="enfase text-[#9db3ff]">clientes</span> falam
           </h2>
-          <p className="max-w-xl text-lg leading-relaxed text-ink-soft">
-            Depoimentos gravados na empresa de cada cliente e publicados no nosso
-            Instagram: o que mudou nas vendas depois da Lone.
-          </p>
+          <div>
+            <p className="max-w-xl text-lg leading-relaxed text-ink-soft">
+              Depoimentos gravados na empresa de cada cliente e publicados no nosso
+              Instagram: o que mudou nas vendas depois da Lone.
+            </p>
+            <NotaGoogle className="mt-3" />
+          </div>
         </div>
       </Container>
       <div className="mt-12">

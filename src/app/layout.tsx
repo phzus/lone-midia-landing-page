@@ -95,6 +95,16 @@ const orgJsonLd = {
   image: `${SITE.url}/og.jpg`,
   logo: `${SITE.url}/brand/logo.png`,
   priceRange: "Sob consulta",
+  legalName: SITE.razaoSocial,
+  taxID: SITE.cnpj,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: `${SITE.endereco.rua}, ${SITE.endereco.bairro}`,
+    addressLocality: SITE.endereco.cidade,
+    addressRegion: SITE.endereco.uf,
+    postalCode: SITE.endereco.cep,
+    addressCountry: "BR",
+  },
   areaServed: CIDADES_LAGOS.map((c) => ({ "@type": "City", name: c.nome })),
   knowsAbout: ["tráfego pago", "Meta Ads", "Google Ads", "social media", "consultoria comercial", "CRM para WhatsApp"],
   hasOfferCatalog: {

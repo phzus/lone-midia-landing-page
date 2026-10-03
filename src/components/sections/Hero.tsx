@@ -2,6 +2,7 @@ import Image from "next/image";
 import { CircleCheck } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { FormularioCartao } from "@/components/FormularioCartao";
+import { NotaGoogle } from "@/components/ui/NotaGoogle";
 import { CLIENTES } from "@/lib/content";
 
 const PONTOS = [
@@ -41,6 +42,7 @@ export function Hero() {
             sua empresa vender mais. Já são mais de R$ 70 milhões em faturamento gerado
             para os nossos clientes.
           </p>
+          <NotaGoogle className="mt-4" />
         </div>
 
         <FormularioCartao className="lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center" />

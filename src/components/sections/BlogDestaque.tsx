@@ -43,8 +43,9 @@ export function BlogDestaque() {
           </Link>
 
           <ul className="flex flex-col gap-5">
-            {lista.map((p) => (
-              <li key={p.slug}>
+            {/* No celular, só 2 da lista (a home tinha ~15 telas; o resto está em "Ver todos os posts"). */}
+            {lista.map((p, i) => (
+              <li key={p.slug} className={i >= 2 ? "max-lg:hidden" : undefined}>
                 <Link href={`/blog/${p.slug}`} className="group flex gap-4">
                   <CapaPost
                     post={p}

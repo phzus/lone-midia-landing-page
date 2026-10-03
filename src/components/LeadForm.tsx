@@ -5,11 +5,13 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { Turnstile } from "@marsidev/react-turnstile";
 import { Loader2, CheckCircle2, ShieldCheck } from "lucide-react";
+import { WhatsAppIcon } from "@/components/ui/BrandIcons";
 import Link from "next/link";
 import { z } from "zod";
 import { leadSchema, type Attribution } from "@/lib/lead-schema";
 import { SEGMENTOS, FATURAMENTO_FAIXAS } from "@/lib/content";
 import { trackLead } from "@/lib/pixel";
+import { SITE, whatsappHref } from "@/lib/site";
 import { cn } from "@/lib/cn";
 
 type FormValues = z.input<typeof leadSchema>;
@@ -42,7 +44,8 @@ export function LeadForm() {
     mode: "onTouched",
   });
 
-  const [done, setDone] = useState(false);
+  // Depois do envio guarda nome e empresa para a mensagem pronta do "Falar agora no WhatsApp".
+  const [done, setDone] = useState<{ nome: string; empresa: string } | null>(null);
   const [token, setToken] = useState<string | null>(null);
   const [formError, setFormError] = useState<string | null>(null);
   const renderedAt = useRef<number>(0);
@@ -100,7 +103,7 @@ export function LeadForm() {
 
       if (res.ok && json.ok) {
         trackLead(json.id ?? "lead", data.segmento);
-        setDone(true);
+        setDone({ nome: data.nomeCompleto.split(" ")[0], empresa: data.empresa });
         return;
       }
       if (res.status === 422 && json.fields) {
@@ -127,9 +130,20 @@ export function LeadForm() {
           Recebemos seu pedido!
         </h3>
         <p className="mt-3 max-w-sm text-[#4a5270]">
-          Um especialista vai analisar seu cenário e te chamar em até 48h pelo
-          WhatsApp. Fica de olho.
+          Um especialista vai analisar seu cenário e te chamar no WhatsApp {SITE.prazoResposta}.
         </p>
+        {/* Lead quente não espera: quem quiser já abre a conversa com o pedido identificado. */}
+        <a
+          href={whatsappHref(
+            `Oi! Sou ${done.nome}, da ${done.empresa}. Acabei de pedir o diagnóstico gratuito pelo site da Lone.`,
+          )}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-6 inline-flex min-h-12 items-center gap-2 rounded-md bg-[#25D366] px-6 py-3 font-semibold text-white transition hover:bg-[#1eb957]"
+        >
+          <WhatsAppIcon className="h-5 w-5" />
+          Falar agora no WhatsApp
+        </a>
       </div>
     );
   }
@@ -347,7 +361,7 @@ export function LeadForm() {
 
       <p className="flex items-center justify-center gap-1.5 text-center text-xs text-[#5a6380]">
         <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
-        Resposta em até 48h. Sem custo e sem compromisso.
+        Resposta {SITE.prazoResposta}. Sem custo e sem compromisso.
       </p>
     </form>
   );

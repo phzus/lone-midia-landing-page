@@ -19,6 +19,26 @@ export const SITE = {
     "Olá! Vim pelo site da Lone Mídia e quero meu diagnóstico gratuito.",
   // âncoracrm.com em punycode — o domínio com acento quebra em alguns apps.
   ancoraUrl: "https://xn--ncoracrm-hza.com",
+  // Dados da empresa: os mesmos dos contratos (lone-os, lib/contracts/contratada.ts) e da ficha do
+  // Google. Nome, endereço e telefone iguais em todo lugar ajudam a busca local.
+  razaoSocial: "LM Assessoria e Marketing Ltda",
+  cnpj: "62.074.361/0001-30",
+  endereco: {
+    rua: "Av. Getúlio Vargas, 221, sala 403",
+    bairro: "Centro",
+    cidade: "Araruama",
+    uf: "RJ",
+    cep: "28979-129",
+  },
+  // Nota da ficha do Google conferida em 02/10/2026. Atualizar quando mudar (docs/PERFIL-GOOGLE.md).
+  google: {
+    nota: "4,8",
+    avaliacoes: 18,
+    url: "https://www.google.com/maps/search/?api=1&query=Lone%20M%C3%ADdia%20Araruama",
+  },
+  // Prazo prometido para o primeiro contato depois do formulário (Roberto, 03/10/2026: "menos de
+  // 4h"). "Úteis" porque o time atende de segunda a sexta, das 8h às 18h (horário da ficha do Google).
+  prazoResposta: "em menos de 4 horas úteis",
 } as const;
 
 export function whatsappHref(

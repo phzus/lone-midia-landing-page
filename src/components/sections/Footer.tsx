@@ -31,7 +31,13 @@ export function Footer({ ctaHref = "/#formulario", chamada = true }: { ctaHref?:
           <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-5">
               <Image src="/brand/logo.png" alt="Lone Mídia" width={220} height={42} className="h-auto w-[160px]" />
-              <p className="text-sm text-ink-soft">Assessoria de marketing e vendas da Região dos Lagos.</p>
+              <div className="text-sm">
+                <p className="text-ink-soft">Assessoria de marketing e vendas da Região dos Lagos.</p>
+                {/* Mesmo endereço da ficha do Google e dos contratos. */}
+                <p className="text-ink-mute">
+                  {SITE.endereco.rua} · {SITE.endereco.bairro}, {SITE.endereco.cidade}/{SITE.endereco.uf}
+                </p>
+              </div>
             </div>
             <ul className="flex flex-wrap gap-x-6 gap-y-1 text-sm">
               <li>
@@ -76,7 +82,9 @@ export function Footer({ ctaHref = "/#formulario", chamada = true }: { ctaHref?:
           </nav>
 
           <div className="mt-8 flex flex-col gap-2 border-t border-white/10 pt-5 text-sm text-ink-mute sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6">
-            <p>Lone Mídia © {new Date().getFullYear()}</p>
+            <p>
+              Lone Mídia © {new Date().getFullYear()} · {SITE.razaoSocial} · CNPJ {SITE.cnpj}
+            </p>
             <Link href="/politica-de-privacidade" className="inline-flex min-h-10 items-center hover:text-white">
               Política de Privacidade
             </Link>

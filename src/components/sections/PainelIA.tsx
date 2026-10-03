@@ -117,7 +117,11 @@ export function PainelIA() {
             ))}
           </ul>
         </div>
-        <PainelExemplo />
+        {/* Painel de exemplo (fictício) só no desktop: no celular ocupava ~600 px de dado inventado.
+            Trocar por print real do relatório semanal, com valores ocultos (docs/MELHORIAS-2026-10.md). */}
+        <div className="max-lg:hidden">
+          <PainelExemplo />
+        </div>
       </Container>
     </section>
   );

@@ -222,7 +222,7 @@ export default async function PostPage({ params }: Props) {
               </p>
               <p className="mt-3 text-ink-soft">
                 O diagnóstico é gratuito e leva menos de um minuto para pedir. A gente te chama
-                no WhatsApp em até 48 horas.
+                no WhatsApp {SITE.prazoResposta}.
               </p>
               <div className="mt-6">
                 <Button href="/#formulario" size="lg">

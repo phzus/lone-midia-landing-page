@@ -271,7 +271,7 @@ export const DUVIDAS = [
   {
     pergunta: "Em quanto tempo vocês respondem?",
     resposta:
-      "Em até 48 horas um especialista te chama no WhatsApp. Se preferir adiantar, o nosso WhatsApp está no fim da página.",
+      "Em menos de 4 horas úteis (de segunda a sexta, das 8h às 18h) um especialista te chama no WhatsApp. Depois de enviar o formulário, você também pode abrir a conversa na hora.",
   },
 ] as const;
 

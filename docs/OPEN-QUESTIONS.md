@@ -61,7 +61,7 @@
 - **Faixas de "Faturamento mensal"** — atuais: <100k / 100–300k / 300–500k / 500k–1mi / >1mi.
 
 ## LGPD / jurídico (antes do go-live)
-- **Dados do controlador** — razão social/CNPJ da Lone Mídia, contato do encarregado (DPO) → completar `/politica-de-privacidade`.
+- ~~**Dados do controlador**~~ → **RESOLVIDO (03/10/2026):** LM Assessoria e Marketing Ltda, CNPJ 62.074.361/0001-30, na política e no rodapé; canal do titular = e-mail da Lone.
 - **Prazo de retenção** de leads (sugerido 12–24 meses).
 
 ## Resolvidas (2026-06-05)

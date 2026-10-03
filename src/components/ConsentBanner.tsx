@@ -21,10 +21,11 @@ export function ConsentBanner() {
   };
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-[70] p-4 sm:p-5">
-      <div className="mx-auto flex max-w-3xl border border-brand/50 bg-panel shadow-[0_16px_40px_-16px_rgba(0,0,0,0.8)] flex-col gap-4 rounded-2xl p-5 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-sm leading-relaxed text-ink-soft">
-          Usamos cookies para medir as visitas e melhorar nossos anúncios. Você decide.{" "}
+    // Faixa fina (03/10/2026): a versão em cartão cobria o formulário na primeira tela do celular.
+    <div className="fixed inset-x-0 bottom-0 z-[70] p-2 sm:p-4">
+      <div className="mx-auto flex max-w-3xl items-center justify-between gap-3 rounded-xl border border-brand/50 bg-panel px-4 py-2.5 shadow-[0_16px_40px_-16px_rgba(0,0,0,0.8)] sm:gap-5 sm:px-5 sm:py-3">
+        <p className="text-xs leading-snug text-ink-soft sm:text-sm">
+          Usamos cookies para medir as visitas.{" "}
           <Link
             href="/politica-de-privacidade"
             className="text-brand-ink underline underline-offset-2"
@@ -33,18 +34,18 @@ export function ConsentBanner() {
           </Link>
           .
         </p>
-        <div className="flex shrink-0 gap-3">
+        <div className="flex shrink-0 gap-2">
           <button
             type="button"
             onClick={() => decide("denied")}
-            className="min-h-11 rounded-full border border-white/15 px-5 py-2.5 text-sm font-semibold text-ink-soft transition hover:bg-white/5"
+            className="min-h-10 rounded-full border border-white/15 px-3.5 py-2 text-xs font-semibold text-ink-soft transition hover:bg-white/5 sm:px-5 sm:text-sm"
           >
             Recusar
           </button>
           <button
             type="button"
             onClick={() => decide("granted")}
-            className="min-h-11 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-hi"
+            className="min-h-10 rounded-full bg-brand px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-brand-hi sm:px-5 sm:text-sm"
           >
             Aceitar
           </button>

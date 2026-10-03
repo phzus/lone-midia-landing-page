@@ -49,12 +49,10 @@ export default function PoliticaPrivacidade() {
                 1. Quem somos (Controlador)
               </h2>
               <p className="mt-2">
-                {SITE.name} é a controladora dos dados coletados neste site.
-                Contato: {SITE.email}.{" "}
-                <span className="text-ink-mute">
-                  {/* PLACEHOLDER — confirmar razão social, CNPJ e encarregado/DPO (ver docs/OPEN-QUESTIONS) */}
-                  (Razão social, CNPJ e encarregado de dados a confirmar.)
-                </span>
+                {SITE.name} ({SITE.razaoSocial}, CNPJ {SITE.cnpj}), com sede na{" "}
+                {SITE.endereco.rua}, {SITE.endereco.bairro}, {SITE.endereco.cidade}/{SITE.endereco.uf},
+                CEP {SITE.endereco.cep}, é a controladora dos dados coletados neste site. Para falar
+                sobre os seus dados, escreva para {SITE.email}.
               </p>
             </section>
 

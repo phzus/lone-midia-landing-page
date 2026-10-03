@@ -1,5 +1,20 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-10-03 — melhorias da pesquisa de mercado (lote 1) ✅ NO AR
+Decisões do Roberto: prazo de resposta "menos de 4h" (ficou "em menos de 4 horas úteis", porque o
+time atende seg–sex 8h–18h), **sem preço no site**, CNPJ e endereço no site.
+- **Prazo** em `SITE.prazoResposta`, usado no formulário, na FAQ, na tela pós-envio, no fim dos posts e
+  na chamada final. **A arte "Pronto para vender mais" ainda diz "em até 48h"**: o designer precisa refazer.
+- **Tela pós-envio** com "Falar agora no WhatsApp": mensagem pronta com primeiro nome e empresa.
+- **Nota do Google** (`NotaGoogle`, `SITE.google`: 4,8 · 18 avaliações, conferida em 02/10) no topo e
+  nos depoimentos; a última estrela é parcial (não arredonda para 5). Atualizar quando a nota mudar.
+- **Como funciona** em 4 passos (nova seção depois das soluções), só com entregáveis que existem.
+- **Rodapé e política de privacidade** com LM Assessoria e Marketing Ltda, CNPJ 62.074.361/0001-30 e
+  endereço (os mesmos dos contratos do lone-os). JSON-LD ganhou `legalName`, `taxID` e `address`.
+- **Aviso de cookies** em faixa fina (o cartão cobria o formulário no celular).
+- **Celular mais curto**: blog com 2 posts na lista; painel fictício só no desktop.
+- Pendentes de dado: casos com número (Mercadão e Djana: falta a unidade e o período), selos.
+
 ## 2026-10-03 — consertos da auditoria: Meta, robots.txt e peso da página ✅ NO AR
 - **API de Conversões da Meta estava bloqueada pelo próprio site.** O Pixel da Lone (1486183085339158)
   tem um gateway da API de Conversões ("openbridge" na config do Pixel: um endereço na AWS e outro no

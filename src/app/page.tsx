@@ -3,6 +3,7 @@ import { Hero } from "@/components/sections/Hero";
 import { Solucoes } from "@/components/sections/Solucoes";
 import { FaixaSocios } from "@/components/sections/FaixaSocios";
 import { PainelIA } from "@/components/sections/PainelIA";
+import { ComoFunciona } from "@/components/sections/ComoFunciona";
 import { Clientes } from "@/components/sections/Clientes";
 import { SetoresFaixa } from "@/components/sections/SetoresFaixa";
 import { RegiaoLagos } from "@/components/sections/RegiaoLagos";
@@ -23,6 +24,7 @@ export default function Home() {
         <Hero />
         <FaixaSocios />
         <Solucoes />
+        <ComoFunciona />
         <PainelIA />
         <Clientes />
         <SetoresFaixa />
