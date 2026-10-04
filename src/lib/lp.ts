@@ -13,7 +13,7 @@ export const VERSOES = {
     titulo: "Marketing que vira venda na sua empresa",
     enfase: "vira venda",
     subtitulo:
-      "Somos da Região dos Lagos e atendemos de Maricá a Macaé. No diagnóstico gratuito, um especialista olha seus anúncios, seu Instagram e o seu atendimento no WhatsApp e mostra o que mudar para vender mais.",
+      "Somos da Região dos Lagos e atendemos de Maricá a Macaé. No diagnóstico gratuito, uma conversa de 30 minutos por vídeo, um especialista olha seus anúncios, seu Instagram e o seu atendimento no WhatsApp e mostra o que mudar para vender mais.",
     segmento: undefined,
     primeiro: [] as readonly string[],
   },
@@ -66,6 +66,8 @@ export const MOTIVOS = [
   "Sócios formados no Subido PRO e no G4 Traction",
 ] as const;
 
+// Formato do diagnóstico (Roberto, 03/10/2026): conversa de 30 minutos por vídeo. Quem fatura abaixo
+// de R$ 100 mil recebe a mesma tela e o mesmo WhatsApp depois do envio (decisão dele, mesmo dia).
 export const DUVIDAS_LP = [
   {
     pergunta: "O diagnóstico é gratuito mesmo?",
@@ -74,7 +76,7 @@ export const DUVIDAS_LP = [
   {
     pergunta: "O que eu recebo no diagnóstico?",
     resposta:
-      "Um especialista olha seus anúncios, seu Instagram e o seu atendimento no WhatsApp e te mostra o que está travando as vendas e o que mudar primeiro, com um plano e a verba que faz sentido para a sua meta.",
+      "Uma conversa de 30 minutos por vídeo com um especialista da Lone. Ele olha seus anúncios, seu Instagram e o seu atendimento no WhatsApp e te mostra o que está travando as vendas e o que mudar primeiro, com um plano e a verba que faz sentido para a sua meta.",
   },
   {
     pergunta: "Pra que tipo de empresa é?",

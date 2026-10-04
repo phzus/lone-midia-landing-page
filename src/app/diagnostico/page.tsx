@@ -46,6 +46,7 @@ export default async function Diagnostico({ searchParams }: { searchParams: Prom
               O que um especialista olha <span className="enfase text-[#9db3ff]">na sua empresa</span>
             </>
           }
+          texto="Numa conversa de 30 minutos por vídeo, gratuita e sem compromisso, ele analisa:"
           itens={DIAGNOSTICO_ITENS}
         />
         <ComoFunciona />

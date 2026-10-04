@@ -251,7 +251,7 @@ export const DUVIDAS = [
   {
     pergunta: "O diagnóstico é gratuito mesmo?",
     resposta:
-      "É. Um especialista olha seus anúncios, seu Instagram e seu atendimento e te mostra o que mudar pra vender mais. Sem custo e sem compromisso de contratar.",
+      "É. Numa conversa de 30 minutos por vídeo, um especialista olha seus anúncios, seu Instagram e seu atendimento e te mostra o que mudar pra vender mais. Sem custo e sem compromisso de contratar.",
   },
   {
     pergunta: "O que a Lone faz, na prática?",

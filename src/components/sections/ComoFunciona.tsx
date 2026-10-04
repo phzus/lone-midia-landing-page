@@ -6,7 +6,7 @@ import { SITE } from "@/lib/site";
 const PASSOS = [
   {
     titulo: "Diagnóstico gratuito",
-    texto: `Você preenche o formulário e um especialista te chama no WhatsApp ${SITE.prazoResposta}. Olhamos seus anúncios, seu Instagram e seu atendimento.`,
+    texto: `Você preenche o formulário e um especialista te chama no WhatsApp ${SITE.prazoResposta} para uma conversa de 30 minutos por vídeo sobre seus anúncios, seu Instagram e seu atendimento.`,
   },
   {
     titulo: "Plano com meta de venda",

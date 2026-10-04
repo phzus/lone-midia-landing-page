@@ -10,6 +10,7 @@ export function LpArteTexto({
   alt,
   kicker,
   titulo,
+  texto,
   itens,
   extra,
   inverter = false,
@@ -19,6 +20,7 @@ export function LpArteTexto({
   alt: string;
   kicker: string;
   titulo: React.ReactNode;
+  texto?: string;
   itens: readonly string[];
   extra?: React.ReactNode;
   inverter?: boolean;
@@ -45,6 +47,7 @@ export function LpArteTexto({
           <h2 id={`${id}-titulo`} className="display mt-4 text-[clamp(2rem,3.8vw,2.75rem)] font-medium">
             {titulo}
           </h2>
+          {texto && <p className="mt-4 text-lg leading-relaxed text-ink-soft">{texto}</p>}
           <ul className="mt-7 space-y-4">
             {itens.map((i) => (
               <li key={i} className="flex items-start gap-3 text-lg text-white">

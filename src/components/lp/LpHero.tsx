@@ -24,7 +24,7 @@ export function LpHero({
 }) {
   const logos = VITRINE.map((n) => CLIENTES.find((c) => c.nome === n)).filter((c) => c !== undefined);
   const pontos = [
-    "Diagnóstico gratuito e sem compromisso",
+    "Diagnóstico gratuito: conversa de 30 minutos por vídeo",
     `Um especialista te chama no WhatsApp ${SITE.prazoResposta}`,
     "Mais de R$ 70 milhões gerados para os nossos clientes",
   ];

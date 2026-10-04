@@ -7,9 +7,9 @@
 
 ## Endereço
 - **`diagnostico.lonemidia.com`**: a regra `rewrites` do `next.config.ts` leva o "/" desse host para
-  `/diagnostico`. O domínio já está no projeto da Vercel. **Falta o DNS no Cloudflare:** `A
-  diagnostico 76.76.21.21`, com o proxy desligado (nuvem cinza). A conta é do Roberto, e o login dele
-  tinha expirado no Chrome.
+  `/diagnostico`. O domínio está no projeto da Vercel, e o DNS foi criado no Cloudflare em 03/10:
+  `A diagnostico 76.76.21.21`, Somente DNS (nuvem cinza). Feito pelo Chrome do Roberto, depois de ele
+  entrar na conta.
 - A mesma página responde em **`www.lonemidia.com/diagnostico`**, que serve de endereço provisório.
 - Versões por ramo pelo link do anúncio:
   - `?ramo=construcao`: abre na etapa 2 com "Material de construção" marcado; os depoimentos de
@@ -76,8 +76,8 @@ para vender mais" não entrou porque ainda diz "48h".
   (por isso as versões por ramo), a velocidade e o celular.
 
 ## Pendências
-- Registro de DNS no Cloudflare (acima).
-- O que exatamente o diagnóstico entrega (formato e duração). A pesquisa mostrou que as melhores
-  páginas dizem isso; o time precisa definir.
-- O que fazer com quem fatura abaixo de R$ 100 mil: hoje recebe a mesma tela e o mesmo WhatsApp.
+- ~~Formato do diagnóstico~~ → **decidido (03/10):** conversa de 30 minutos por vídeo, citada no topo,
+  na seção do diagnóstico, no "Como funciona" e nas FAQs (página de anúncio e home).
+- ~~Abaixo de R$ 100 mil~~ → **decidido (03/10):** recebe a mesma tela e o mesmo WhatsApp.
+- ~~DNS~~ → **feito (03/10):** registro `A diagnostico 76.76.21.21` (Somente DNS) criado no Cloudflare.
 - A arte "Pronto para vender mais" com "menos de 4 horas úteis", para poder entrar aqui.
