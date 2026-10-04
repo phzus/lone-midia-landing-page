@@ -22,4 +22,11 @@ export function trackLead(eventId: string, segmento?: string): void {
   );
 }
 
+/** Clique em "Falar agora no WhatsApp" depois do cadastro: evento padrão "Contact" da Meta. */
+export function trackContact(): void {
+  if (typeof window === "undefined") return;
+  window.gtag?.("event", "contact", { method: "whatsapp" });
+  window.fbq?.("track", "Contact", { content_name: "WhatsApp pos-formulario" });
+}
+
 export {};

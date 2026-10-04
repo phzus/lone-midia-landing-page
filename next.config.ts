@@ -40,6 +40,20 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   // Post renomeado em 02/10/2026 (a página /marketing-para/lojas-de-material-de-construcao
   // ficou com a busca comercial; o post mira "ideias de marketing…").
+  // Página de anúncio (03/10/2026): quem chega em diagnostico.lonemidia.com vê /diagnostico. A mesma
+  // página responde em www.lonemidia.com/diagnostico (útil para testar antes do DNS). Os outros
+  // endereços no subdomínio mostram o site normal, com canonical apontando para o www.
+  async rewrites() {
+    return {
+      beforeFiles: [
+        {
+          source: "/",
+          has: [{ type: "host", value: "diagnostico.lonemidia.com" }],
+          destination: "/diagnostico",
+        },
+      ],
+    };
+  },
   async redirects() {
     return [
       {

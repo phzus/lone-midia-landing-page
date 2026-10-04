@@ -2,11 +2,14 @@ import { Plus } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { DUVIDAS } from "@/lib/content";
 
-export function Duvidas() {
+type Duvida = { pergunta: string; resposta: string };
+
+/** `itens`: a página de anúncio usa perguntas próprias; o padrão são as da home. */
+export function Duvidas({ itens = DUVIDAS }: { itens?: readonly Duvida[] }) {
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: DUVIDAS.map((d) => ({
+    mainEntity: itens.map((d) => ({
       "@type": "Question",
       name: d.pergunta,
       acceptedAnswer: { "@type": "Answer", text: d.resposta },
@@ -18,7 +21,7 @@ export function Duvidas() {
       <Container className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
         <h2 className="display text-[clamp(2.1rem,4.4vw,3.25rem)] font-medium">Perguntas frequentes</h2>
         <div className="border-t border-white/10">
-          {DUVIDAS.map((d) => (
+          {itens.map((d) => (
             <details key={d.pergunta} className="group border-b border-white/10">
               <summary className="flex min-h-16 cursor-pointer items-center justify-between gap-6 py-5 text-lg font-semibold text-white transition-colors hover:text-brand-ink">
                 {d.pergunta}

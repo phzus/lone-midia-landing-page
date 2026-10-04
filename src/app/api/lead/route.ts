@@ -53,7 +53,7 @@ function hashIp(ip: string): string {
 }
 
 // Em produção, sem NEXT_PUBLIC_SITE_URL na Vercel, vale o domínio oficial (antes a checagem ficava
-// desligada). www e sem www contam como o mesmo site.
+// desligada). Aceita o domínio e qualquer subdomínio dele (www, diagnostico — a página de anúncio).
 function originAllowed(req: Request): boolean {
   const allowed =
     process.env.NEXT_PUBLIC_SITE_URL ??
@@ -61,8 +61,9 @@ function originAllowed(req: Request): boolean {
   const origin = req.headers.get("origin");
   if (!allowed || !origin) return true; // dev/local ou fetch same-origin sem header
   try {
-    const host = (u: string) => new URL(u).host.replace(/^www\./, "");
-    return host(origin) === host(allowed);
+    const base = new URL(allowed).host.replace(/^www\./, "");
+    const host = new URL(origin).host;
+    return host === base || host.endsWith(`.${base}`);
   } catch {
     return false;
   }

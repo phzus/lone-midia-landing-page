@@ -10,7 +10,7 @@ import Link from "next/link";
 import { z } from "zod";
 import { leadSchema, type Attribution } from "@/lib/lead-schema";
 import { SEGMENTOS, FATURAMENTO_FAIXAS } from "@/lib/content";
-import { trackLead } from "@/lib/pixel";
+import { trackContact, trackLead } from "@/lib/pixel";
 import { SITE, whatsappHref } from "@/lib/site";
 import { cn } from "@/lib/cn";
 
@@ -139,6 +139,7 @@ export function LeadForm() {
           )}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={trackContact}
           className="mt-6 inline-flex min-h-12 items-center gap-2 rounded-md bg-[#25D366] px-6 py-3 font-semibold text-white transition hover:bg-[#1eb957]"
         >
           <WhatsAppIcon className="h-5 w-5" />
