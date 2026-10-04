@@ -5,7 +5,6 @@ import { LpNumeros } from "@/components/lp/LpNumeros";
 import { LpArteTexto } from "@/components/lp/LpArteTexto";
 import { LpChamadaFinal } from "@/components/lp/LpChamadaFinal";
 import { LpRodape } from "@/components/lp/LpRodape";
-import { ArteBanner } from "@/components/sections/ArteBanner";
 import { ComoFunciona } from "@/components/sections/ComoFunciona";
 import { Resultados } from "@/components/sections/Resultados";
 import { Duvidas } from "@/components/sections/Duvidas";
@@ -48,15 +47,6 @@ export default async function Diagnostico({ searchParams }: { searchParams: Prom
             </>
           }
           itens={DIAGNOSTICO_ITENS}
-        />
-        <ArteBanner
-          id="socios"
-          titulo="Estudamos com quem é referência no Brasil para a sua empresa vender mais"
-          src="/socios/estudamos-com-quem-e-referencia.webp"
-          alt="Lucas Bueno, mestre Subido PRO, e Roberto Lino, G4 Traction, sócios da Lone Mídia: o tráfego com a formação do Subido PRO, a gestão com o G4 Traction e o resultado no seu caixa."
-          textoCelular="O tráfego com a formação do Subido PRO, a gestão com o G4 Traction e o resultado no seu caixa: Lucas Bueno e Roberto Lino, sócios da Lone."
-          ctaHref="#formulario"
-          className="py-6 sm:py-10"
         />
         <ComoFunciona />
         <Resultados />
