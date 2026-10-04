@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     title: "Diagnóstico gratuito de marketing e vendas | Lone Mídia",
     description: "Anúncio, Instagram e atendimento no WhatsApp trabalhando juntos para a sua empresa vender mais.",
     url: "https://diagnostico.lonemidia.com/",
-    images: ["/og.jpg"],
+    images: [{ url: "/og/diagnostico", width: 1200, height: 630, alt: "Diagnóstico gratuito de marketing e vendas | Lone Mídia" }],
   },
 };
 
