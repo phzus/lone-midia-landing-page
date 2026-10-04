@@ -4,14 +4,24 @@ import { Container } from "@/components/ui/Container";
 import { ComEnfase } from "@/components/ui/ComEnfase";
 import { FormularioCartao } from "@/components/FormularioCartao";
 import { NotaGoogle } from "@/components/ui/NotaGoogle";
-import { CLIENTES } from "@/lib/content";
+import { CLIENTES, type SEGMENTOS } from "@/lib/content";
 import { SITE } from "@/lib/site";
 
 const VITRINE = ["Império dos Pisos", "Araruama Tintas", "Bruno Tintas", "Contele Solar Energy"];
 
 /** Primeira dobra: promessa (que repete o anúncio), prova rápida e o formulário. No celular o
  *  formulário vem logo depois do título, antes da lista. */
-export function LpHero({ titulo, enfase, subtitulo }: { titulo: string; enfase: string; subtitulo: string }) {
+export function LpHero({
+  titulo,
+  enfase,
+  subtitulo,
+  segmento,
+}: {
+  titulo: string;
+  enfase: string;
+  subtitulo: string;
+  segmento?: (typeof SEGMENTOS)[number];
+}) {
   const logos = VITRINE.map((n) => CLIENTES.find((c) => c.nome === n)).filter((c) => c !== undefined);
   const pontos = [
     "Diagnóstico gratuito e sem compromisso",
@@ -27,7 +37,8 @@ export function LpHero({ titulo, enfase, subtitulo }: { titulo: string; enfase: 
       <Container className="grid gap-x-14 gap-y-8 pt-10 pb-14 sm:pt-14 lg:grid-cols-[1.05fr_0.95fr] lg:grid-rows-[auto_1fr] lg:pt-16 lg:pb-20">
         <div className="lg:self-end">
           <p className="selo">
-            Para empresas que faturam <strong className="font-bold">acima de R$ 100 mil/mês</strong>
+            Diagnóstico gratuito · Região dos Lagos ·{" "}
+            <strong className="font-bold">acima de R$ 100 mil/mês</strong>
           </p>
           <h1 className="display mt-5 text-[clamp(2.4rem,5vw,4rem)] font-medium leading-[1.05]">
             <ComEnfase texto={titulo} enfase={enfase} />
@@ -36,7 +47,11 @@ export function LpHero({ titulo, enfase, subtitulo }: { titulo: string; enfase: 
           <NotaGoogle className="mt-4" />
         </div>
 
-        <FormularioCartao className="lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center" />
+        <FormularioCartao
+          etapas
+          segmentoInicial={segmento}
+          className="lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center"
+        />
 
         <div className="lg:col-start-1 lg:row-start-2">
           <ul className="max-w-xl divide-y divide-white/12 border-y border-white/12">

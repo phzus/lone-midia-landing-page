@@ -113,8 +113,13 @@ function VideoReel({
 
 /** Uma fileira que rola na horizontal com encaixe: 4 reels por vez no desktop, 3 no tablet e um e
  *  pouco no celular. Setas a partir do md; no celular, arrastar. */
-export function TestimonialCarousel() {
+/** `primeiro`: empresas cujos depoimentos abrem a fileira (versão por ramo da página de anúncio). */
+export function TestimonialCarousel({ primeiro = [] }: { primeiro?: readonly string[] } = {}) {
   const activeRef = useRef<HTMLVideoElement | null>(null);
+  const rank = (empresa: string) => {
+    const i = primeiro.indexOf(empresa);
+    return i < 0 ? primeiro.length : i;
+  };
   const listaRef = useRef<HTMLUListElement>(null);
   const [inicio, setInicio] = useState(true);
   const [fim, setFim] = useState(false);
@@ -160,7 +165,9 @@ export function TestimonialCarousel() {
         aria-label="Depoimentos em vídeo"
         className="flex snap-x snap-mandatory scroll-px-4 gap-4 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:scroll-px-8 sm:px-8 lg:scroll-px-0 lg:gap-6 lg:px-0"
       >
-        {TESTIMONIAL_VIDEOS.map((v) => (
+        {[...TESTIMONIAL_VIDEOS]
+          .sort((a, b) => rank(a.company) - rank(b.company))
+          .map((v) => (
           <li
             key={v.src}
             className="w-[72%] shrink-0 snap-start sm:w-[calc((100%-1rem)/2)] md:w-[calc((100%-2rem)/3)] lg:w-[calc((100%-4.5rem)/4)]"

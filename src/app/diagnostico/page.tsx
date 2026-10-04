@@ -34,7 +34,7 @@ export default async function Diagnostico({ searchParams }: { searchParams: Prom
     <>
       <LpTopo />
       <main>
-        <LpHero titulo={v.titulo} enfase={v.enfase} subtitulo={v.subtitulo} />
+        <LpHero titulo={v.titulo} enfase={v.enfase} subtitulo={v.subtitulo} segmento={v.segmento} />
         <LpNumeros />
         <LpArteTexto
           id="o-que-recebe"
@@ -49,7 +49,7 @@ export default async function Diagnostico({ searchParams }: { searchParams: Prom
           itens={DIAGNOSTICO_ITENS}
         />
         <ComoFunciona />
-        <Resultados />
+        <Resultados primeiro={v.primeiro} />
         <LpArteTexto
           id="por-que"
           src="/lp/por-que-nos-contratar.webp"

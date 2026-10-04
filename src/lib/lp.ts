@@ -4,32 +4,42 @@
 import { SITE } from "@/lib/site";
 
 /** Versões por ramo, escolhidas pelo link do anúncio (?ramo=construcao). O título repete a
- *  promessa do anúncio: quem clicou num anúncio para loja de material de construção cai numa página
- *  que fala com ele. Sem `ramo` (ou com um desconhecido), vale a versão geral. */
+ *  promessa do anúncio e a região: a pesquisa de 03/10/2026 achou 6 agências anunciando para "dono de
+ *  loja de material de construção" e nenhuma da Região dos Lagos. Sem `ramo` (ou com um desconhecido),
+ *  vale a versão geral. `segmento` já marca o ramo no formulário (pula o 1º passo); `primeiro` põe na
+ *  frente os depoimentos do mesmo ramo. */
 export const VERSOES = {
   geral: {
     titulo: "Marketing que vira venda na sua empresa",
     enfase: "vira venda",
     subtitulo:
-      "No diagnóstico gratuito, um especialista da Lone olha seus anúncios, seu Instagram e o seu atendimento no WhatsApp e mostra o que mudar para vender mais.",
+      "Somos da Região dos Lagos e atendemos de Maricá a Macaé. No diagnóstico gratuito, um especialista olha seus anúncios, seu Instagram e o seu atendimento no WhatsApp e mostra o que mudar para vender mais.",
+    segmento: undefined,
+    primeiro: [] as readonly string[],
   },
   construcao: {
-    titulo: "Mais clientes na sua loja de material de construção",
+    titulo: "Mais clientes para a sua loja de material de construção na Região dos Lagos",
     enfase: "Mais clientes",
     subtitulo:
-      "Anúncio no Instagram e no Google para quem está construindo e reformando na sua cidade, e atendimento no WhatsApp que fecha o orçamento. Comece pelo diagnóstico gratuito.",
+      "Mostramos onde a sua loja perde venda: no anúncio, no Instagram e no atendimento do WhatsApp. Somos daqui e atendemos de Maricá a Macaé.",
+    segmento: "Material de construção",
+    primeiro: ["Mercadão da Construção", "Bazar Ribeiro", "Hentzy Acabamentos"] as readonly string[],
   },
   solar: {
-    titulo: "Mais orçamentos de energia solar virando contrato",
+    titulo: "Mais orçamentos de energia solar virando contrato na Região dos Lagos",
     enfase: "virando contrato",
     subtitulo:
-      "Anúncio para quem tem conta de luz alta na sua região e atendimento no WhatsApp que leva o orçamento até a assinatura. Comece pelo diagnóstico gratuito.",
+      "Anúncio para quem tem conta de luz alta perto de você e atendimento no WhatsApp que leva o orçamento até a assinatura. Somos daqui e atendemos de Maricá a Macaé.",
+    segmento: "Energia solar e elétrica",
+    primeiro: [] as readonly string[],
   },
   varejo: {
-    titulo: "Mais gente chamando a sua loja no WhatsApp",
-    enfase: "chamando a sua loja",
+    titulo: "Mais clientes chamando a sua loja no WhatsApp na Região dos Lagos",
+    enfase: "Mais clientes",
     subtitulo:
-      "Anúncio no Instagram e no Google para quem está perto da sua loja, Instagram que vende e atendimento que fecha. Comece pelo diagnóstico gratuito.",
+      "Anúncio no Instagram e no Google para quem está perto da sua loja, Instagram que vende e atendimento que fecha. Somos daqui e atendemos de Maricá a Macaé.",
+    segmento: "Outras lojas e varejo",
+    primeiro: ["Bazar Ribeiro", "WT Shopping", "Calábria Decorações"] as readonly string[],
   },
 } as const;
 

@@ -2,7 +2,7 @@ import { Container } from "@/components/ui/Container";
 import { TestimonialCarousel } from "./TestimonialCarousel";
 import { NotaGoogle } from "@/components/ui/NotaGoogle";
 
-export function Resultados() {
+export function Resultados({ primeiro }: { primeiro?: readonly string[] } = {}) {
   return (
     <section id="resultados" className="overflow-hidden bg-coal/75 py-20 sm:py-28">
       <Container>
@@ -20,7 +20,7 @@ export function Resultados() {
         </div>
       </Container>
       <div className="mt-12">
-        <TestimonialCarousel />
+        <TestimonialCarousel primeiro={primeiro} />
       </div>
     </section>
   );
