@@ -4,6 +4,7 @@ import { leadSchema, attributionSchema } from "@/lib/lead-schema";
 import { classifyIcp, isPersonalEmail } from "@/lib/icp";
 import { forwardToWhatsApp, type LeadNotification } from "@/lib/evolution";
 import { forwardToSheets } from "@/lib/sheets";
+import { forwardToLoneOs } from "@/lib/loneos";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -28,6 +29,7 @@ export function GET() {
   ]);
   const sheets = missing(["SHEETS_WEBAPP_URL"]);
   const n8n = missing(["N8N_WEBHOOK_URL"]);
+  const loneos = missing(["LONEOS_LEAD_URL", "LONEOS_LEAD_SECRET"]);
   return NextResponse.json({
     ok: true,
     ambiente: process.env.VERCEL_ENV ?? "development",
@@ -35,6 +37,7 @@ export function GET() {
       whatsapp: { configurado: whatsapp.length === 0, faltando: whatsapp },
       sheets: { configurado: sheets.length === 0, faltando: sheets },
       n8n: { configurado: n8n.length === 0, faltando: n8n },
+      loneos: { configurado: loneos.length === 0, faltando: loneos },
     },
   });
 }
@@ -293,13 +296,14 @@ export async function POST(req: Request) {
     atribuicao: attribution,
   };
 
-  // Destinos em paralelo: WhatsApp (Evolution), planilha (Sheets) e n8n (opcional).
-  // O lead só é "degraded" se NENHUM destino confirmou entrega.
-  const [whatsappOk, sheetsOk, n8nOk] = await Promise.all([
+  // Destinos em paralelo: WhatsApp (Evolution), planilha (Sheets), n8n (opcional) e o comercial do
+  // Lone OS (lead Novo com o WhatsApp pronto). O lead só é "degraded" se NENHUM destino confirmou.
+  const [whatsappOk, sheetsOk, n8nOk, loneOsOk] = await Promise.all([
     forwardToWhatsApp(notification),
     forwardToSheets(notification),
     forwardToN8n(payload, id),
+    forwardToLoneOs(payload),
   ]);
 
-  return ok({ id, degraded: !(whatsappOk || sheetsOk || n8nOk) });
+  return ok({ id, degraded: !(whatsappOk || sheetsOk || n8nOk || loneOsOk) });
 }
