@@ -1,11 +1,13 @@
-// Eventos de medição (client): Meta Pixel e Google Analytics. O carregamento de cada um é
-// controlado pelo consentimento nos componentes MetaPixel e GoogleAnalytics; aqui só
-// disparamos se o script já estiver na página.
+// Eventos de medição (client): Meta Pixel, Google Analytics e Pixel do ChatGPT Ads. O
+// carregamento de cada um é controlado pelo consentimento no seu componente (MetaPixel,
+// GoogleAnalytics, OpenAIPixel); aqui só disparamos se o script já estiver na página — por isso
+// todo disparo é opcional (`?.`) e nenhum deles quebra se o outro não carregou.
 declare global {
   interface Window {
     fbq?: (...args: unknown[]) => void;
     gtag?: (...args: unknown[]) => void;
     dataLayer?: unknown[];
+    oaiq?: (...args: unknown[]) => void;
   }
 }
 
@@ -17,6 +19,14 @@ export function trackLead(eventId: string, segmento?: string, faturamento?: stri
   const qualificado = faturamento ? faturamento !== "ate_100k" : undefined;
   // Evento recomendado do GA4 para pedido de contato; vira "conversão principal" no painel do GA.
   window.gtag?.("event", "generate_lead", { currency: "BRL", lead_source: "formulario", segmento, faturamento, qualificado });
+  /* ChatGPT Ads: `lead_created` é o nome padrão da OpenAI para cadastro — usar o nome deles é o
+     que permite escolher o evento como objetivo da campanha sem configuração extra. O mesmo
+     `eventId` vai nos três: se um dia entrar o envio pelo servidor (Conversions API), a OpenAI
+     deduplica por ele em vez de contar a mesma pessoa duas vezes. */
+  window.oaiq?.("measure", "lead_created", { type: "lead", currency: "BRL" }, { event_id: eventId });
+  if (qualificado) {
+    window.oaiq?.("measure", "custom", { type: "custom" }, { custom_event_name: "lead_qualificado", event_id: `${eventId}-q` });
+  }
   if (typeof window.fbq !== "function") return;
   window.fbq(
     "track",
@@ -38,6 +48,7 @@ export function trackEtapa(etapa: number): void {
   if (typeof window === "undefined") return;
   window.gtag?.("event", "form_etapa", { etapa });
   window.fbq?.("trackCustom", "FormEtapa", { etapa });
+  window.oaiq?.("measure", "custom", { type: "custom" }, { custom_event_name: `form_etapa_${etapa}` });
 }
 
 /** Clique em "Falar agora no WhatsApp" depois do cadastro: evento padrão "Contact" da Meta. */
@@ -45,6 +56,7 @@ export function trackContact(): void {
   if (typeof window === "undefined") return;
   window.gtag?.("event", "contact", { method: "whatsapp" });
   window.fbq?.("track", "Contact", { content_name: "WhatsApp pos-formulario" });
+  window.oaiq?.("measure", "custom", { type: "custom" }, { custom_event_name: "contato_whatsapp" });
 }
 
 export {};

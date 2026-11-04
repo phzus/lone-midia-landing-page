@@ -4,9 +4,11 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { getConsent, setConsent } from "@/lib/consent";
 
-/** Banner de cookies (LGPD). Só aparece se há medição configurada (Pixel ou GA) e consentimento não definido. */
+/** Banner de cookies (LGPD). Só aparece se há medição configurada (Meta, GA ou ChatGPT Ads) e consentimento não definido. */
 export function ConsentBanner() {
-  const temMedicao = Boolean(process.env.NEXT_PUBLIC_META_PIXEL_ID || process.env.NEXT_PUBLIC_GA_ID);
+  const temMedicao = Boolean(
+    process.env.NEXT_PUBLIC_META_PIXEL_ID || process.env.NEXT_PUBLIC_GA_ID || process.env.NEXT_PUBLIC_OPENAI_PIXEL_ID,
+  );
   const [show, setShow] = useState(false);
 
   useEffect(() => {

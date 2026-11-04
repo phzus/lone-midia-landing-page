@@ -7,6 +7,7 @@ import { SERVICOS } from "@/lib/seo/servicos";
 import { MetaPixel } from "@/components/MetaPixel";
 import { FundoMarca } from "@/components/ui/FundoMarca";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
+import { OpenAIPixel } from "@/components/OpenAIPixel";
 import { ConsentBanner } from "@/components/ConsentBanner";
 
 // A fonte das LPs da V4 que o Roberto mandou como referência (02/10/2026): grotesca de
@@ -132,6 +133,7 @@ export default function RootLayout({
         {children}
         <MetaPixel />
         <GoogleAnalytics />
+        <OpenAIPixel />
         <ConsentBanner />
         <script
           type="application/ld+json"
