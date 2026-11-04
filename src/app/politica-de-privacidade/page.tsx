@@ -40,7 +40,7 @@ export default function PoliticaPrivacidade() {
             Política de Privacidade
           </h1>
           <p className="mt-3 text-sm text-ink-mute">
-            Última atualização: junho de 2026
+            Última atualização: novembro de 2026
           </p>
 
           <div className="mt-10 space-y-8 text-ink-soft leading-relaxed">
@@ -64,8 +64,11 @@ export default function PoliticaPrivacidade() {
                 No formulário de diagnóstico: nome, WhatsApp, e-mail, empresa,
                 segmento, faixa de faturamento e o desafio que você descreve.
                 Coletamos também dados de navegação e atribuição (cookies de
-                medição e marketing, como o Google Analytics e o Meta Pixel)
-                mediante o seu consentimento.
+                medição e marketing, como o Google Analytics, o Meta Pixel e o
+                Pixel do ChatGPT Ads, da OpenAI) mediante o seu consentimento.
+                Quando você envia o formulário, esses serviços podem receber
+                seu e-mail e telefone de forma embaralhada (hash), para
+                reconhecer que a visita virou contato — nunca em texto aberto.
               </p>
             </section>
 
@@ -88,8 +91,8 @@ export default function PoliticaPrivacidade() {
               <p className="mt-2">
                 O contato comercial se apoia na execução de procedimentos
                 preliminares a contrato, a seu pedido (art. 7º, V). O uso de
-                cookies de medição e marketing (Google Analytics e Meta Pixel)
-                se apoia no seu{" "}
+                cookies de medição e marketing (Google Analytics, Meta Pixel e
+                Pixel do ChatGPT Ads) se apoia no seu{" "}
                 <strong className="text-ink">consentimento</strong> (art. 7º,
                 I), que você pode recusar ou revogar a qualquer momento.
               </p>
@@ -103,9 +106,14 @@ export default function PoliticaPrivacidade() {
                 Não vendemos seus dados. Utilizamos operadores que tratam dados
                 em nosso nome para viabilizar o atendimento e o marketing — por
                 exemplo Google (planilhas/analytics), Meta/WhatsApp (contato e
-                mensuração) e a infraestrutura de automação (n8n). Esses
-                provedores podem processar dados fora do Brasil; adotamos
-                garantias adequadas para essas transferências.
+                mensuração) e a infraestrutura de automação (n8n). No caso da{" "}
+                <strong className="text-ink">OpenAI</strong> (medição de
+                anúncios no ChatGPT), ela não atua como nossa operadora: nós e a
+                OpenAI somos controladores independentes dos dados enviados pelo
+                pixel, e ela também os utiliza para desenvolver e aprimorar os
+                próprios produtos, conforme os termos dela. Esses provedores
+                podem processar dados fora do Brasil; adotamos garantias
+                adequadas para essas transferências.
               </p>
             </section>
 

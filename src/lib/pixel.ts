@@ -23,7 +23,9 @@ export function trackLead(eventId: string, segmento?: string, faturamento?: stri
      que permite escolher o evento como objetivo da campanha sem configuração extra. O mesmo
      `eventId` vai nos três: se um dia entrar o envio pelo servidor (Conversions API), a OpenAI
      deduplica por ele em vez de contar a mesma pessoa duas vezes. */
-  window.oaiq?.("measure", "lead_created", { type: "lead", currency: "BRL" }, { event_id: eventId });
+  // `type: "customer_action"` é o que o próprio Ads Manager manda no snippet da conversão
+  // "Diagnóstico solicitado" — não invente outro valor aqui, ou o evento não casa.
+  window.oaiq?.("measure", "lead_created", { type: "customer_action", currency: "BRL" }, { event_id: eventId });
   if (qualificado) {
     window.oaiq?.("measure", "custom", { type: "custom" }, { custom_event_name: "lead_qualificado", event_id: `${eventId}-q` });
   }
