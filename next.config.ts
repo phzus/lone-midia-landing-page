@@ -5,7 +5,10 @@ const isDev = process.env.NODE_ENV !== "production";
 const csp = [
   "default-src 'self'",
   // 'unsafe-eval' só em dev (HMR/React devtools). Produção fica sem.
-  `script-src 'self' 'unsafe-inline' ${isDev ? "'unsafe-eval'" : ""} https://connect.facebook.net https://challenges.cloudflare.com https://www.googletagmanager.com`,
+  // bzrcdn.openai.com serve o SDK do Pixel do ChatGPT Ads. Sem ele aqui, o shim inline cria
+  // window.oaiq e o <script> aparece no DOM, mas o SDK NUNCA EXECUTA — parece instalado e não é.
+  // Só o console denuncia ("violates ... script-src"). Pegadinha real em 04/11/2026.
+  `script-src 'self' 'unsafe-inline' ${isDev ? "'unsafe-eval'" : ""} https://connect.facebook.net https://challenges.cloudflare.com https://www.googletagmanager.com https://bzrcdn.openai.com`,
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob: https:",
   "font-src 'self'",
@@ -13,7 +16,9 @@ const csp = [
   // ("openbridge" na config do Pixel, visto em 03/10/2026). Sem eles a CSP bloqueava o envio pelo
   // servidor e a Meta só recebia o que o navegador conseguia mandar. Se o gateway mudar de endereço,
   // o console do navegador mostra o bloqueio ("violates ... connect-src").
-  "connect-src 'self' https://www.facebook.com https://challenges.cloudflare.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://fh-118116076e9a4c2a96a99fbb70bea2a0.ecs.us-west-2.on.aws https://bded8a3c6ae-1-1053047382554.us-central1.run.app",
+  // bzr.openai.com é para onde o SDK manda os eventos (os dois domínios estão escritos dentro
+  // do próprio oaiq.min.js: bzrcdn serve o arquivo, bzr recebe a medição).
+  "connect-src 'self' https://www.facebook.com https://challenges.cloudflare.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://fh-118116076e9a4c2a96a99fbb70bea2a0.ecs.us-west-2.on.aws https://bded8a3c6ae-1-1053047382554.us-central1.run.app https://bzr.openai.com https://bzrcdn.openai.com",
   "frame-src https://challenges.cloudflare.com",
   "frame-ancestors 'none'",
   "base-uri 'self'",
