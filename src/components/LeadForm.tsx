@@ -114,7 +114,11 @@ export function LeadForm({
       };
 
       if (res.ok && json.ok) {
-        trackLead(json.id ?? "lead", data.segmento, data.faturamento);
+        trackLead(json.id ?? "lead", data.segmento, data.faturamento, {
+          email: data.emailCorporativo,
+          whatsapp: data.whatsapp,
+          nome: data.nomeCompleto,
+        });
         setDone({ nome: data.nomeCompleto.split(" ")[0], empresa: data.empresa });
         return;
       }

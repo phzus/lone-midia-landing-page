@@ -14,7 +14,23 @@ declare global {
 /** Cadastro confirmado pelo servidor (nunca no clique). Vai com ramo, faixa e se é qualificado (acima
  *  de R$ 100 mil/mês), para criar no Gerenciador de Eventos a conversão "Lead qualificado"
  *  (Lead com qualificado = sim) e otimizar o anúncio por ela quando houver volume. */
-export function trackLead(eventId: string, segmento?: string, faturamento?: string): void {
+export type LeadContato = { email?: string; whatsapp?: string; nome?: string };
+
+/** Correspondência avançada da Meta: o pixel faz o hash no navegador antes de enviar, e o espelho
+ *  do pixel pelo servidor (Conversions API) recebe os mesmos dados. Sem o telefone o Lead só casava
+ *  por e-mail, IP e navegador. */
+function dadosDeCorrespondencia({ email, whatsapp, nome }: LeadContato): Record<string, string> {
+  const dados: Record<string, string> = { country: "br" };
+  if (email) dados.em = email.trim().toLowerCase();
+  const digitos = whatsapp?.replace(/\D/g, "");
+  if (digitos) dados.ph = digitos.startsWith("55") && digitos.length > 11 ? digitos : `55${digitos}`;
+  const partes = nome?.trim().toLowerCase().split(/\s+/).filter(Boolean) ?? [];
+  if (partes[0]) dados.fn = partes[0];
+  if (partes.length > 1) dados.ln = partes[partes.length - 1];
+  return dados;
+}
+
+export function trackLead(eventId: string, segmento?: string, faturamento?: string, contato: LeadContato = {}): void {
   if (typeof window === "undefined") return;
   const qualificado = faturamento ? faturamento !== "ate_100k" : undefined;
   // Evento recomendado do GA4 para pedido de contato; vira "conversão principal" no painel do GA.
@@ -30,6 +46,8 @@ export function trackLead(eventId: string, segmento?: string, faturamento?: stri
     window.oaiq?.("measure", "custom", { type: "custom" }, { custom_event_name: "lead_qualificado", event_id: `${eventId}-q` });
   }
   if (typeof window.fbq !== "function") return;
+  const pixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID;
+  if (pixelId) window.fbq("init", pixelId, dadosDeCorrespondencia(contato));
   window.fbq(
     "track",
     "Lead",

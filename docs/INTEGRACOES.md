@@ -75,6 +75,9 @@ Browser (LeadForm: RHF + Zod + Turnstile)
 ## Meta Pixel (`src/components/MetaPixel.tsx` + `src/lib/pixel.ts`)
 - **PageView** via `next/script` `afterInteractive`, **modelo opt-out**: carrega por padrão e só NÃO carrega se o visitante clicar "Recusar" (`consent === "denied"` → `fbq('consent','revoke')`). O banner segue aparecendo p/ dar a opção de recusa (LGPD). `NEXT_PUBLIC_META_PIXEL_ID` = `1486183085339158` (em `.env.local`; cadastrar igual na Vercel + **redeploy**, pois `NEXT_PUBLIC_` é embutido no build).
 - **Lead** no callback de sucesso do POST (nunca antes): `fbq('track','Lead',{currency:'BRL',content_name:'Diagnostico Gratuito'},{eventID: idempotencyKey})`.
+- **Correspondência avançada no Lead (09/12/2026):** antes do `track('Lead')`, `fbq('init', id, {em, ph, fn, ln, country:'br'})` com os dados do formulário (o pixel faz o hash). Telefone vai com 55. Antes o Lead casava só por e-mail, IP, navegador e fbp (nota 7,7) e o espelho pelo servidor chegava sem telefone.
+- **fbc (09/12/2026):** antes do `init`, se a URL tem `fbclid` e o cookie `_fbc` não existe (ou é de outro clique), o site grava `_fbc=fb.1.<ms>.<fbclid>` (90 dias, domínio .lonemidia.com). O fbclid fica no sessionStorage (`lone_fbclid`) para o cadastro feito depois de trocar de página.
+- **Servidor hoje:** os Leads pelo servidor chegam por um espelho automático do pixel (dedupe por event_id em 100%), não pelo n8n. Por isso a correção de fbc/telefone foi feita no pixel.
 - **CAPI** no n8n (branch C) com `event_id` = mesma `idempotencyKey` → **dedupe** Pixel+CAPI. Token CAPI **só no n8n**.
 
 ## LGPD

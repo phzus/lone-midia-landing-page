@@ -1,5 +1,10 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-12-09 — Lead com telefone e clique do anúncio (fbc) para a Meta
+- `trackLead` passa e-mail, WhatsApp (com 55) e nome para a correspondência avançada do pixel antes do Lead.
+- `MetaPixel` grava o cookie `_fbc` a partir do `fbclid` quando ele falta, e guarda o fbclid na sessão.
+- Motivo: na Meta o Lead tinha e-mail, IP, navegador e fbp, mas sem telefone e sem fbc, então parte dos cadastros não era ligada ao clique do anúncio.
+
 ## 2026-10-03 — segurança: Next 16.3.8 e formulário blindado ✅ NO AR
 - **Next.js 16.2.7 → 16.3.8.** A versão antiga tinha falhas conhecidas, 3 críticas: execução remota de
   código no `next/og` (que o site usa nas imagens de compartilhamento), na otimização de imagem com
