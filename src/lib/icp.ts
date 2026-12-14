@@ -1,4 +1,4 @@
-import type { FaturamentoValue } from "@/lib/content";
+import { faturamentoQualificado, type FaturamentoValue } from "@/lib/content";
 
 export type Temperatura = "quente" | "morno" | "frio";
 
@@ -10,17 +10,20 @@ export type IcpResult = {
 };
 
 const BASE_SCORE: Record<FaturamentoValue, number> = {
-  ate_100k: 0,
-  "100k_300k": 40,
-  "300k_500k": 70,
-  "500k_1mi": 85,
+  ate_30k: 0,
+  "30k_50k": 0,
+  "50k_100k": 10,
+  "100k_150k": 25,
+  "150k_300k": 50,
+  "300k_600k": 70,
+  "600k_1mi": 85,
   acima_1mi: 100,
 };
 
 const INTENT_KEYWORDS =
   /(convers[aã]o|vendas?|tr[aá]fego|escala|whatsapp|lead|faturamento|roi)/i;
 
-/** Classifica o lead por ICP (corte de negócio: faturamento > R$100k/mês). */
+/** Classifica o lead por ICP (corte de negócio: faturamento a partir de R$ 150 mil/mês). */
 export function classifyIcp(input: {
   faturamento: FaturamentoValue;
   emailPessoal: boolean;
@@ -29,7 +32,7 @@ export function classifyIcp(input: {
   gclid?: string;
   fbclid?: string;
 }): IcpResult {
-  const icp = input.faturamento !== "ate_100k";
+  const icp = faturamentoQualificado(input.faturamento);
 
   let score = BASE_SCORE[input.faturamento];
   if (!input.emailPessoal) score += 15;
@@ -48,7 +51,7 @@ export function classifyIcp(input: {
   else if (score >= 40) temperatura = "morno";
   else temperatura = "frio";
 
-  return { icp, temperatura, score, regra: "faturamento > R$100k/mês" };
+  return { icp, temperatura, score, regra: "faturamento a partir de R$ 150 mil/mês" };
 }
 
 // Provedores de email pessoais/free (não bloqueiam, só degradam score).

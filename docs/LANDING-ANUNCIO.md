@@ -59,7 +59,7 @@ para vender mais" não entrou porque ainda diz "48h".
   - `FormEtapa` (etapa 2 e 3);
   - `Lead`, só quando o servidor confirma o envio, com `content_category` (ramo), `faturamento` e
     `qualificado` (sim/não) e o `eventID` do lead;
-  - `LeadQualificado`, quando o faturamento é a partir de R$ 100 mil;
+  - `LeadQualificado`, quando o faturamento é a partir de R$ 150 mil (era R$ 100 mil até 14/12/2026);
   - `Contact`, no clique em "Falar agora no WhatsApp" depois do envio.
 - **No Gerenciador de Eventos:** dá para criar a conversão "Lead qualificado" (Lead com qualificado =
   sim, ou o evento LeadQualificado) e otimizar a campanha por ela quando houver volume.

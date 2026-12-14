@@ -299,10 +299,13 @@ export const SEGMENTOS = [
 ] as const;
 
 export const FATURAMENTO_VALUES = [
-  "ate_100k",
-  "100k_300k",
-  "300k_500k",
-  "500k_1mi",
+  "ate_30k",
+  "30k_50k",
+  "50k_100k",
+  "100k_150k",
+  "150k_300k",
+  "300k_600k",
+  "600k_1mi",
   "acima_1mi",
 ] as const;
 
@@ -310,11 +313,22 @@ export const FATURAMENTO_FAIXAS: ReadonlyArray<{
   value: (typeof FATURAMENTO_VALUES)[number];
   label: string;
 }> = [
-  { value: "ate_100k", label: "Abaixo de R$ 100 mil" },
-  { value: "100k_300k", label: "R$ 100 mil a R$ 300 mil" },
-  { value: "300k_500k", label: "R$ 300 mil a R$ 500 mil" },
-  { value: "500k_1mi", label: "R$ 500 mil a R$ 1 mi" },
-  { value: "acima_1mi", label: "Acima de R$ 1 mi" },
+  { value: "ate_30k", label: "Até R$ 30 mil" },
+  { value: "30k_50k", label: "R$ 30 mil a R$ 50 mil" },
+  { value: "50k_100k", label: "R$ 50 mil a R$ 100 mil" },
+  { value: "100k_150k", label: "R$ 100 mil a R$ 150 mil" },
+  { value: "150k_300k", label: "R$ 150 mil a R$ 300 mil" },
+  { value: "300k_600k", label: "R$ 300 mil a R$ 600 mil" },
+  { value: "600k_1mi", label: "R$ 600 mil a R$ 1 milhão" },
+  { value: "acima_1mi", label: "Acima de R$ 1 milhão" },
 ];
+
+/** Corte do cliente-alvo da Lone (dez/2026): a partir de R$ 150 mil por mês. Vale para o
+ *  LeadQualificado (Meta, Google e ChatGPT Ads) e para o ICP que vai ao comercial. */
+const FATURAMENTO_QUALIFICADO: ReadonlySet<string> = new Set(["150k_300k", "300k_600k", "600k_1mi", "acima_1mi"]);
+
+export function faturamentoQualificado(faturamento: string): boolean {
+  return FATURAMENTO_QUALIFICADO.has(faturamento);
+}
 
 export type FaturamentoValue = (typeof FATURAMENTO_VALUES)[number];

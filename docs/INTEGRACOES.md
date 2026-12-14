@@ -62,13 +62,17 @@ Browser (LeadForm: RHF + Zod + Turnstile)
 ## Fluxo interno n8n
 `Webhook → Code(HMAC+idempotência) → Set(formata) →` **A)** Google Sheets (append aba "Leads") · **B)** `IF icp==true →` WhatsApp (Cloud API **ou** Evolution API) notifica o time · `ELSE →` tag "nurture" · **C)** HTTP → Meta CAPI (email/phone SHA256, fbp/fbc, `event_id=idempotencyKey`). `Error Trigger` global → alerta admin.
 
-## Qualificação por ICP (`src/lib/icp.ts`) — corte de negócio: R$100k/mês
-| Faixa | icp | temperatura | rota |
+## Qualificação por ICP (`src/lib/icp.ts`) — corte de negócio: a partir de R$ 150 mil/mês (desde 14/12/2026)
+| Faixa | icp | nota base | rota |
 |---|---|---|---|
-| até R$100k | ❌ | frio | **NURTURE** (não aciona WhatsApp do time) |
-| R$100k–300k | ✅ | morno | fila normal de agendamento |
-| R$300k–1mi | ✅ | quente | WhatsApp ao time |
-| acima R$1mi | ✅ | quente | WhatsApp **prioritário** 🔥 |
+| até R$ 30 mil · R$ 30–50 mil | ❌ | 0 | frio, fora do ICP |
+| R$ 50–100 mil | ❌ | 10 | frio, fora do ICP |
+| R$ 100–150 mil | ❌ | 25 | frio, fora do ICP |
+| R$ 150–300 mil | ✅ | 50 | morno (vira quente com e-mail de empresa ou anúncio) |
+| R$ 300–600 mil | ✅ | 70 | quente |
+| R$ 600 mil–1 milhão | ✅ | 85 | quente |
+| acima de R$ 1 milhão | ✅ | 100 | quente |
+- A regra fica em `faturamentoQualificado()` (`src/lib/content.ts`) e vale para o `LeadQualificado` do Pixel, o `qualificado` do GA4 e o `lead_qualificado` do ChatGPT Ads.
 - **Score 0–100** (desempate): faixa de faturamento (peso dominante) + email corporativo (+15) + desafio com intenção (+10) + atribuição paga (+10).
 - Lead fora do ICP: site **agradece igual** (não revelar rejeição); entra em nutrição.
 

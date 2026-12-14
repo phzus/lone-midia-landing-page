@@ -1,5 +1,13 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-12-14 — Faixas de faturamento novas e LeadQualificado a partir de R$ 150 mil
+- Pedido do Roberto: o cliente-alvo da Lone agora fatura a partir de R$ 150 mil/mês, e o formulário cortava em R$ 100 mil sem separar os R$ 150 mil.
+- Faixas: até R$ 30 mil · R$ 30–50 mil · R$ 50–100 mil · R$ 100–150 mil · R$ 150–300 mil · R$ 300–600 mil · R$ 600 mil–1 milhão · acima de R$ 1 milhão.
+- `faturamentoQualificado()` em `content.ts` decide o qualificado em um lugar só: `LeadQualificado` (Pixel), `qualificado` (GA4), `lead_qualificado` (ChatGPT Ads) e o ICP do comercial (`icp.ts`, notas base novas).
+- O Lone OS recebe o rótulo da faixa junto (`faturamentoRotulo`), então não precisou de mudança lá.
+- Não mudou: os textos públicos "acima de R$ 100 mil/mês" (Hero, LpHero, imagem de compartilhamento e descrição da página de anúncio). Ficou para o Roberto decidir.
+- Build local não roda no sandbox (Google Fonts bloqueado); tipos e lint passaram.
+
 ## 2026-12-09 — Lead com telefone e clique do anúncio (fbc) para a Meta
 - `trackLead` passa e-mail, WhatsApp (com 55) e nome para a correspondência avançada do pixel antes do Lead.
 - `MetaPixel` grava o cookie `_fbc` a partir do `fbclid` quando ele falta, e guarda o fbclid na sessão.

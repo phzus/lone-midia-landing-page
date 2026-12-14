@@ -1,3 +1,5 @@
+import { faturamentoQualificado } from "@/lib/content";
+
 // Eventos de medição (client): Meta Pixel, Google Analytics e Pixel do ChatGPT Ads. O
 // carregamento de cada um é controlado pelo consentimento no seu componente (MetaPixel,
 // GoogleAnalytics, OpenAIPixel); aqui só disparamos se o script já estiver na página — por isso
@@ -11,8 +13,8 @@ declare global {
   }
 }
 
-/** Cadastro confirmado pelo servidor (nunca no clique). Vai com ramo, faixa e se é qualificado (acima
- *  de R$ 100 mil/mês), para criar no Gerenciador de Eventos a conversão "Lead qualificado"
+/** Cadastro confirmado pelo servidor (nunca no clique). Vai com ramo, faixa e se é qualificado (a partir
+ *  de R$ 150 mil/mês), para criar no Gerenciador de Eventos a conversão "Lead qualificado"
  *  (Lead com qualificado = sim) e otimizar o anúncio por ela quando houver volume. */
 export type LeadContato = { email?: string; whatsapp?: string; nome?: string };
 
@@ -32,7 +34,7 @@ function dadosDeCorrespondencia({ email, whatsapp, nome }: LeadContato): Record<
 
 export function trackLead(eventId: string, segmento?: string, faturamento?: string, contato: LeadContato = {}): void {
   if (typeof window === "undefined") return;
-  const qualificado = faturamento ? faturamento !== "ate_100k" : undefined;
+  const qualificado = faturamento ? faturamentoQualificado(faturamento) : undefined;
   // Evento recomendado do GA4 para pedido de contato; vira "conversão principal" no painel do GA.
   window.gtag?.("event", "generate_lead", { currency: "BRL", lead_source: "formulario", segmento, faturamento, qualificado });
   /* ChatGPT Ads: `lead_created` é o nome padrão da OpenAI para cadastro — usar o nome deles é o
