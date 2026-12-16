@@ -58,7 +58,7 @@
 
 ## Conteúdo do formulário (confirmar)
 - **Opções de "Segmento"** — lista atual em `src/lib/content.ts` (E-commerce, Serviços, Saúde & Estética, Educação, Imobiliário, Financeiro, Indústria, Varejo físico, Infoproduto, Outro).
-- ~~**Faixas de "Faturamento mensal"**~~ → **decidido (14/12/2026):** até 30 mil / 30–50 mil / 50–100 mil / 100–150 mil / 150–300 mil / 300–600 mil / 600 mil–1 milhão / acima de 1 milhão; qualificado a partir de 150 mil. Antigas: <100k / 100–300k / 300–500k / 500k–1mi / >1mi.
+- ~~**Faixas de "Faturamento mensal"**~~ → **decidido (14/12/2026):** até 30 mil / 30–50 mil / 50–100 mil / 100–150 mil / 150–300 mil / 300–600 mil / 600 mil–1 milhão / acima de 1 milhão; qualificado a partir de 150 mil; **16/12/2026:** corte baixou para 100 mil. Antigas: <100k / 100–300k / 300–500k / 500k–1mi / >1mi.
 
 ## LGPD / jurídico (antes do go-live)
 - ~~**Dados do controlador**~~ → **RESOLVIDO (03/10/2026):** LM Assessoria e Marketing Ltda, CNPJ 62.074.361/0001-30, na política e no rodapé; canal do titular = e-mail da Lone.

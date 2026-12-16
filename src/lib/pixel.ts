@@ -14,8 +14,9 @@ declare global {
 }
 
 /** Cadastro confirmado pelo servidor (nunca no clique). Vai com ramo, faixa e se é qualificado (a partir
- *  de R$ 150 mil/mês), para criar no Gerenciador de Eventos a conversão "Lead qualificado"
- *  (Lead com qualificado = sim) e otimizar o anúncio por ela quando houver volume. */
+ *  de R$ 100 mil/mês). Na Meta, o evento "Lead" só dispara para quem passa no corte: é por ele que
+ *  as campanhas otimizam, e cadastro abaixo do corte ensinava a Meta a trazer mais empresa pequena.
+ *  Abaixo do corte vira "CadastroAbaixoICP" (só relatório). O GA4 segue recebendo todo cadastro. */
 export type LeadContato = { email?: string; whatsapp?: string; nome?: string };
 
 /** Correspondência avançada da Meta: o pixel faz o hash no navegador antes de enviar, e o espelho
@@ -47,9 +48,14 @@ export function trackLead(eventId: string, segmento?: string, faturamento?: stri
   if (qualificado) {
     window.oaiq?.("measure", "custom", { type: "custom" }, { custom_event_name: "lead_qualificado", event_id: `${eventId}-q` });
   }
+  if (qualificado) window.gtag?.("event", "qualify_lead", { currency: "BRL", segmento, faturamento });
   if (typeof window.fbq !== "function") return;
   const pixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID;
   if (pixelId) window.fbq("init", pixelId, dadosDeCorrespondencia(contato));
+  if (qualificado === false) {
+    window.fbq("trackCustom", "CadastroAbaixoICP", { content_category: segmento, faturamento }, { eventID: eventId });
+    return;
+  }
   window.fbq(
     "track",
     "Lead",

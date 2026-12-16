@@ -323,9 +323,10 @@ export const FATURAMENTO_FAIXAS: ReadonlyArray<{
   { value: "acima_1mi", label: "Acima de R$ 1 milhão" },
 ];
 
-/** Corte do cliente-alvo da Lone (dez/2026): a partir de R$ 150 mil por mês. Vale para o
- *  LeadQualificado (Meta, Google e ChatGPT Ads) e para o ICP que vai ao comercial. */
-const FATURAMENTO_QUALIFICADO: ReadonlySet<string> = new Set(["150k_300k", "300k_600k", "600k_1mi", "acima_1mi"]);
+/** Corte do cliente-alvo da Lone (16/12/2026): a partir de R$ 100 mil por mês. Vale para o Lead
+ *  da Meta (só dispara para quem passa no corte), o LeadQualificado (Meta, Google e ChatGPT Ads)
+ *  e o ICP que vai ao comercial. */
+const FATURAMENTO_QUALIFICADO: ReadonlySet<string> = new Set(["100k_150k", "150k_300k", "300k_600k", "600k_1mi", "acima_1mi"]);
 
 export function faturamentoQualificado(faturamento: string): boolean {
   return FATURAMENTO_QUALIFICADO.has(faturamento);

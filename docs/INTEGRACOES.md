@@ -62,12 +62,14 @@ Browser (LeadForm: RHF + Zod + Turnstile)
 ## Fluxo interno n8n
 `Webhook → Code(HMAC+idempotência) → Set(formata) →` **A)** Google Sheets (append aba "Leads") · **B)** `IF icp==true →` WhatsApp (Cloud API **ou** Evolution API) notifica o time · `ELSE →` tag "nurture" · **C)** HTTP → Meta CAPI (email/phone SHA256, fbp/fbc, `event_id=idempotencyKey`). `Error Trigger` global → alerta admin.
 
-## Qualificação por ICP (`src/lib/icp.ts`) — corte de negócio: a partir de R$ 150 mil/mês (desde 14/12/2026)
+**Meta (16/12/2026):** o evento `Lead` só dispara para cadastro a partir de R$ 100 mil; abaixo disso vai `CadastroAbaixoICP` (trackCustom, só relatório). GA4 recebe `generate_lead` de todo cadastro e `qualify_lead` só dos qualificados.
+
+## Qualificação por ICP (`src/lib/icp.ts`) — corte de negócio: a partir de R$ 100 mil/mês (desde 16/12/2026; de 14 a 16/12 era R$ 150 mil)
 | Faixa | icp | nota base | rota |
 |---|---|---|---|
 | até R$ 30 mil · R$ 30–50 mil | ❌ | 0 | frio, fora do ICP |
 | R$ 50–100 mil | ❌ | 10 | frio, fora do ICP |
-| R$ 100–150 mil | ❌ | 25 | frio, fora do ICP |
+| R$ 100–150 mil | ✅ | 25 | frio, dentro do ICP |
 | R$ 150–300 mil | ✅ | 50 | morno (vira quente com e-mail de empresa ou anúncio) |
 | R$ 300–600 mil | ✅ | 70 | quente |
 | R$ 600 mil–1 milhão | ✅ | 85 | quente |

@@ -1,5 +1,13 @@
 # Progresso — Landing Page (Lone Mídia)
 
+## 2026-12-16 — Lead da Meta só a partir de R$ 100 mil/mês
+- Pedido do Roberto: em 7 dias de anúncio, 8 de 10 cadastros eram de até R$ 30 mil/mês. O cliente-alvo é a partir de R$ 100 mil.
+- Causa: o `Lead` disparava para todo cadastro, e as campanhas otimizam por ele, então a Meta aprendia a trazer empresa pequena.
+- Agora: `Lead` (e `LeadQualificado`) só para faixa a partir de R$ 100 mil; abaixo, `CadastroAbaixoICP` (trackCustom, não é conversão de campanha). Cadastro sem faixa continua disparando `Lead`.
+- GA4: `generate_lead` para todos e `qualify_lead` para os qualificados (dá para importar só o qualificado no Google Ads).
+- Corte do ICP do comercial e do `qualificado` desceu de R$ 150 mil para R$ 100 mil (`FATURAMENTO_QUALIFICADO` em `content.ts`).
+- Todo cadastro continua chegando no Lone OS e na planilha, só muda o que a Meta conta.
+
 ## 2026-12-14 — Faixas de faturamento novas e LeadQualificado a partir de R$ 150 mil ✅ NO AR
 - Pedido do Roberto: o cliente-alvo da Lone agora fatura a partir de R$ 150 mil/mês, e o formulário cortava em R$ 100 mil sem separar os R$ 150 mil.
 - Faixas: até R$ 30 mil · R$ 30–50 mil · R$ 50–100 mil · R$ 100–150 mil · R$ 150–300 mil · R$ 300–600 mil · R$ 600 mil–1 milhão · acima de R$ 1 milhão.

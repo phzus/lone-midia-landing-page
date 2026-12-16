@@ -23,7 +23,7 @@ const BASE_SCORE: Record<FaturamentoValue, number> = {
 const INTENT_KEYWORDS =
   /(convers[aã]o|vendas?|tr[aá]fego|escala|whatsapp|lead|faturamento|roi)/i;
 
-/** Classifica o lead por ICP (corte de negócio: faturamento a partir de R$ 150 mil/mês). */
+/** Classifica o lead por ICP (corte de negócio: faturamento a partir de R$ 100 mil/mês). */
 export function classifyIcp(input: {
   faturamento: FaturamentoValue;
   emailPessoal: boolean;
@@ -51,7 +51,7 @@ export function classifyIcp(input: {
   else if (score >= 40) temperatura = "morno";
   else temperatura = "frio";
 
-  return { icp, temperatura, score, regra: "faturamento a partir de R$ 150 mil/mês" };
+  return { icp, temperatura, score, regra: "faturamento a partir de R$ 100 mil/mês" };
 }
 
 // Provedores de email pessoais/free (não bloqueiam, só degradam score).
